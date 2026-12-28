@@ -1,0 +1,1063 @@
+# All countries in English. An entry starts with the code of its country.
+# names: the first one is shown, the others are right answers too.
+# capitals: only where the first city of the country in places.txt is not enough, because others count too or there is none.
+# old: a former name, for some countries.
+# fact: about the capital. A question shows it, so it does not name the capital or the country.
+# history: a few sentences.
+
+AF
+names: Afghanistan
+fact: Babur, the founder of the Mughal Empire, is buried in a terraced garden here.
+history: Its mountain passes linked Persia, India and Central Asia, and armies from Alexander the Great to Genghis Khan crossed them. Ahmad Shah Durrani founded the modern state in 1747. Since 1979 it has gone through a Soviet invasion, civil war and two periods of Taliban rule.
+
+AL
+names: Albania
+fact: A mayor who had been a painter covered its gray apartment blocks in bright colors.
+history: In the 15th century its hero Skanderbeg held off the Ottomans for a quarter of a century, but Ottoman rule lasted until Albania declared independence in 1912. From 1944 until the early 1990s it was ruled by communists and was one of the most closed countries in the world.
+
+DZ
+names: Algeria
+fact: Called the White City for the whitewashed houses that climb from its bay; its old quarter is the Casbah.
+history: Numidian kings, Rome, Arab dynasties and the Ottomans ruled it in turn. France invaded in 1830 and later made it part of France itself. After a war of independence that began in 1954, Algeria became independent in 1962.
+
+AD
+names: Andorra
+fact: The highest capital in Europe, it sits in a valley of the Pyrenees.
+history: Since 1278 two princes have shared it: the Bishop of Urgell in Catalonia and the ruler of France, today its president. This old arrangement still stands, but Andorra became a parliamentary democracy with its first constitution in 1993.
+
+AO
+names: Angola
+fact: Founded by the explorer Paulo Dias de Novais, it became a main port of the slave trade to Brazil.
+history: The kingdoms of Kongo and Ndongo ruled here when the Portuguese arrived in the late 15th century. Portugal held it for about four centuries and shipped millions of enslaved people to the Americas from its ports. Independence in 1975 was followed by a civil war that lasted until 2002.
+
+AG
+names: Antigua and Barbuda; Antigua
+fact: The white twin towers of its cathedral stand above a harbor used by cruise ships.
+history: Columbus sighted Antigua in 1493 and named it after a church in Seville. English settlers arrived in 1632 and grew sugar there with enslaved Africans. Antigua and Barbuda became independent together in 1981.
+
+AR
+names: Argentina
+fact: The tango was born in its port districts, and its name means "fair winds".
+history: Spain ruled it first from Lima and later from Buenos Aires, and it declared independence in 1816. Around 1900 millions of immigrants from Italy and Spain arrived, and it became one of the richest countries in the world. The 20th century brought Perón, military coups and a war with Britain over the Falklands in 1982.
+
+AM
+names: Armenia
+fact: Older than Rome, it began as the fortress of Erebuni and looks out on Mount Ararat.
+history: In 301 it became the first country to make Christianity its state religion. Romans, Persians, Arabs, Ottomans and Russians fought over it for centuries, and in 1915 the Ottoman government deported and killed the Armenians of its empire in a genocide. It became independent from the Soviet Union in 1991.
+
+AU
+names: Australia
+old: New Holland
+fact: Built from scratch as a compromise between two rival cities, to a plan by Walter Burley Griffin.
+history: Aboriginal and Torres Strait Islander peoples have lived here for at least 50,000 years. Britain began a convict colony at Sydney Cove in 1788, and six colonies grew up around the coasts. They joined as the Commonwealth of Australia in 1901.
+
+AT
+names: Austria
+fact: The seat of the Habsburgs, and home at different times to Mozart, Beethoven and Freud.
+history: For more than six centuries it was the heart of the lands of the Habsburgs, whose empire reached far beyond its borders. The empire fell apart in 1918, and Nazi Germany annexed Austria in 1938. It regained full independence in 1955 and has been neutral ever since.
+
+AZ
+names: Azerbaijan
+fact: The lowest-lying capital in the world, it stands below sea level on the Caspian shore.
+history: Persian, Arab, Mongol and Turkic rulers held this land on the Caspian Sea, and Russia took it in the early 19th century. In 1918 it founded what is often called the first democratic republic in the Muslim world, which the Soviet army ended two years later. Independent again since 1991, it fought Armenia over Karabakh and took the whole region back in 2023.
+
+BS
+names: Bahamas
+fact: In the early 1700s it was a base for pirates, among them Blackbeard.
+history: Columbus first landed in the Americas here in 1492, on an island the Lucayan people called Guanahani. Within a few decades the Lucayans had been carried off as slaves. The islands were British from the 17th century until independence in 1973.
+
+BH
+names: Bahrain
+fact: First mentioned in a manuscript from 1345, it lived from trade and pearls before oil.
+history: It was probably the heart of Dilmun, an ancient trading land between Mesopotamia and the Indus Valley. The Al Khalifa family has ruled it since 1783. Oil was found here in 1932, the first on the Arab side of the Gulf, and the country became independent from Britain in 1971.
+
+BD
+names: Bangladesh
+old: East Pakistan
+fact: A Mughal provincial capital once famous for its muslin, it is now known for its cycle rickshaws.
+history: Bengal was a rich province under Buddhist, Hindu and Muslim dynasties and then under British rule. When British India was divided in 1947, this eastern part of Bengal became East Pakistan. After a war in 1971 it became independent as Bangladesh, the land of the Bengalis.
+
+BB
+names: Barbados
+fact: George Washington stayed here as a young man, on his only journey overseas.
+history: English settlers arrived in 1627, and within a few decades the island was covered with sugar plantations worked by enslaved Africans. It stayed English, and then British, without a break until independence in 1966. In 2021 it became a republic with its own president.
+
+BY
+names: Belarus
+old: Byelorussia
+fact: Almost entirely destroyed in the Second World War, it was rebuilt with wide Stalinist avenues.
+history: For centuries its lands belonged to the Grand Duchy of Lithuania and then to Poland-Lithuania, until Russia took them in the late 18th century. The Second World War killed about a quarter of its people. It became independent when the Soviet Union broke up in 1991.
+
+BE
+names: Belgium
+fact: It hosts the headquarters of NATO, and its mascot is a small bronze fountain of a peeing boy.
+history: Its towns grew rich on cloth and trade in the Middle Ages, under the dukes of Burgundy and later the Habsburgs. It broke away from the Netherlands in 1830 and became a kingdom. Occupied in both world wars, it is now a federal state where most people speak Dutch in the north and French in the south.
+
+BZ
+names: Belize
+old: British Honduras
+fact: It was built inland after Hurricane Hattie wrecked the old coastal capital in 1961.
+history: Maya cities such as Caracol flourished here more than a thousand years ago. British loggers settled the coast from the 17th century, and it became the colony of British Honduras. It gained independence as Belize in 1981 and is the only country in Central America where English is the official language.
+
+BJ
+names: Benin
+old: Dahomey
+fact: Its name is Portuguese for "new port", but most of the government works in a larger city nearby.
+history: The Kingdom of Dahomey, known for its regiments of women soldiers, ruled here from the 17th century and grew rich on the slave trade. France conquered it in the 1890s. It became independent in 1960 and took the name Benin in 1975.
+
+BT
+names: Bhutan
+fact: It has no traffic lights: police officers direct the cars by hand.
+history: In the 17th century the lama Ngawang Namgyal united its valleys and built many of the fortresses, called dzongs, that still stand. A king has ruled since 1907. Bhutan opened slowly to the outside world from the 1960s and held its first parliamentary elections in 2008.
+
+BO
+names: Bolivia
+capitals: Sucre; La Paz
+old: Upper Peru
+fact: Independence was declared in this city of white colonial buildings, but the government sits elsewhere.
+history: The Tiwanaku culture flourished near Lake Titicaca, and later the Inca ruled the highlands. Under Spain, the mountain of Potosí was one of the richest sources of silver in the world. Bolivia became independent in 1825, named itself after Simón Bolívar, and lost its coast to Chile in the War of the Pacific.
+
+BA
+names: Bosnia and Herzegovina; Bosnia
+fact: The assassination of an archduke here in June 1914 set off the First World War.
+history: A medieval kingdom, it was ruled by the Ottomans for four centuries and then by Austria-Hungary. In the 20th century it was part of Yugoslavia. When Yugoslavia broke up it declared independence in 1992, and a war followed until 1995 that killed about a hundred thousand people.
+
+BW
+names: Botswana
+old: Bechuanaland
+fact: It was built in the 1960s because the old administrative center lay outside the country.
+history: It became the British protectorate of Bechuanaland in 1885. At independence in 1966 it was one of the poorest countries in the world. Diamonds found soon after made it one of the fastest-growing economies.
+
+BR
+names: Brazil
+fact: Planned by Lúcio Costa and Oscar Niemeyer, its layout looks like an airplane from above.
+history: Portugal claimed it in 1500 and brought more enslaved Africans here than to any other colony in the Americas. In 1808 the Portuguese royal family fled Napoleon to Rio de Janeiro, and in 1822 Brazil became an independent empire. It ended slavery in 1888 and became a republic a year later.
+
+BN
+names: Brunei; Brunei Darussalam
+fact: Beside it lies Kampong Ayer, a large settlement of houses on stilts above the river.
+history: In the 15th and 16th centuries its sultans ruled much of Borneo and parts of the Philippines. The sultanate shrank to two small pieces of land and became a British protectorate in 1888. Oil was found in 1929, and Brunei became independent in 1984.
+
+BG
+names: Bulgaria
+fact: It lies at the foot of Mount Vitosha, on the site of the Roman city of Serdica.
+history: The First Bulgarian Empire, founded in 681, was one of the great powers of medieval Europe, and the Cyrillic alphabet took shape here. The Ottomans ruled it for almost five centuries, until 1878. After 45 years of communist rule it held free elections in 1990.
+
+BF
+names: Burkina Faso
+old: Upper Volta
+fact: Every two years it hosts FESPACO, the largest film festival in Africa.
+history: The Mossi kingdoms ruled here for centuries before France made it the colony of Upper Volta. It became independent in 1960. In 1984 its president Thomas Sankara renamed it Burkina Faso, "land of upright people".
+
+BI
+names: Burundi
+fact: The seat of the monarchy until 1966, it became the political capital in 2019.
+history: A kingdom ruled these hills for centuries before Germany and then Belgium took control. Burundi became independent in 1962, and its monarchy ended four years later. Since then it has suffered violence between Hutu and Tutsi, including a civil war from 1993 to 2005.
+
+KH
+names: Cambodia
+fact: It stands where the Tonlé Sap meets the Mekong. The Khmer Rouge emptied it of people in 1975.
+history: From Angkor, the Khmer Empire ruled much of mainland Southeast Asia between the 9th and 15th centuries. France made Cambodia a protectorate in 1863, and it became independent in 1953. Under the Khmer Rouge, from 1975 to 1979, more than a million and a half people died.
+
+CM
+names: Cameroon
+fact: It began in the 1880s as a German post in the hills between the Nyong and Sanaga rivers.
+history: Germany made it a colony in 1884, and after the First World War it was split between France and Britain. The French part became independent in 1960, and the southern British part joined it a year later. It is often called "Africa in miniature" for its many landscapes and peoples.
+
+CA
+names: Canada
+fact: Queen Victoria chose it as the capital. In winter its canal becomes a long skating rink.
+history: First Nations and Inuit lived here for thousands of years before French and British settlers arrived. Britain won New France in 1763, and in 1867 several colonies united as the Dominion of Canada. It gained full control of its constitution in 1982.
+
+CV
+names: Cape Verde; Cabo Verde
+fact: Its name is Portuguese for "beach", and its old center stands on a plateau above the sea.
+history: The islands were empty when the Portuguese found them around 1456. Their first town, Ribeira Grande, became a hub of the Atlantic slave trade. Cape Verde became independent in 1975, and many of its people live abroad.
+
+CF
+names: Central African Republic; CAR
+old: Ubangi-Shari
+fact: It was founded in 1889 as a French post beside the rapids of the Ubangi River.
+history: For centuries slave raiders from neighboring states took people from these lands. France made it the colony of Ubangi-Shari, and it became independent in 1960. Its ruler Jean-Bédel Bokassa crowned himself emperor in 1977, and the country has seen many coups and wars.
+
+TD
+names: Chad
+fact: Called Fort-Lamy until 1973, it stands where the Chari and Logone rivers meet.
+history: The empire of Kanem-Bornu ruled around Lake Chad for about a thousand years. France conquered the region around 1900, and Chad became independent in 1960. Decades of civil war followed, along with a war against Libya in the 1980s.
+
+CL
+names: Chile
+fact: Pedro de Valdivia founded it in 1541, in a valley within sight of the Andes.
+history: The Mapuche resisted the Inca and then the Spanish for centuries. Chile became independent in 1818 and won the nitrate-rich north from Peru and Bolivia in the War of the Pacific. In 1973 General Pinochet overthrew President Allende and ruled until 1990.
+
+CN
+names: China; People's Republic of China; PRC
+old: Cathay
+fact: Home of the Forbidden City, and the first city to host both the Summer and the Winter Olympics.
+history: Chinese dynasties ruled for more than two thousand years after the first emperor united the country in 221 BC. The last dynasty, the Qing, fell in 1912. After a civil war, the communists founded the People's Republic in 1949.
+
+CO
+names: Colombia
+old: New Granada
+fact: On a high Andean plateau, it closes its main streets to cars on Sundays and is known for its Gold Museum.
+history: The Muisca people lived on the high plateau where Bogotá now stands, and their gold offerings inspired the legend of El Dorado. Colombia won independence from Spain under Simón Bolívar in 1819. Panama broke away in 1903, and the country later suffered decades of conflict with guerrillas and drug cartels.
+
+KM
+names: Comoros
+fact: It lies at the foot of Karthala, an active volcano.
+history: Arab and Persian traders settled these volcanic islands and brought Islam. France ruled them from the 19th century. Three of the four islands voted for independence in 1975, while Mayotte stayed French, and the country has seen many coups since.
+
+CR
+names: Costa Rica
+fact: Its National Theatre opened in 1897, at a time when coffee exports had made the city rich.
+history: Columbus landed here in 1502, but Spain found little gold on this "rich coast", and the colony stayed small and poor. After independence in 1821 it became one of the most stable countries in the region. In 1948 it abolished its army and spent the money on schools and health.
+
+HR
+names: Croatia
+fact: It grew from two rival hill towns, Gradec and Kaptol.
+history: Croatia was a kingdom of its own in the Middle Ages and then shared its king with Hungary for eight centuries. Venice held much of its coast, and the Habsburgs ruled the rest. After the Second World War it was part of communist Yugoslavia, and it declared independence in 1991.
+
+CU
+names: Cuba
+fact: Spanish treasure fleets gathered in its harbor before crossing the Atlantic.
+history: Spain held it for four centuries, and in the 19th century it was the largest sugar producer in the world, worked largely by enslaved Africans. Independence came in 1902, after a war in which the United States intervened. In 1959 Fidel Castro's revolution took power and made it a communist state.
+
+CY
+names: Cyprus
+fact: A United Nations buffer zone runs through its center and divides the city in two.
+history: Greeks, Phoenicians, Romans, crusaders, Venetians and Ottomans all ruled it, and Britain took over in 1878. It became independent in 1960. Since a Turkish invasion in 1974 the island has been divided between a Greek Cypriot south and a Turkish Cypriot north.
+
+CZ
+names: Czechia; Czech Republic
+fact: Its astronomical clock was installed in 1410 and is the oldest one still working.
+history: In the 14th century the kings of Bohemia made Prague the capital of the Holy Roman Empire. The Habsburgs ruled it from 1526 until Czechoslovakia was founded in 1918. It split peacefully into the Czech Republic and Slovakia in 1993.
+
+DK
+names: Denmark
+fact: Home of the Tivoli Gardens amusement park and the statue of the Little Mermaid.
+history: The Vikings sailed from here to raid and settle across Europe, and Danish kings at times ruled Norway, Sweden and England. Denmark lost Norway in 1814 and Schleswig and Holstein in 1864. Greenland and the Faroe Islands still belong to it and govern themselves.
+
+DJ
+names: Djibouti
+old: French Somaliland
+fact: A port near the mouth of the Red Sea, at the end of the railway from Addis Ababa.
+history: Afar and Issa herders lived on this coast at the mouth of the Red Sea. France made it a colony, French Somaliland, in the late 19th century. It became independent in 1977 and hosts military bases of several foreign countries.
+
+DM
+names: Dominica
+fact: French settlers named it after the reeds that grew along its river.
+history: The Kalinago people kept Europeans off this steep, forested island longer than off almost any other in the Caribbean. France and Britain fought over it, and Britain held it from 1763. It became independent in 1978, and many Kalinago still live in their own territory on the east coast.
+
+DO
+names: Dominican Republic
+fact: The oldest permanent European city in the Americas, with the first cathedral built there.
+history: Columbus reached Hispaniola in 1492, and the Spanish made the island the base of their first colony in the Americas. Its eastern part became independent from Haiti in 1844. Rafael Trujillo ruled it as a dictator from 1930 until he was killed in 1961.
+
+CD
+names: DR Congo; Democratic Republic of the Congo; DRC; Congo-Kinshasa
+old: Zaire
+fact: The explorer Henry Morton Stanley founded it in 1881. It was called Léopoldville until 1966.
+history: The Kingdom of Kongo ruled the west when the Portuguese arrived in the 15th century. From 1885 King Leopold II of Belgium held the Congo as his own colony, where millions died under forced labor, until Belgium took it over in 1908. Since independence in 1960 it has lived through the dictatorship of Mobutu and wars that drew in its neighbors.
+
+TL
+names: East Timor; Timor-Leste
+old: Portuguese Timor
+fact: A giant statue of Christ, a gift from Indonesia, stands on a cape east of the city.
+history: Portugal ruled the eastern half of Timor for about four centuries. Days after it declared independence in 1975, Indonesia invaded and held it for 24 years. After a vote in 1999 it became independent in 2002.
+
+EC
+names: Ecuador
+fact: At the foot of the volcano Pichincha, it has one of the best preserved colonial centers in Latin America.
+history: Its highlands were part of the Inca Empire when the Spanish arrived in the 16th century. It became independent in 1822 as part of Gran Colombia and left it in 1830. It is named after the equator, which crosses it just north of Quito.
+
+EG
+names: Egypt
+old: United Arab Republic
+fact: The Fatimids founded it in 969. Its Al-Azhar is one of the oldest universities in the world.
+history: For about three thousand years pharaohs ruled the Nile valley and built the pyramids and great temples. Persians, Greeks, Romans, Arabs and Ottomans followed. Britain occupied it in 1882, and it became nominally independent in 1922 and a republic after the revolution of 1952.
+
+SV
+names: El Salvador
+fact: Its valley is called the Valley of the Hammocks because earthquakes shake it so often.
+history: The Pipil people called it Cuscatlán before the Spanish conquest. After independence in 1821 it grew rich on coffee, held by a few families. A civil war from 1980 to 1992 killed about 75,000 people.
+
+GQ
+names: Equatorial Guinea
+old: Spanish Guinea
+fact: Planned in the rainforest, it replaced the island port of Malabo as capital in 2026.
+history: Portugal claimed its islands in the 15th century and gave them to Spain in 1778. Spanish Guinea became independent in 1968, the only country in Africa with Spanish as an official language. Oil found in the 1990s made it one of the richest countries in Africa per person, while most of its people stayed poor.
+
+ER
+names: Eritrea
+fact: Known for its Italian modernist buildings, among them a gas station shaped like an airplane.
+history: Its coast belonged to the ancient kingdom of Aksum and later to the Ottomans. Italy made it a colony in 1890, and Britain took over in 1941. Joined to Ethiopia afterwards, it won independence in 1993 after a thirty-year war.
+
+EE
+names: Estonia
+fact: Called Reval for centuries, this Hanseatic port still has its medieval walls and towers.
+history: Danish and German knights conquered it in the 13th century, and German nobles held the land for centuries under Swedish and then Russian rule. Estonia became independent in 1918, was occupied by the Soviet Union in 1940 and regained independence in 1991. Its "Singing Revolution" brought hundreds of thousands together to sing for freedom.
+
+SZ
+names: Eswatini; Swaziland
+capitals: Mbabane; Lobamba
+old: Swaziland
+fact: The British made it the administrative center in 1902. Parliament sits in a nearby town.
+history: The Swazi kingdom took shape in the 18th and 19th centuries and kept its king under British rule. It became independent in 1968 and is one of the last absolute monarchies in the world. In 2018 the king renamed it Eswatini, "land of the Swazi".
+
+ET
+names: Ethiopia
+old: Abyssinia
+fact: Its name means "new flower", and the African Union has its headquarters here.
+history: The kingdom of Aksum, one of the great powers of the ancient world, adopted Christianity in the 4th century. Ethiopia defeated an Italian army at Adwa in 1896 and was never colonized, apart from five years of Italian occupation from 1936. Its last emperor, Haile Selassie, was overthrown in 1974.
+
+FJ
+names: Fiji
+fact: It took over from Levuka, the first colonial capital, which had no room to grow below its cliffs.
+history: Polynesians and Melanesians met in these islands. Fiji's chiefs handed the islands to Britain in 1874, and Britain brought workers from India to its sugar plantations. It became independent in 1970 and has seen several coups since.
+
+FI
+names: Finland
+fact: A Swedish king founded it in 1550 as a rival to the trading port across the gulf.
+history: For six centuries it was part of Sweden, and in 1809 it became a grand duchy of the Russian Empire. Finland declared independence in 1917, and a short civil war followed. It fought the Soviet Union in the Winter War of 1939 and stayed independent.
+
+FR
+names: France
+old: Gaul
+fact: Its best-known tower was built for a world's fair in 1889 and was meant to be temporary.
+history: Julius Caesar conquered Gaul, and the Franks, whose king Clovis united much of it around 500, gave the country its name. The revolution of 1789 ended the old monarchy, and Napoleon then conquered much of Europe. Since 1958 it has been governed as the Fifth Republic.
+
+GA
+names: Gabon
+fact: Its French name means "free town", after the freed captives who settled here in 1849.
+history: Portuguese sailors arrived in the 15th century and named it after the shape of its estuary, which reminded them of a hooded cloak, a gabão. France ruled it from the 19th century, and it became independent in 1960. Omar Bongo and then his son ruled it for more than half a century, until a coup in 2023.
+
+GM
+names: Gambia
+fact: Called Bathurst until 1973, it stands on an island where a river meets the Atlantic.
+history: It follows the Gambia River as a narrow strip inside Senegal, because the British held the river and the French the land around it. It became independent in 1965. Yahya Jammeh ruled it for 22 years and left after losing an election in 2016.
+
+GE
+names: Georgia
+fact: Legend says a king founded it after finding hot springs. Its name comes from the word for "warm".
+history: The kingdoms of Colchis and Iberia stood here in ancient times, and Georgia adopted Christianity in the 4th century. Its golden age came under Queen Tamar around 1200. Russia annexed it in the 19th century, and it became independent from the Soviet Union in 1991.
+
+DE
+names: Germany
+fact: A wall divided it from 1961 to 1989.
+history: For centuries it was divided into hundreds of states within the Holy Roman Empire, until Prussia united it in 1871. Under Hitler it started the Second World War and murdered six million Jews in the Holocaust. Divided after the war, it was reunited in 1990.
+
+GH
+names: Ghana
+old: Gold Coast
+fact: It grew from settlements around three forts built by the English, the Dutch and the Danes.
+history: The Ashanti Empire ruled much of it from Kumasi and grew rich on gold, and the British called their colony the Gold Coast. In 1957 it became the first colony in sub-Saharan Africa to win independence, led by Kwame Nkrumah.
+
+GR
+names: Greece
+fact: It hosted the first modern Olympics in 1896, below a hilltop temple from the fifth century BC.
+history: Ancient Greece gave the world democracy, philosophy and the Olympic Games. After centuries under Rome, Byzantium and the Ottomans, it won independence in a war that ended in 1830. In the 20th century it lived through occupation, civil war and a military dictatorship from 1967 to 1974.
+
+GD
+names: Grenada
+fact: It is built around a horseshoe-shaped harbor that was once a volcanic crater.
+history: The French settled it in the 17th century, and Britain took it in 1763. It became independent in 1974 and is known as the Spice Island for its nutmeg. In 1983 the United States invaded after a coup.
+
+GT
+names: Guatemala
+fact: It was founded after earthquakes ruined the old capital in 1773, on the site of the Maya city of Kaminaljuyu.
+history: It was a heartland of the Maya, whose city of Tikal rose in its northern forests. Spain conquered it in the 1520s, and it became independent in 1821. A civil war from 1960 to 1996 killed about 200,000 people, most of them Maya.
+
+GN
+names: Guinea
+fact: It began on Tombo Island and spread along the narrow Kaloum peninsula.
+history: The Mali Empire once ruled its upper Niger valley. In 1958 it was the only French colony to vote against staying in the French Community, and it became independent at once. Ahmed Sékou Touré ruled it until his death in 1984.
+
+GW
+names: Guinea-Bissau
+old: Portuguese Guinea
+fact: The Portuguese built it as a fortified port and slave-trading center on the Geba River.
+history: The Portuguese traded slaves along its rivers from the 15th century. Its war of independence, led by Amílcar Cabral, began in 1963, and the country declared independence in 1973. It has seen many coups since.
+
+GY
+names: Guyana
+old: British Guiana
+fact: Much of it lies below the high-tide level, behind a sea wall. Its cathedral is a tall wooden building.
+history: The Dutch founded plantations here, and Britain took over in the early 19th century and made it British Guiana. After slavery ended, many workers came from India, and their descendants are now the largest group. It became independent in 1966.
+
+HT
+names: Haiti
+old: Saint-Domingue
+fact: An earthquake in January 2010 destroyed its cathedral and its National Palace.
+history: Enslaved Africans rose up against France in 1791 and founded Haiti in 1804, the first free Black republic and the first country to end slavery for good. France later forced it to pay a huge sum for its independence. It has since suffered dictatorships, coups and disasters.
+
+HN
+names: Honduras
+fact: It began as a silver-mining settlement in the hills and merged with its neighbor Comayagüela.
+history: Copán in the west was one of the great cities of the Maya. Spain ruled it until independence in 1821. In the 20th century American fruit companies held so much power here that it gave rise to the phrase "banana republic".
+
+HU
+names: Hungary
+fact: It was formed in 1873 by joining three towns on the two banks of the Danube.
+history: Magyar tribes settled the Carpathian Basin in the late 9th century, and Stephen I was crowned its first king in 1000. The Ottomans held much of it for 150 years, and then the Habsburgs. It lost two thirds of its land after the First World War, and in 1956 its uprising against Soviet rule was crushed.
+
+IS
+names: Iceland
+fact: The northernmost capital of a sovereign state. Its name means "bay of smoke", after the steam of hot springs.
+history: Norse settlers arrived around 874, and in 930 they founded the Althing, one of the oldest parliaments in the world. Iceland later came under Norway and then Denmark. It became a republic in 1944.
+
+IN
+names: India
+fact: Edwin Lutyens and Herbert Baker planned it under British rule. It was inaugurated in 1931.
+history: The Indus Valley civilization built planned cities here more than four thousand years ago, and Hinduism and Buddhism began here. The Mughals ruled much of it from the 16th century, and then Britain. Gandhi led a nonviolent struggle that won independence in 1947, when British India was divided into India and Pakistan.
+
+ID
+names: Indonesia
+old: Dutch East Indies
+fact: Called Batavia under the Dutch, it is slowly sinking, and a new capital is being built on another island.
+history: Hindu and Buddhist kingdoms such as Srivijaya and Majapahit ruled these islands before Islam spread from the 13th century. The Dutch controlled them for about three centuries, first for their spices. Indonesia declared independence in 1945 and won it after four years of war.
+
+IR
+names: Iran
+old: Persia
+fact: The founder of the Qajar dynasty made this city below the Alborz mountains his capital.
+history: Cyrus the Great founded the Persian Empire in the 6th century BC, the largest the world had yet seen. Islam came with the Arab conquest in the 7th century, and the Safavids made Shia Islam the state religion around 1500. The revolution of 1979 overthrew the shah and made Iran an Islamic republic.
+
+IQ
+names: Iraq
+old: Mesopotamia
+fact: The caliph al-Mansur founded it in 762 as a round city on the Tigris.
+history: Between the Tigris and the Euphrates, Mesopotamia saw the first cities and the first writing, in Sumer. Babylon and Assyria rose here, and later Baghdad was the center of the Abbasid caliphate. Britain created the modern state after the First World War, and Saddam Hussein ruled it until the American-led invasion of 2003.
+
+IE
+names: Ireland; Republic of Ireland
+old: Hibernia
+fact: A Viking settlement whose name means "black pool". The Book of Kells is kept here.
+history: Celtic kingdoms and Christian monasteries flourished here, and the Vikings and then the Normans came. Under English rule, the Great Famine of the 1840s killed about a million people and drove another million abroad. Most of the island won independence in 1922, while Northern Ireland stayed in the United Kingdom.
+
+IL
+names: Israel
+fact: Holy to Jews, Christians and Muslims. Its status is disputed, and most embassies are in another city.
+history: It is the land of the ancient kingdoms of Israel and Judah. After Ottoman and then British rule, the State of Israel was declared in 1948, and wars with its Arab neighbors followed. The conflict with the Palestinians over the same land continues.
+
+IT
+names: Italy
+fact: A whole country lies inside it. Legend says twins raised by a she-wolf founded it.
+history: For centuries Rome ruled the lands around the Mediterranean. After its fall, Italy was split into city states and kingdoms, the home of the Renaissance, until it was united in 1861. It has been a republic since 1946.
+
+CI
+names: Ivory Coast; Côte d'Ivoire
+fact: A president turned his home village into this capital and gave it one of the largest churches in the world.
+history: The Baoulé and other kingdoms lived here before France made it a colony in 1893. Under Félix Houphouët-Boigny, president from independence in 1960 until 1993, it became the largest grower of cocoa in the world. Two civil wars followed after 2002.
+
+JM
+names: Jamaica
+fact: It was founded in 1692, after an earthquake destroyed nearby Port Royal. Reggae was born here.
+history: The Taíno called it Xaymaca, "land of wood and water". Spain held it until England took it in 1655, and it became one of the richest sugar colonies, worked by enslaved Africans. It became independent in 1962.
+
+JP
+names: Japan
+fact: A fishing village called Edo, it became the seat of the shoguns and was renamed in 1868.
+history: Emperors have reigned for many centuries, but from the 12th century warlords called shoguns held the real power. Japan closed itself to most foreigners for two centuries until 1853. It then modernized quickly, built an empire, and after its defeat in 1945 became a democracy.
+
+JO
+names: Jordan
+old: Transjordan
+fact: It was called Philadelphia in antiquity and still has a large Roman theater.
+history: The Nabataeans carved the city of Petra into its rocks, and Romans, Byzantines and Ottomans ruled it later. Britain created the emirate of Transjordan after the First World War. It became independent as a kingdom in 1946, ruled by the Hashemite family.
+
+KZ
+names: Kazakhstan
+fact: Its name simply means "capital". It took the role in 1997 and has been renamed several times.
+history: Nomads have herded on its steppe for thousands of years, and the Kazakh Khanate formed in the 15th century. Russia took the steppe in the 18th and 19th centuries, and the Soviet Union tested nuclear weapons here. It was the last republic to leave the Soviet Union, in 1991.
+
+KE
+names: Kenya
+old: British East Africa
+fact: It began in 1899 as a railway depot. Lions live in a national park at its edge.
+history: Arab and Persian traders built towns such as Lamu and Mombasa on its coast, where the Swahili language took shape. Britain made it a colony, and white settlers took the fertile highlands. After the Mau Mau uprising of the 1950s, Kenya became independent in 1963 under Jomo Kenyatta.
+
+KI
+names: Kiribati
+old: Gilbert Islands
+fact: A chain of islets joined by causeways, where US Marines fought a costly battle in 1943.
+history: Micronesian people settled these atolls, which are spread across the Pacific on both sides of the equator. Britain ruled them as the Gilbert and Ellice Islands, until the Ellice Islands split off as Tuvalu. Kiribati became independent in 1979, and its name is the local way of saying "Gilberts".
+
+XK
+names: Kosovo
+fact: Its Newborn monument was unveiled on independence day in 2008 and is repainted every year.
+history: Serbian kings built monasteries here in the Middle Ages, and the Ottomans defeated the Serbs at the Battle of Kosovo in 1389. Most of its people today are Albanians. After a war in 1998 and 1999 and years of United Nations administration, it declared independence from Serbia in 2008, which Serbia does not recognize.
+
+KW
+names: Kuwait
+fact: Its landmark is a group of three towers, two of them with large spheres that store water.
+history: The Al Sabah family has ruled this trading and pearling town since the 18th century, and it became a British protectorate in 1899. Oil was found in 1938, and Kuwait became independent in 1961. Iraq invaded it in 1990 and was driven out by an international coalition the next year.
+
+KG
+names: Kyrgyzstan
+old: Kirghizia
+fact: Called Frunze in Soviet times, it is thought to take its name from a paddle for churning fermented mare's milk.
+history: Kyrgyz nomads have lived in these mountains for centuries, and the Silk Road passed through them. Russia took the region in the 19th century, and it became a Soviet republic. Since independence in 1991, popular uprisings have overthrown several of its presidents.
+
+LA
+names: Laos
+fact: It lies on a bend of the Mekong. Its golden stupa, Pha That Luang, is the national symbol.
+history: The kingdom of Lan Xang, "a million elephants", was founded in 1353. Laos later came under Siam and then France. Independent since 1953, it was heavily bombed by the United States during the Vietnam War and has been a communist state since 1975.
+
+LV
+names: Latvia
+fact: It is known for one of the finest collections of Art Nouveau buildings in Europe.
+history: German crusaders conquered it in the 13th century, and it was later ruled by Poland, Sweden and Russia. Latvia became independent in 1918, was occupied by the Soviet Union in 1940, and regained independence in 1991.
+
+LB
+names: Lebanon
+fact: Inhabited for thousands of years. An explosion in its port devastated whole districts in August 2020.
+history: The Phoenicians built trading cities such as Byblos, Tyre and Sidon on this coast. Under the Ottomans and then France it became home to many religious communities side by side. It became independent in 1943, and a civil war from 1975 to 1990 tore the country apart.
+
+LS
+names: Lesotho
+old: Basutoland
+fact: It lies on the Caledon River, at the border. Its name means "place of red sandstone".
+history: King Moshoeshoe I gathered the Basotho in these mountains in the 19th century and asked Britain for protection against the Boers. It became the British protectorate of Basutoland and won independence in 1966. It is completely surrounded by South Africa.
+
+LR
+names: Liberia
+fact: Named after an American president, it was founded in 1822 for freed African Americans.
+history: Freed African Americans began settling here in the 1820s, and in 1847 Liberia declared itself independent, the first republic in Africa. Their descendants ruled the country for more than a century. Two civil wars between 1989 and 2003 killed about 250,000 people.
+
+LY
+names: Libya
+fact: The Phoenicians founded it as Oea. An arch of Marcus Aurelius still stands in its old town.
+history: Phoenicians, Greeks and Romans built cities on its coast, such as Leptis Magna and Cyrene. Italy made it a colony in 1911, and it became independent as a kingdom in 1951. Muammar Gaddafi ruled from 1969 until he was overthrown and killed in 2011.
+
+LI
+names: Liechtenstein
+fact: The ruling prince lives in a castle on the hillside above the town.
+history: The princes of Liechtenstein bought these two small lordships in 1699 and 1712, and they became a principality in 1719. It is one of the few countries without an army. It shares a customs union with Switzerland and uses the Swiss franc.
+
+LT
+names: Lithuania
+fact: Legend says a grand duke dreamed of an iron wolf howling on a hill here, and built a city.
+history: The Grand Duchy of Lithuania was the largest country in Europe in the 15th century and the last in Europe to become Christian. It joined Poland in a commonwealth and fell to Russia in 1795. Independent in 1918 and occupied by the Soviet Union in 1940, it was the first Soviet republic to declare independence, in 1990.
+
+LU
+names: Luxembourg
+fact: Once a great fortress with miles of tunnels, it is the seat of the European Court of Justice.
+history: Count Siegfried built a castle here in 963, and his descendants, the counts of Luxembourg, gave the Holy Roman Empire several emperors. It became a grand duchy in 1815. It was a founding member of the European communities and is one of the richest countries in the world.
+
+MG
+names: Madagascar
+old: Malagasy Republic
+fact: Its name means "city of the thousand", after the soldiers who guarded its hilltop palace.
+history: People from Borneo first settled it, followed by Africans and Arabs, and the Merina kingdom united most of it in the 19th century. France made it a colony in 1897, and it became independent in 1960. Most of its plants and animals, such as the lemurs, live nowhere else.
+
+MW
+names: Malawi
+old: Nyasaland
+fact: It replaced the old colonial capital of Zomba in 1975 and is named after a river.
+history: The Maravi kingdom gave it its name. The missionary David Livingstone reached Lake Malawi in 1859, and Britain made it the protectorate of Nyasaland. Hastings Banda led it to independence in 1964 and ruled it until 1994.
+
+MY
+names: Malaysia
+old: Malaya
+fact: Its name means "muddy confluence". Its twin towers were once the tallest buildings in the world.
+history: Malacca was a powerful trading sultanate before the Portuguese took it in 1511, followed by the Dutch and the British. Malaya became independent in 1957 and joined with Sabah, Sarawak and Singapore to form Malaysia in 1963. Singapore left two years later.
+
+MV
+names: Maldives
+fact: One of the most densely populated islands in the world, it is joined by a bridge to its airport.
+history: Buddhist kings ruled these coral islands until they converted to Islam in 1153. The Maldives were a British protectorate until independence in 1965. Most of the islands are less than two meters above the sea, which makes rising seas a threat to the whole country.
+
+ML
+names: Mali
+old: French Sudan
+fact: Its name comes from the Bambara words for "crocodile river".
+history: The Mali Empire ruled much of West Africa in the 14th century, and its ruler Mansa Musa made a famous pilgrimage to Mecca. Timbuktu was a center of trade and learning. France ruled it as French Sudan, and it became independent in 1960.
+
+MT
+names: Malta
+fact: The Knights of St. John built it after the siege of 1565 and named it after their Grand Master.
+history: Its stone temples are among the oldest free-standing buildings in the world. The Knights of St. John ruled from 1530, and Britain from 1800. Malta was awarded the George Cross for its resistance during the Second World War and became independent in 1964.
+
+MH
+names: Marshall Islands
+fact: A coral atoll whose lagoon was a large American naval base in 1944.
+history: Marshallese navigators crossed between these atolls using stick charts of the ocean swells. Spain, Germany and Japan ruled the islands before the United States took them in 1944. The United States tested nuclear weapons at Bikini and Enewetak, and the country became independent in 1986.
+
+MR
+names: Mauritania
+fact: It was a small village until it was chosen as the capital in the late 1950s, on the edge of the Sahara.
+history: Berber and Arab nomads lived here, and the Almoravid movement that conquered Morocco and Spain began in this region in the 11th century. France made it a colony, and it became independent in 1960. In 1981 it was one of the last countries to abolish slavery.
+
+MU
+names: Mauritius
+old: Isle de France
+fact: Indentured laborers landed at its Aapravasi Ghat, now a World Heritage Site.
+history: Arab sailors knew the island, but nobody lived on it until the Dutch arrived in 1598 and named it after Prince Maurice. The dodo lived only here and died out within a century. After French and British rule it became independent in 1968.
+
+MX
+names: Mexico
+old: New Spain
+fact: It is built on the ruins of the Aztec city of Tenochtitlan, on a former lake bed, and is slowly sinking.
+history: The Olmec, Maya and Aztecs built great civilizations here. Spain conquered the Aztec Empire in 1521 and ruled New Spain for three centuries. Mexico became independent in 1821, lost half its territory to the United States in 1848, and went through a revolution from 1910.
+
+FM
+names: Micronesia; Federated States of Micronesia
+fact: It lies on the island of Pohnpei, home to the ruins of Nan Madol, a city on artificial islets.
+history: Its four states, Yap, Chuuk, Pohnpei and Kosrae, are spread across the western Pacific. Spain, Germany and Japan ruled the islands, and the United States after the Second World War. It became independent in 1986.
+
+MD
+names: Moldova
+fact: It is called the white city, after its buildings of limestone quarried nearby.
+history: Its land between the Prut and the Dniester was part of the principality of Moldavia. Russia annexed it in 1812, and it later belonged to Romania and then to the Soviet Union. Since independence in 1991, the region of Transnistria has been outside its control.
+
+MC
+names: Monaco
+capitals: Monaco; Monte Carlo; Monaco City; Monaco-Ville
+fact: Once a year its streets become a Formula One circuit.
+history: The Grimaldi family seized the rock of Monaco in 1297 and still rule it. It gave up most of its land to France in 1861 and then grew rich from the casino of Monte Carlo. It is the second smallest country in the world.
+
+MN
+names: Mongolia
+fact: The coldest capital in the world. It began as a monastery of tents that moved from place to place.
+history: Genghis Khan united the Mongol tribes in 1206 and founded the largest land empire in history. Later the region came under the Qing dynasty of China. Mongolia declared independence in 1911, became a communist state in 1924 and a democracy in 1990.
+
+ME
+names: Montenegro
+fact: It was called Titograd from 1946 to 1992.
+history: Its rulers, many of them prince-bishops, kept their mountains free of the Ottomans for centuries. Montenegro was recognized as independent in 1878, joined Yugoslavia after the First World War, and became independent again in 2006.
+
+MA
+names: Morocco
+fact: The unfinished Hassan Tower stands here, part of a mosque abandoned in 1199.
+history: Berber dynasties such as the Almoravids and the Almohads ruled from here over North Africa and Spain. France and Spain divided it into protectorates in 1912. It became independent in 1956 and is a kingdom ruled by the Alaouite dynasty.
+
+MZ
+names: Mozambique
+fact: It was called Lourenço Marques under the Portuguese. Its domed railway station is a landmark.
+history: Swahili traders lived on its coast before Vasco da Gama arrived in 1498. Portugal ruled it until independence in 1975, after a ten-year war. A civil war followed until 1992.
+
+MM
+names: Myanmar; Burma
+old: Burma
+fact: The military government moved here in 2005. It is known for very wide, nearly empty roads.
+history: The kingdom of Pagan united the country in the 11th century and built thousands of temples. Britain conquered Burma in three wars in the 19th century. It became independent in 1948, and the military has ruled for most of the time since.
+
+NA
+names: Namibia
+old: South West Africa
+fact: Its Lutheran Christ Church and three small castles date from German colonial rule.
+history: Germany made it a colony in 1884 and killed most of the Herero and many of the Nama in a genocide from 1904. South Africa ruled it after the First World War. Namibia became independent in 1990.
+
+NR
+names: Nauru
+capitals: Yaren
+old: Pleasant Island
+fact: The country has no official capital, but parliament and the airport are in this district.
+history: Micronesian and Polynesian people settled this single island long ago. Germany and then Australia ran it, and the mining of its phosphate left most of the island barren. It became independent in 1968 and is one of the smallest countries in the world.
+
+NP
+names: Nepal
+fact: A young girl worshiped as a living goddess, the Kumari, lives beside its old royal palace.
+history: Gautama Buddha was born at Lumbini in its south. Prithvi Narayan Shah united the country in the 18th century, and it was never colonized. After a civil war, Nepal ended its monarchy in 2008.
+
+NL
+names: Netherlands; Holland
+fact: It is known for its ring of seventeenth-century canals. The government sits in another city.
+history: Much of the country lies below sea level and was won from the sea with dikes and windmills. It broke away from Spain in a revolt that began in 1568, and in the 17th century it was the greatest trading power in the world. It has been a kingdom since 1815.
+
+NZ
+names: New Zealand; Aotearoa
+fact: The southernmost capital of a sovereign state, known for its strong winds.
+history: The Māori arrived from Polynesia around 1300, among the last people to settle a large land. Māori chiefs and Britain signed the Treaty of Waitangi in 1840. In 1893 it became the first country where women won the right to vote.
+
+NI
+names: Nicaragua
+fact: An earthquake in 1972 destroyed most of its center. Ancient human footprints are preserved near its lake.
+history: Spain ruled it until 1821, and the American William Walker briefly made himself its president in 1856. The Somoza family ruled from 1936 until the Sandinista revolution of 1979. A war with the US-backed Contras followed in the 1980s.
+
+NE
+names: Niger
+fact: It was a small riverside settlement until the French made it the capital for good in 1926.
+history: The Songhai Empire and the sultanate of Agadez ruled parts of it, and caravans crossed it toward the Mediterranean. France made it a colony, and it became independent in 1960. Uranium mines and frequent coups have marked its recent history.
+
+NG
+names: Nigeria
+fact: It was planned at the center of the country and became the capital in 1991. Aso Rock rises above it.
+history: The Nok culture made terracotta figures here more than two thousand years ago, and kingdoms such as Benin, Oyo and the Hausa states followed. Britain joined the north and the south into one colony in 1914. Nigeria became independent in 1960, and a civil war over Biafra followed from 1967 to 1970.
+
+KP
+names: North Korea; DPRK
+fact: A huge pyramid-shaped hotel that has never opened stands over it, and its metro is among the deepest in the world.
+history: Japan ruled Korea from 1910 to 1945, and after the war the Soviet Union and the United States divided it. Kim Il Sung founded North Korea in 1948 and invaded the South in 1950. His son and his grandson have ruled the country since.
+
+MK
+names: North Macedonia; Macedonia
+fact: Mother Teresa was born here. An earthquake in 1963 destroyed most of the city.
+history: Much of it belonged to ancient Paeonia and then to the Macedonian kingdom of Philip II, and later to the Ottoman Empire for five centuries. It became independent from Yugoslavia in 1991. After a long dispute with Greece over its name, it became North Macedonia in 2019.
+
+NO
+names: Norway
+fact: It was called Christiania, later Kristiania, until 1925. The Nobel Peace Prize is awarded here.
+history: Harald Fairhair united Norway in the late 9th century, and its Vikings sailed as far as North America. It was ruled from Denmark for four centuries and then shared a king with Sweden until 1905. Oil found in the North Sea in 1969 made it one of the richest countries in the world.
+
+OM
+names: Oman
+fact: Two old forts rebuilt by the Portuguese guard its harbor between rocky hills.
+history: Its sailors traded across the Indian Ocean, and in the 19th century its sultan also ruled Zanzibar and parts of the East African coast. Sultan Qaboos came to power in 1970 and modernized the country during his long reign.
+
+PK
+names: Pakistan
+fact: The Greek architect Doxiadis planned it in the 1960s. The Faisal Mosque stands at the foot of its hills.
+history: The Indus Valley civilization built cities such as Mohenjo-daro here. Pakistan was created in 1947 as a homeland for the Muslims of British India. Its eastern part broke away as Bangladesh in 1971.
+
+PW
+names: Palau
+fact: The least populous capital of a sovereign state. Its capitol building opened in 2006.
+history: People have lived on these islands for thousands of years. Spain, Germany and Japan ruled them, and in 1944 the United States fought a hard battle on Peleliu. Palau became independent in 1994, freely associated with the United States.
+
+PS
+names: Palestine; State of Palestine
+capitals: Ramallah; East Jerusalem; Jerusalem
+fact: The government works here, but the state claims another city as its capital.
+history: The land between the Jordan River and the Mediterranean was ruled by many empires, last by the Ottomans and then by Britain. After the war of 1948 many Palestinians became refugees, and Israel occupied the West Bank and Gaza in 1967. The Palestinian Authority, set up in 1994, governs parts of the West Bank, and many countries recognize Palestine as a state.
+
+PA
+names: Panama
+fact: The privateer Henry Morgan sacked the first city in 1671, and it was rebuilt a short distance away.
+history: Spain made its narrow isthmus the route for the silver of Peru, carried overland between the two oceans. Panama broke away from Colombia in 1903 with American support, and the United States built the canal, which opened in 1914. Panama took full control of the canal in 1999.
+
+PG
+names: Papua New Guinea; PNG
+fact: No road links it to the country's other large towns.
+history: People reached New Guinea at least 50,000 years ago, and more than 800 languages are spoken in the country today. Germany ruled the north and Britain, then Australia, the south. It became independent from Australia in 1975.
+
+PY
+names: Paraguay
+fact: Called the Mother of Cities, because expeditions left from here to found many others.
+history: Jesuit missions gathered the Guaraní people into large settlements here in the 17th and 18th centuries. In the War of the Triple Alliance, from 1864 to 1870, Paraguay lost most of its men. It is one of the few countries where most people speak an indigenous language, Guaraní.
+
+PE
+names: Peru
+fact: Francisco Pizarro founded it in 1535 as the City of Kings.
+history: Cultures such as the Nazca and the Moche flourished here long before the Inca built the largest empire in the Americas, ruled from Cusco. Spain conquered it in the 1530s, and Peru declared independence in 1821.
+
+PH
+names: Philippines
+fact: Galleons sailed from here to Acapulco. Its walled district, Intramuros, was the center of Spanish rule.
+history: Ferdinand Magellan reached the islands in 1521, and Spain ruled them for more than three centuries and named them after Philip II. The United States took over in 1898, and the Philippines became independent in 1946. The People Power revolution ended the rule of Ferdinand Marcos in 1986.
+
+PL
+names: Poland
+fact: Destroyed in the Second World War, its old town was rebuilt with the help of eighteenth-century paintings.
+history: Poland became Christian in 966, and its commonwealth with Lithuania was one of the largest states in Europe. Russia, Prussia and Austria divided it in the late 18th century, and it reappeared in 1918. Germany's invasion in 1939 started the Second World War, and the Solidarity movement helped end communist rule in 1989.
+
+PT
+names: Portugal
+old: Lusitania
+fact: An earthquake, a tsunami and fires destroyed most of it on All Saints' Day in 1755.
+history: Its borders have barely changed since the 13th century, among the oldest in Europe. Its sailors opened the sea route to India and claimed Brazil, building one of the first global empires. The Carnation Revolution of 1974 ended almost half a century of dictatorship.
+
+QA
+names: Qatar
+fact: Its Museum of Islamic Art, designed by I. M. Pei, stands on its own island off the waterfront.
+history: For centuries it lived from pearling and fishing. The Al Thani family has ruled since the 19th century, and Qatar became independent from Britain in 1971. Natural gas made it one of the richest countries in the world, and it hosted the football World Cup in 2022.
+
+CG
+names: Republic of the Congo; Congo; Congo-Brazzaville
+fact: It was the capital of Free France during the Second World War, and faces another capital across a river.
+history: The Kongo, Loango and Teke kingdoms ruled here. The explorer Pierre Savorgnan de Brazza won it for France in the 1880s. It became independent in 1960 and was a Marxist state for about two decades.
+
+RO
+names: Romania
+old: Dacia
+fact: Its Palace of the Parliament is the heaviest building in the world.
+history: Rome conquered Dacia in 106, and the Romanian language comes from Latin. Wallachia and Moldavia united in 1859, and Transylvania joined them in 1918. The communist dictator Nicolae Ceaușescu was overthrown and executed in 1989.
+
+RU
+names: Russia; Russian Federation
+old: Muscovy
+fact: Much of it burned in 1812, just as Napoleon's army marched in.
+history: Kievan Rus' was founded in the 9th century, and Moscow later rose to unite the Russian lands. The tsars built an empire across northern Asia to the Pacific. The revolution of 1917 led to the Soviet Union, which broke up in 1991.
+
+RW
+names: Rwanda
+fact: The German official Richard Kandt founded it in 1907, on hills near the center of the country.
+history: The Kingdom of Rwanda ruled these hills for centuries before Germany and then Belgium took control. It became independent in 1962. In the genocide of 1994, about 800,000 people, most of them Tutsi, were killed in about a hundred days.
+
+KN
+names: Saint Kitts and Nevis; Saint Kitts
+fact: Its central square, the Circus, is modeled on Piccadilly Circus in London.
+history: The English founded their first Caribbean colony here in 1623, and the French settled on the same island soon after. The two powers shared and fought over it until Britain won it in 1783. It became independent in 1983 and is the smallest country in the Americas.
+
+LC
+names: Saint Lucia
+fact: Named after a French minister of the navy, it is the birthplace of the poet Derek Walcott.
+history: Britain and France fought over it so often that it changed hands fourteen times. Britain held it from 1814, and it became independent in 1979. It has produced two Nobel prize winners, a remarkable number for its size.
+
+VC
+names: Saint Vincent and the Grenadines; Saint Vincent
+fact: Known as the City of Arches, it has one of the oldest botanical gardens in the Western Hemisphere.
+history: The Kalinago and the Garifuna resisted European settlement here for a long time. Britain gained control in the 18th century and deported many Garifuna to Central America in 1797. It became independent in 1979.
+
+WS
+names: Samoa
+old: Navigator Islands
+fact: Robert Louis Stevenson spent his last years near here and is buried on a hill above the town.
+history: Polynesians settled Samoa about three thousand years ago. Germany ruled the western islands from 1900, and New Zealand from 1914. In 1962 Samoa became the first Pacific island country to regain independence.
+
+SM
+names: San Marino
+capitals: San Marino; City of San Marino
+fact: It stands on Monte Titano, and its three towers appear on the flag.
+history: Tradition says a stonemason named Marinus founded it in 301 as a refuge for Christians. It is the oldest republic in the world that still exists. It stayed independent when Italy was united around it.
+
+ST
+names: São Tomé and Príncipe; São Tomé
+fact: Its sixteenth-century Portuguese fort is now the national museum.
+history: Nobody lived on the islands when the Portuguese arrived around 1470. They became one of the first plantation economies, growing sugar and later cocoa with enslaved Africans. São Tomé and Príncipe became independent in 1975.
+
+SA
+names: Saudi Arabia
+old: Hejaz and Nejd
+fact: Its name means "gardens". Ibn Saud captured its Masmak fortress in 1902.
+history: Islam began in Mecca and Medina in the 7th century. In 1932 Ibn Saud united most of the Arabian Peninsula as Saudi Arabia. Oil was found in 1938 and made it one of the richest countries in the world.
+
+SN
+names: Senegal
+fact: It lies on the westernmost tip of the African mainland, facing the island of Gorée.
+history: The Jolof Empire and other kingdoms ruled here before France made it the base of its West African empire. It became independent in 1960 under the poet Léopold Sédar Senghor. It is one of the few countries in Africa that have never had a coup.
+
+RS
+names: Serbia
+fact: Its name means "white city", and it stands where the Sava meets the Danube.
+history: Medieval Serbia reached its height under Tsar Stefan Dušan in the 14th century before falling to the Ottomans. It won its independence in the 19th century and led the creation of Yugoslavia in 1918. Yugoslavia broke up in the 1990s, and Serbia separated from Montenegro in 2006.
+
+SC
+names: Seychelles
+fact: Its silver clock tower is a copy of one in London.
+history: Nobody lived on the islands until French settlers arrived in 1770. Britain took them in 1814, and they became independent in 1976. The giant tortoises of Aldabra and the coco de mer palm live here.
+
+SL
+names: Sierra Leone
+fact: Formerly enslaved people settled here in 1792. Its symbol was a giant cotton tree, felled by a storm in 2023.
+history: Portuguese sailors named its mountains Serra Leoa, "lion mountains". Britain made it a colony, and it became independent in 1961. A civil war from 1991 to 2002 was fueled by diamonds.
+
+SG
+names: Singapore
+capitals: Singapore
+old: Temasek
+fact: A city-state at the tip of the Malay Peninsula, where Stamford Raffles set up a trading post in 1819.
+history: It grew from a British trading post into one of the busiest ports in the world. Japan occupied it during the Second World War. It joined Malaysia in 1963, was expelled two years later, and became an independent city-state.
+
+SK
+names: Slovakia
+fact: The only national capital that borders two other countries. Kings of Hungary were crowned here.
+history: For a thousand years it was part of the Kingdom of Hungary. It joined the Czechs in Czechoslovakia in 1918 and became independent after the peaceful split of 1993. It joined the European Union in 2004.
+
+SI
+names: Slovenia
+fact: The dragon is its symbol, and the architect Jože Plečnik shaped its bridges and riverbanks.
+history: For centuries it belonged to the Habsburgs, and its people kept their Slavic language. It joined Yugoslavia after the First World War and declared independence in 1991, followed by a war of ten days. It was the first former Yugoslav republic to join the European Union, in 2004.
+
+SB
+names: Solomon Islands
+fact: It grew from an American base on Guadalcanal, after the battle there in the Second World War.
+history: Spanish sailors named the islands in 1568, hoping they held the gold of King Solomon. Britain ruled them from the 1890s, and they became independent in 1978. About seventy languages are spoken on its islands.
+
+SO
+names: Somalia
+fact: Ibn Battuta visited this rich trading port on the Indian Ocean in 1331.
+history: Somali traders sailed from its coast for centuries, and the ancient Egyptians may have known it as the land of Punt. Britain and Italy divided it, and the two parts united as Somalia in 1960. After the government collapsed in 1991 the country broke into rival regions, and Somaliland in the north rules itself.
+
+ZA
+names: South Africa
+capitals: Pretoria; Cape Town; Bloemfontein; Tshwane
+fact: One of its country's three capitals, it is the seat of the executive and is known for its jacaranda trees.
+history: The Dutch founded a station at the Cape in 1652, and Britain later took the Cape and fought the Boers for the gold and diamonds of the interior. From 1948 the system of apartheid separated people by race. Nelson Mandela became the first president elected by all citizens in 1994.
+
+KR
+names: South Korea; Republic of Korea
+fact: The Joseon kings built five palaces here, north of the Han River.
+history: Korea was ruled by kingdoms for many centuries, the last of them the Joseon dynasty. After Japanese rule and the division of the country, the Korean War lasted from 1950 to 1953. South Korea then grew from one of the poorest countries into a rich democracy.
+
+SS
+names: South Sudan
+fact: It lies on the White Nile and became the capital of a new state in 2011.
+history: Its peoples, among them the Dinka and the Nuer, were ruled as part of Sudan under Britain and Egypt. Two long civil wars with the north followed. South Sudan became independent in 2011, the newest country in the world.
+
+ES
+names: Spain
+old: Hispania
+fact: Philip II moved his court here in 1561. The Prado holds paintings by Velázquez and Goya.
+history: Romans, Visigoths and Muslim rulers held it before the Christian kingdoms reconquered it, ending with Granada in 1492. That year Columbus sailed for Spain, which built an empire across the Americas. After a civil war, Franco ruled until 1975, and then the country became a democracy.
+
+LK
+names: Sri Lanka
+capitals: Sri Jayawardenepura Kotte; Sri Jayewardenepura Kotte; Kotte; Colombo
+old: Ceylon
+fact: Its parliament stands on an island in a lake, next to a much larger commercial city.
+history: Buddhism arrived in the 3rd century BC, and kingdoms such as Anuradhapura built great stupas and reservoirs. Portugal, the Netherlands and Britain ruled the coast and later the whole island, called Ceylon. It became independent in 1948, and a civil war with the Tamil Tigers lasted until 2009.
+
+SD
+names: Sudan
+fact: It stands where the Blue Nile and the White Nile meet.
+history: The kingdom of Kush ruled here and even conquered Egypt, and it left more pyramids than Egypt has. Britain and Egypt ruled Sudan together until independence in 1956. Civil wars led to the separation of South Sudan in 2011, and a new war began in 2023.
+
+SR
+names: Suriname
+old: Dutch Guiana
+fact: Its center has Dutch wooden buildings, and a synagogue and a mosque stand side by side.
+history: The Dutch traded New Amsterdam, today New York, for this colony in 1667. Its plantations used enslaved Africans and later workers from India, Java and China. It became independent in 1975, and Dutch is still its official language.
+
+SE
+names: Sweden
+fact: It is spread over fourteen islands where Lake Mälaren meets the Baltic Sea.
+history: Swedish Vikings sailed east along the rivers of Russia. In the 17th century Sweden was a great power around the Baltic Sea. It has not fought a war since 1814.
+
+CH
+names: Switzerland
+old: Helvetia
+fact: Einstein worked at the patent office here. Officially it is only the "federal city".
+history: The Old Swiss Confederacy began with an alliance of three valleys in 1291. Switzerland has been neutral since 1815, and it is governed by its cantons and frequent popular votes. It has four national languages: German, French, Italian and Romansh.
+
+SY
+names: Syria
+fact: Its Umayyad Mosque is said to hold the head of John the Baptist.
+history: Damascus and Aleppo are among the oldest inhabited cities in the world, and Damascus was the capital of the Umayyad caliphate. Syria became independent from France in 1946. A civil war began in 2011, and the Assad government fell in 2024.
+
+TW
+names: Taiwan
+old: Formosa
+fact: Its tallest skyscraper, shaped like a stalk of bamboo, was once the tallest building in the world.
+history: Austronesian peoples have lived on Taiwan for thousands of years. The Dutch and the Qing dynasty ruled it, and then Japan from 1895 to 1945. After losing the civil war in 1949, the government of the Republic of China moved here, and Taiwan later became a democracy.
+
+TJ
+names: Tajikistan
+fact: Its name means "Monday", after the weekly market once held here.
+history: The Persian Samanid dynasty, which made Bukhara and Samarkand centers of learning, rose here in the 9th century. Russia took the region in the 19th century, and it became a Soviet republic. After independence in 1991 a civil war lasted until 1997.
+
+TZ
+names: Tanzania
+old: Tanganyika
+fact: It was chosen as the capital in the 1970s for its central position, but the move from the coast took decades.
+history: Swahili towns such as Kilwa traded across the Indian Ocean, and Zanzibar was ruled by the sultans of Oman. Germany and then Britain ruled the mainland as Tanganyika. It became independent in 1961 and united with Zanzibar in 1964 as Tanzania.
+
+TH
+names: Thailand
+old: Siam
+fact: Its full ceremonial name is the longest place name in the world.
+history: The kingdoms of Sukhothai and Ayutthaya ruled here, and Siam was the only country in Southeast Asia never colonized by Europeans. It became a constitutional monarchy in 1932 and changed its name to Thailand in 1939.
+
+TG
+names: Togo
+fact: It lies right on the border with Ghana and is known for its market of voodoo charms.
+history: Germany made Togoland a colony in 1884, and after the First World War it was split between France and Britain. The French part became independent as Togo in 1960. Gnassingbé Eyadéma ruled from 1967 until 2005, and his son has ruled since.
+
+TO
+names: Tonga
+old: Friendly Islands
+fact: The white wooden palace of its kings stands on the waterfront.
+history: A line of kings has ruled Tonga for more than a thousand years, and their power once reached other islands. Tonga was a British protected state but never lost its monarchy. It became fully independent in 1970.
+
+TT
+names: Trinidad and Tobago; Trinidad
+fact: The steelpan was born in its neighborhoods, and its Carnival fills the streets before Lent.
+history: Columbus named Trinidad in 1498. Britain took it from Spain in 1797 and later joined it with Tobago. Workers from India came after slavery ended, and the country became independent in 1962. Oil and gas made it one of the richest countries in the Caribbean.
+
+TN
+names: Tunisia
+fact: The ruins of Carthage lie in its suburbs.
+history: Carthage ruled the western Mediterranean from here until Rome destroyed it in 146 BC. Arab dynasties and the Ottomans followed, and France made it a protectorate in 1881. It became independent in 1956, and its revolution in 2011 started the Arab Spring.
+
+TR
+names: Turkey; Türkiye
+fact: Atatürk made it the capital in 1923 and is buried here. Angora wool is named after it.
+history: Anatolia was home to the Hittites, then to Greek cities, Rome and Byzantium. The Ottomans took Constantinople in 1453 and ruled a great empire for centuries. After the First World War, Atatürk founded the modern republic in 1923.
+
+TM
+names: Turkmenistan
+fact: It is known for its white marble buildings. An earthquake destroyed the earlier city in 1948.
+history: The oasis city of Merv was one of the largest cities in the world in the 12th century. Russia conquered the region in the 1880s, and it became a Soviet republic. Since independence in 1991 it has been one of the most closed countries in the world.
+
+TV
+names: Tuvalu
+old: Ellice Islands
+fact: On this narrow atoll the runway serves as a playing field when no plane is due.
+history: Polynesian people settled these low atolls. Britain ruled them as the Ellice Islands, together with the Gilberts, until they separated in 1975. Tuvalu became independent in 1978 and earns money from its internet domain, .tv.
+
+UG
+names: Uganda
+fact: Its name comes from the impala that once grazed on its hills.
+history: The kingdoms of Buganda, Bunyoro and others ruled here before Britain made it a protectorate in 1894. It became independent in 1962. Idi Amin ruled it brutally from 1971 to 1979.
+
+UA
+names: Ukraine
+fact: Its Saint Sophia Cathedral and its cave monastery date from the eleventh century.
+history: Kyiv was the center of Kievan Rus' in the Middle Ages. Its lands were later divided among Poland-Lithuania, Russia and Austria, and millions died in the famine of 1932 and 1933. It became independent in 1991, and Russia invaded in 2014 and again in 2022.
+
+AE
+names: United Arab Emirates; UAE; Emirates
+old: Trucial States
+fact: Its name means "father of the gazelle". It stands on an island and has a branch of the Louvre.
+history: Seven sheikhdoms on the Gulf, once known for pearling, became British protected states. They united as the United Arab Emirates in 1971 and 1972, after oil was found. Dubai and Abu Dhabi grew from small towns into big cities within a few decades.
+
+GB
+names: United Kingdom; UK; Great Britain; Britain
+old: Albion
+fact: The prime meridian passes through it, and its underground railway was the first in the world.
+history: England and Scotland united in 1707, and Ireland joined in 1801. Britain led the Industrial Revolution and built the largest empire in history. Most of Ireland left in 1922, and the country left the European Union in 2020.
+
+US
+names: United States; United States of America; USA; US; America
+fact: The French-born engineer Pierre L'Enfant planned it. It belongs to no state.
+history: Native Americans lived here for thousands of years before European colonies. Thirteen British colonies declared independence in 1776. The country grew westward to the Pacific, fought a civil war over slavery from 1861 to 1865, and became the leading world power after 1945.
+
+UY
+names: Uruguay
+old: Banda Oriental
+fact: The first football World Cup final was played here in 1930.
+history: Spain and Portugal fought over this land on the Río de la Plata. Uruguay became independent in 1828, as a buffer between Argentina and Brazil. In the early 20th century it built one of the first welfare states in the world.
+
+UZ
+names: Uzbekistan
+fact: It was rebuilt as a model Soviet city after an earthquake in 1966, with richly decorated metro stations.
+history: Samarkand and Bukhara were great cities on the Silk Road, and Timur ruled a vast empire from Samarkand in the 14th century. Russia conquered the region in the 19th century, and it became a Soviet republic. It became independent in 1991.
+
+VU
+names: Vanuatu
+old: New Hebrides
+fact: Once called Franceville, it declared itself independent in 1889 and gave women the vote.
+history: Melanesian people have lived here for about three thousand years. Britain and France ruled it together as the New Hebrides, each with its own laws and police. It became independent in 1980.
+
+VA
+names: Vatican City; Vatican; Holy See
+capitals: Vatican City; Vatican
+fact: City and country are one. It is the smallest state in the world, protected by the Swiss Guard.
+history: The popes ruled the Papal States in central Italy for more than a thousand years, until Italy took Rome in 1870. The Lateran Treaty of 1929 created Vatican City as an independent state. It is ruled by the pope, the head of the Catholic Church.
+
+VE
+names: Venezuela
+fact: Simón Bolívar was born here, in a mountain valley close to the Caribbean.
+history: Spanish explorers named it "little Venice" after the houses on stilts they saw in a lake on its coast. Simón Bolívar led it to independence, won in 1821. Oil found in the early 20th century made it rich, but it has suffered a deep crisis since the 2010s.
+
+VN
+names: Vietnam
+fact: Ho Chi Minh lies in a mausoleum here. Its Temple of Literature was founded in 1070.
+history: Chinese dynasties ruled the north for a thousand years until Vietnam won independence in 938. France made it a colony in the 19th century. After wars against France and the United States, it was reunited under communist rule in 1975.
+
+YE
+names: Yemen
+fact: Its old city has earthen tower houses decorated with white gypsum.
+history: The kingdom of Saba, linked to the Queen of Sheba, grew rich on the incense trade. North and South Yemen were separate states until they united in 1990. A civil war has divided the country since 2014.
+
+ZM
+names: Zambia
+old: Northern Rhodesia
+fact: It replaced Livingstone as the colonial capital in 1935 because of its central position.
+history: Britain ruled it as Northern Rhodesia, and its copper mines became among the richest in the world. It became independent in 1964 under Kenneth Kaunda. It is named after the Zambezi River.
+
+ZW
+names: Zimbabwe
+old: Rhodesia
+fact: It was founded in 1890 as Fort Salisbury and took its present name in 1982.
+history: Great Zimbabwe, a stone city built between the 11th and 15th centuries, gave the country its name. The company of Cecil Rhodes took the land in the 1890s, and white settlers declared Rhodesia independent in 1965. After a war, Zimbabwe became independent in 1980.

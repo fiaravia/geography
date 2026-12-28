@@ -1,0 +1,948 @@
+RIVER|Nile|EG SD SS UG
+RIVER|Amazon|BR PE CO
+RIVER|Yangtze|CN
+RIVER|Mississippi|US
+RIVER|Missouri|US
+RIVER|Yenisei|RU
+RIVER|Yellow River|CN
+RIVER|Ob|RU
+RIVER|Irtysh|RU KZ CN
+RIVER|Lena|RU
+RIVER|Amur|RU CN
+RIVER|Volga|RU
+RIVER|Ural|RU KZ
+RIVER|Don|RU
+RIVER|Dnieper|UA BY RU
+RIVER|Dniester|UA MD
+RIVER|Danube|DE AT SK HU HR RS RO BG MD UA
+RIVER|Rhine|CH LI AT DE FR NL
+RIVER|Elbe|DE CZ
+RIVER|Oder|PL DE CZ
+RIVER|Vistula|PL
+RIVER|Seine|FR
+RIVER|Loire|FR
+RIVER|Rhône|CH FR
+RIVER|Garonne|FR ES
+RIVER|Ebro|ES
+RIVER|Tagus|ES PT
+RIVER|Douro|ES PT
+RIVER|Guadalquivir|ES
+RIVER|Po|IT
+RIVER|Tiber|IT
+RIVER|Thames|GB
+RIVER|Shannon|IE
+RIVER|Tigris|TR SY IQ
+RIVER|Euphrates|TR SY IQ
+RIVER|Jordan|LB SY IL JO PS
+RIVER|Amu Darya|TJ AF TM UZ
+RIVER|Syr Darya|KZ UZ TJ
+RIVER|Indus|PK IN CN
+RIVER|Ganges|IN BD
+RIVER|Brahmaputra|CN IN BD
+RIVER|Godavari|IN
+RIVER|Krishna|IN
+RIVER|Mekong|CN MM LA TH KH VN
+RIVER|Salween|CN MM TH
+RIVER|Irrawaddy|MM
+RIVER|Chao Phraya|TH
+RIVER|Congo|CD CG AO
+RIVER|Niger|GN ML NE BJ NG
+RIVER|Blue Nile|ET SD
+RIVER|Zambezi|ZM AO NA BW ZW MZ
+RIVER|Orange|LS ZA NA
+RIVER|Limpopo|ZA BW ZW MZ
+RIVER|Okavango|AO NA BW
+RIVER|Senegal|ML MR SN
+RIVER|Volta|GH BF CI
+RIVER|Orinoco|VE CO
+RIVER|Paraná|BR PY AR
+RIVER|Paraguay|BR BO PY AR
+RIVER|Uruguay|BR AR UY
+RIVER|Madeira|BR BO
+RIVER|São Francisco|BR
+RIVER|Magdalena|CO
+RIVER|Rio Grande|US MX
+RIVER|Colorado|US MX
+RIVER|Columbia|CA US
+RIVER|Ohio|US
+RIVER|Yukon|CA US
+RIVER|Mackenzie|CA
+RIVER|Murray|AU
+RIVER|Darling|AU
+RIVER|Gambia|GN SN GM
+RIVER|Geba|SN GW
+RIVER|Cacheu|GW
+RIVER|Moa|GN LR SL
+RIVER|Rokel|SL
+RIVER|Cavalla|GN CI LR
+RIVER|Comoé|BF CI
+RIVER|Oti|BF BJ TG GH
+RIVER|Mono|TG BJ
+RIVER|Chari|CF TD CM
+RIVER|Ubangi|CD CF CG
+RIVER|Sangha|CM CF CG
+RIVER|Ogooué|GA CG
+RIVER|Benito|GQ GA
+RIVER|Kagera|BI RW TZ UG
+RIVER|Rusizi|RW BI CD
+RIVER|Sobat|ET SS
+RIVER|Bahr el Ghazal|SS
+RIVER|Jubba|SO ET
+RIVER|Shire|MW MZ
+RIVER|Caledon|LS ZA
+RIVER|Komati|ZA SZ MZ
+RIVER|Mangoky|MG
+RIVER|Moselle|FR LU DE
+RIVER|Meuse|FR BE NL
+RIVER|Daugava|RU BY LV
+RIVER|Neman|BY LT RU
+RIVER|Prut|UA RO MD
+RIVER|Vardar|MK GR
+RIVER|Drin|AL XK MK
+RIVER|Aras|TR AM AZ IR
+RIVER|Selenga|MN RU
+RIVER|Kolyma|RU
+RIVER|Yalu|CN KP
+RIVER|Ghaghara|CN NP IN
+RIVER|Gandaki|NP IN
+RIVER|Manas|BT IN
+RIVER|Sankosh|BT IN
+RIVER|Nelson|CA
+RIVER|Lempa|GT HN SV
+RIVER|Napo|EC PE
+RIVER|Essequibo|GY
+RIVER|Courantyne|GY SR
+RIVER|Maroni|SR FR
+RIVER|Tocantins|BR
+RIVER|Pilcomayo|BO PY AR
+LAKE|Lake Victoria|TZ UG KE
+LAKE|Lake Tanganyika|CD TZ ZM BI
+LAKE|Lake Malawi|MW MZ TZ
+LAKE|Lake Chad|TD CM NE NG
+LAKE|Lake Turkana|KE ET
+LAKE|Lake Albert|UG CD
+LAKE|Lake Tana|ET
+LAKE|Lake Kivu|CD RW
+LAKE|Lake Volta|GH
+LAKE|Lake Kariba|ZM ZW
+LAKE|Lake Nasser|EG SD
+LAKE|Lake Baikal|RU
+LAKE|Lake Ladoga|RU
+LAKE|Lake Onega|RU
+LAKE|Lake Balkhash|KZ
+LAKE|Issyk-Kul|KG
+LAKE|Aral Sea|KZ UZ
+LAKE|Lake Van|TR
+LAKE|Lake Urmia|IR
+LAKE|Dead Sea|JO IL PS
+LAKE|Lake Superior|CA US
+LAKE|Lake Michigan|US
+LAKE|Lake Huron|CA US
+LAKE|Lake Erie|CA US
+LAKE|Lake Ontario|CA US
+LAKE|Lake Winnipeg|CA
+LAKE|Great Bear Lake|CA
+LAKE|Great Slave Lake|CA
+LAKE|Great Salt Lake|US
+LAKE|Lake Nicaragua|NI
+LAKE|Lake Titicaca|PE BO
+LAKE|Lake Geneva|CH FR
+LAKE|Lake Constance|DE CH AT
+LAKE|Lake Garda|IT
+LAKE|Lake Balaton|HU
+LAKE|Lake Skadar|ME AL
+LAKE|Vänern|SE
+LAKE|Vättern|SE
+LAKE|Saimaa|FI
+LAKE|Lake Peipus|EE RU
+LAKE|Lake Eyre|AU
+LAKE|Lake Taupo|NZ
+LAKE|Lake Toba|ID
+LAKE|Tonlé Sap|KH
+LAKE|Qinghai Lake|CN
+LAKE|Lake Khanka|RU CN
+LAKE|Lake Sevan|AM
+LAKE|Lake Chilwa|MW MZ
+LAKE|Curonian Lagoon|LT RU
+LAKE|Gatun Lake|PA
+LAKE|Lake Ilopango|SV
+LAKE|Lagoon Mirim|BR UY
+SEA|Mediterranean Sea|ES FR MC IT MT SI HR BA ME AL GR TR CY SY LB IL PS EG LY TN DZ MA
+SEA|Black Sea|BG RO UA RU GE TR
+SEA|Caspian Sea|RU KZ TM IR AZ
+SEA|Red Sea|EG SD ER DJ YE SA JO IL
+SEA|Baltic Sea|SE FI RU EE LV LT PL DE DK
+SEA|North Sea|GB NO DK DE NL BE FR
+SEA|Norwegian Sea|NO IS GB
+SEA|Barents Sea|NO RU
+SEA|Adriatic Sea|IT SI HR BA ME AL
+SEA|Aegean Sea|GR TR
+SEA|Ionian Sea|GR IT AL
+SEA|Tyrrhenian Sea|IT FR
+SEA|Irish Sea|IE GB
+SEA|Bay of Biscay|FR ES
+SEA|English Channel|GB FR
+SEA|Gulf of Bothnia|SE FI
+SEA|Sea of Azov|UA RU
+SEA|Persian Gulf|IR IQ KW SA BH QA AE OM
+SEA|Gulf of Oman|OM IR AE PK
+SEA|Gulf of Aden|YE SO DJ
+SEA|Arabian Sea|IN PK IR OM YE SO MV
+SEA|Bay of Bengal|IN BD MM LK ID
+SEA|Andaman Sea|MM TH ID IN
+SEA|Gulf of Thailand|TH KH VN MY
+SEA|South China Sea|CN TW PH MY BN ID VN
+SEA|East China Sea|CN TW JP KR
+SEA|Yellow Sea|CN KP KR
+SEA|Sea of Japan|JP KP KR RU
+SEA|Sea of Okhotsk|RU JP
+SEA|Philippine Sea|PH TW JP PW FM ID
+SEA|Java Sea|ID
+SEA|Celebes Sea|ID PH MY
+SEA|Banda Sea|ID TL
+SEA|Arafura Sea|ID AU PG
+SEA|Coral Sea|AU PG SB VU
+SEA|Tasman Sea|AU NZ
+SEA|Gulf of Carpentaria|AU
+SEA|Caribbean Sea|CU JM HT DO KN AG DM LC VC BB GD TT VE CO PA CR NI HN GT BZ MX FR NL
+SEA|Gulf of Mexico|US MX CU
+SEA|Gulf of California|MX
+SEA|Hudson Bay|CA
+SEA|Labrador Sea|CA DK
+SEA|Baffin Bay|CA DK
+SEA|Gulf of Alaska|US
+SEA|Gulf of Guinea|CI GH TG BJ NG CM GQ GA ST
+SEA|Mozambique Channel|MZ MG KM FR
+SEA|Levantine Sea|CY TR SY LB IL PS EG GR
+SEA|Gulf of Riga|LV EE
+SEA|Greenland Sea|DK NO IS
+SEA|Gulf of Bahrain|BH QA SA
+SEA|Laccadive Sea|IN LK MV
+SEA|Palk Strait|IN LK
+SEA|Singapore Strait|SG MY ID
+SEA|Taiwan Strait|CN TW
+SEA|Timor Sea|TL ID AU
+SEA|Great Australian Bight|AU
+SEA|Shark Bay|AU
+SEA|Bering Sea|RU US
+SEA|Laptev Sea|RU
+SEA|Straits of Florida|US CU BS
+SEA|Gulf of Honduras|BZ GT HN
+SEA|Gulf of Fonseca|SV HN NI
+SEA|Río de la Plata|AR UY
+MOUNTAINS|Alps|FR CH IT AT DE SI LI MC
+MOUNTAINS|Andes|VE CO EC PE BO CL AR
+MOUNTAINS|Rocky Mountains|US CA
+MOUNTAINS|Himalayas|NP IN BT CN PK
+MOUNTAINS|Karakoram|PK IN CN
+MOUNTAINS|Hindu Kush|AF PK TJ
+MOUNTAINS|Tian Shan|CN KG KZ UZ
+MOUNTAINS|Kunlun Mountains|CN
+MOUNTAINS|Altai Mountains|RU KZ MN CN
+MOUNTAINS|Pamir Mountains|TJ KG AF CN
+MOUNTAINS|Caucasus Mountains|RU GE AZ
+MOUNTAINS|Ural Mountains|RU KZ
+MOUNTAINS|Carpathian Mountains|RO UA SK PL HU CZ RS
+MOUNTAINS|Pyrenees|FR ES AD
+MOUNTAINS|Apennines|IT SM
+MOUNTAINS|Dinaric Alps|SI HR BA RS ME XK AL
+MOUNTAINS|Balkan Mountains|BG RS
+MOUNTAINS|Scandinavian Mountains|NO SE FI
+MOUNTAINS|Atlas Mountains|MA DZ TN
+MOUNTAINS|Ethiopian Highlands|ET ER
+MOUNTAINS|Drakensberg|ZA LS SZ
+MOUNTAINS|Tibesti Mountains|TD LY
+MOUNTAINS|Hoggar Mountains|DZ
+MOUNTAINS|Great Dividing Range|AU
+MOUNTAINS|Southern Alps|NZ
+MOUNTAINS|Appalachian Mountains|US CA
+MOUNTAINS|Cascade Range|US CA
+MOUNTAINS|Brooks Range|US CA
+MOUNTAINS|Sierra Madre Occidental|MX
+MOUNTAINS|Sierra Madre Oriental|MX
+MOUNTAINS|Zagros Mountains|IR IQ TR
+MOUNTAINS|Elburz Mountains|IR
+MOUNTAINS|Taurus Mountains|TR
+MOUNTAINS|Western Ghats|IN
+MOUNTAINS|Annamite Range|VN LA KH
+MOUNTAINS|Jura Mountains|FR CH
+MOUNTAINS|Vosges|FR
+MOUNTAINS|Tatra Mountains|PL SK
+MOUNTAINS|Verkhoyansk Range|RU
+MOUNTAINS|Guinea Highlands|GN SL LR CI
+MOUNTAINS|Mount Kenya|KE
+MOUNTAINS|Lebombo Mountains|ZA SZ MZ
+MOUNTAINS|Ardennes|BE LU FR
+MOUNTAINS|Šar Mountains|XK MK AL
+MOUNTAINS|Lesser Caucasus|AM AZ GE TR
+MOUNTAINS|Troodos Mountains|CY
+MOUNTAINS|Blue Mountains|JM
+MOUNTAINS|Maya Mountains|BZ GT
+MOUNTAINS|Talamanca Mountains|CR PA
+MOUNTAINS|Guiana Highlands|VE BR GY SR
+DESERT|Sahara|MA DZ TN LY EG SD TD NE ML MR
+DESERT|Gobi|MN CN
+DESERT|Kalahari|BW NA ZA
+DESERT|Namib|NA AO ZA
+DESERT|Atacama|CL
+DESERT|Rub' al Khali|SA OM AE YE
+DESERT|Syrian Desert|SY IQ JO SA
+DESERT|An Nafud|SA
+DESERT|Karakum|TM
+DESERT|Kyzylkum|UZ KZ TM
+DESERT|Taklamakan|CN
+DESERT|Thar Desert|IN PK
+DESERT|Great Sandy Desert|AU
+DESERT|Great Victoria Desert|AU
+DESERT|Gibson Desert|AU
+DESERT|Simpson Desert|AU
+DESERT|Sonoran Desert|US MX
+DESERT|Chihuahuan Desert|MX US
+DESERT|Negev|IL
+DESERT|Dasht-e Kavir|IR
+DESERT|Dasht-e Lut|IR
+DESERT|Danakil Desert|ET ER DJ
+DESERT|Ténéré|NE TD
+DESERT|Patagonian Desert|AR CL
+ISLAND|Sicily|IT
+ISLAND|Sardinia|IT
+ISLAND|Crete|GR
+ISLAND|Rhodes|GR
+ISLAND|Corfu|GR
+ISLAND|Lesbos|GR
+ISLAND|Mallorca|ES
+ISLAND|Ibiza|ES
+ISLAND|Tenerife|ES
+ISLAND|Corsica|FR
+ISLAND|Réunion|FR
+ISLAND|Martinique|FR
+ISLAND|Madeira|PT
+ISLAND|Azores|PT
+ISLAND|Isle of Skye|GB
+ISLAND|Isle of Wight|GB
+ISLAND|Shetland Islands|GB
+ISLAND|Zealand|DK
+ISLAND|Bornholm|DK
+ISLAND|Greenland|DK
+ISLAND|Gotland|SE
+ISLAND|Öland|SE
+ISLAND|Spitsbergen|NO
+ISLAND|Åland|FI
+ISLAND|Saaremaa|EE
+ISLAND|Rügen|DE
+ISLAND|Krk|HR
+ISLAND|Gozo|MT
+ISLAND|Djerba|TN
+ISLAND|Zanzibar|TZ
+ISLAND|Pemba Island|TZ
+ISLAND|Socotra|YE
+ISLAND|Bioko|GQ
+ISLAND|Nosy Be|MG
+ISLAND|Grande Comore|KM
+ISLAND|Mahé|SC
+ISLAND|Rodrigues|MU
+ISLAND|Boa Vista|CV
+ISLAND|Robben Island|ZA
+ISLAND|Qeshm|IR
+ISLAND|Masirah|OM
+ISLAND|Andaman Islands|IN
+ISLAND|Java|ID
+ISLAND|Sumatra|ID
+ISLAND|Sulawesi|ID
+ISLAND|Bali|ID
+ISLAND|Lombok|ID
+ISLAND|Flores|ID
+ISLAND|Langkawi|MY
+ISLAND|Penang|MY
+ISLAND|Luzon|PH
+ISLAND|Mindanao|PH
+ISLAND|Palawan|PH
+ISLAND|Phuket|TH
+ISLAND|Koh Samui|TH
+ISLAND|Phú Quốc|VN
+ISLAND|Hainan|CN
+ISLAND|Jeju|KR
+ISLAND|Honshu|JP
+ISLAND|Hokkaido|JP
+ISLAND|Kyushu|JP
+ISLAND|Shikoku|JP
+ISLAND|Okinawa|JP
+ISLAND|Sakhalin|RU
+ISLAND|Novaya Zemlya|RU
+ISLAND|Tasmania|AU
+ISLAND|Kangaroo Island|AU
+ISLAND|South Island|NZ
+ISLAND|Stewart Island|NZ
+ISLAND|New Britain|PG
+ISLAND|Bougainville|PG
+ISLAND|Guadalcanal|SB
+ISLAND|Malaita|SB
+ISLAND|Espiritu Santo|VU
+ISLAND|Tanna|VU
+ISLAND|Viti Levu|FJ
+ISLAND|Vanua Levu|FJ
+ISLAND|Upolu|WS
+ISLAND|Savai'i|WS
+ISLAND|Tongatapu|TO
+ISLAND|Kiritimati|KI
+ISLAND|Bikini Atoll|MH
+ISLAND|Pohnpei|FM
+ISLAND|Babeldaob|PW
+ISLAND|Oahu|US
+ISLAND|Maui|US
+ISLAND|Long Island|US
+ISLAND|Kodiak Island|US
+ISLAND|Newfoundland|CA
+ISLAND|Vancouver Island|CA
+ISLAND|Baffin Island|CA
+ISLAND|Prince Edward Island|CA
+ISLAND|Cozumel|MX
+ISLAND|Roatán|HN
+ISLAND|Eleuthera|BS
+ISLAND|Margarita Island|VE
+ISLAND|Galápagos Islands|EC
+ISLAND|Easter Island|CL
+ISLAND|Chiloé|CL
+ISLAND|Marajó|BR
+ISLAND|Fernando de Noronha|BR
+ISLAND|Surtsey|IS
+ISLAND|Ireland|IE GB
+ISLAND|Borneo|ID MY BN
+ISLAND|New Guinea|ID PG
+ISLAND|Timor|ID TL
+ISLAND|Tierra del Fuego|CL AR
+ISLAND|Hispaniola|DO HT
+ISLAND|Greater Antilles|CU JM HT DO US GB
+ISLAND|Lesser Antilles|AG BB DM GD KN LC VC TT FR NL GB US VE
+ISLAND|Grenadines|VC GD
+ISLAND|Trinidad|TT
+ISLAND|Barbuda|AG
+ISLAND|Nevis|KN
+ISLAND|San Salvador Island|BS
+ISLAND|Cocos Island|CR
+ISLAND|Victoria Island|CA
+ISLAND|Bermuda|GB
+ISLAND|Santiago|CV
+ISLAND|Fogo|CV
+ISLAND|Bijagós Islands|GW
+ISLAND|São Tomé|ST
+ISLAND|Príncipe|ST
+ISLAND|Saint Helena|GB
+ISLAND|Tristan da Cunha|GB
+ISLAND|Falkland Islands|GB
+ISLAND|Comino|MT
+ISLAND|Bubiyan|KW
+ISLAND|Failaka|KW
+ISLAND|Hawar Islands|BH
+ISLAND|Anjouan|KM
+ISLAND|Mascarene Islands|MU FR
+ISLAND|Agaléga|MU
+ISLAND|Praslin|SC
+ISLAND|Aldabra|SC
+ISLAND|Kerguelen|FR
+ISLAND|Cocos (Keeling) Islands|AU
+ISLAND|Sentosa|SG
+ISLAND|Caroline Islands|FM PW
+ISLAND|Guam|US
+ISLAND|Kwajalein|MH
+ISLAND|Gilbert Islands|KI
+ISLAND|Funafuti|TV
+ISLAND|Nanumea|TV
+ISLAND|Vavaʻu|TO
+ISLAND|Taveuni|FJ
+ISLAND|New Caledonia|FR
+ISLAND|Tahiti|FR
+ISLAND|Midway|US
+CITY|Kabul|AF
+CITY|Kandahar|AF
+CITY|Herat|AF
+CITY|Tirana|AL
+CITY|Durrës|AL
+CITY|Shkodër|AL
+CITY|Algiers|DZ
+CITY|Oran|DZ
+CITY|Constantine|DZ
+CITY|Andorra la Vella|AD
+CITY|Luanda|AO
+CITY|Huambo|AO
+CITY|Lobito|AO
+CITY|St. John's|AG
+CITY|Buenos Aires|AR
+CITY|Córdoba|AR
+CITY|Rosario|AR
+CITY|Mendoza|AR
+CITY|Yerevan|AM
+CITY|Gyumri|AM
+CITY|Canberra|AU
+CITY|Sydney|AU
+CITY|Melbourne|AU
+CITY|Perth|AU
+CITY|Vienna|AT
+CITY|Graz|AT
+CITY|Linz|AT
+CITY|Salzburg|AT
+CITY|Baku|AZ
+CITY|Ganja|AZ
+CITY|Nassau|BS
+CITY|Freeport|BS
+CITY|Manama|BH
+CITY|Dhaka|BD
+CITY|Chittagong|BD
+CITY|Khulna|BD
+CITY|Bridgetown|BB
+CITY|Minsk|BY
+CITY|Gomel|BY
+CITY|Brest|BY
+CITY|Brussels|BE
+CITY|Antwerp|BE
+CITY|Ghent|BE
+CITY|Liège|BE
+CITY|Belmopan|BZ
+CITY|Belize City|BZ
+CITY|Porto-Novo|BJ
+CITY|Cotonou|BJ
+CITY|Parakou|BJ
+CITY|Thimphu|BT
+CITY|Sucre|BO
+CITY|La Paz|BO
+CITY|Santa Cruz|BO
+CITY|Cochabamba|BO
+CITY|Sarajevo|BA
+CITY|Banja Luka|BA
+CITY|Mostar|BA
+CITY|Gaborone|BW
+CITY|Francistown|BW
+CITY|Brasília|BR
+CITY|São Paulo|BR
+CITY|Rio de Janeiro|BR
+CITY|Belo Horizonte|BR
+CITY|Bandar Seri Begawan|BN
+CITY|Sofia|BG
+CITY|Plovdiv|BG
+CITY|Varna|BG
+CITY|Ouagadougou|BF
+CITY|Bobo-Dioulasso|BF
+CITY|Gitega|BI
+CITY|Bujumbura|BI
+CITY|Phnom Penh|KH
+CITY|Siem Reap|KH
+CITY|Yaoundé|CM
+CITY|Douala|CM
+CITY|Garoua|CM
+CITY|Ottawa|CA
+CITY|Toronto|CA
+CITY|Montreal|CA
+CITY|Vancouver|CA
+CITY|Praia|CV
+CITY|Mindelo|CV
+CITY|Bangui|CF
+CITY|N'Djamena|TD
+CITY|Moundou|TD
+CITY|Santiago|CL
+CITY|Concepción|CL
+CITY|Antofagasta|CL
+CITY|Beijing|CN
+CITY|Shanghai|CN
+CITY|Guangzhou|CN
+CITY|Wuhan|CN
+CITY|Bogotá|CO
+CITY|Medellín|CO
+CITY|Cali|CO
+CITY|Barranquilla|CO
+CITY|Moroni|KM
+CITY|San José|CR
+CITY|Limón|CR
+CITY|Zagreb|HR
+CITY|Split|HR
+CITY|Rijeka|HR
+CITY|Havana|CU
+CITY|Santiago de Cuba|CU
+CITY|Camagüey|CU
+CITY|Nicosia|CY
+CITY|Limassol|CY
+CITY|Prague|CZ
+CITY|Brno|CZ
+CITY|Ostrava|CZ
+CITY|Copenhagen|DK
+CITY|Aarhus|DK
+CITY|Odense|DK
+CITY|Aalborg|DK
+CITY|Djibouti|DJ
+CITY|Roseau|DM
+CITY|Santo Domingo|DO
+CITY|Santiago|DO
+CITY|Kinshasa|CD
+CITY|Lubumbashi|CD
+CITY|Mbuji-Mayi|CD
+CITY|Kisangani|CD
+CITY|Dili|TL
+CITY|Quito|EC
+CITY|Guayaquil|EC
+CITY|Cuenca|EC
+CITY|Cairo|EG
+CITY|Alexandria|EG
+CITY|Luxor|EG
+CITY|San Salvador|SV
+CITY|Santa Ana|SV
+CITY|San Miguel|SV
+CITY|Ciudad de la Paz|GQ
+CITY|Malabo|GQ
+CITY|Bata|GQ
+CITY|Asmara|ER
+CITY|Massawa|ER
+CITY|Tallinn|EE
+CITY|Tartu|EE
+CITY|Narva|EE
+CITY|Mbabane|SZ
+CITY|Manzini|SZ
+CITY|Addis Ababa|ET
+CITY|Dire Dawa|ET
+CITY|Gondar|ET
+CITY|Suva|FJ
+CITY|Lautoka|FJ
+CITY|Helsinki|FI
+CITY|Tampere|FI
+CITY|Turku|FI
+CITY|Oulu|FI
+CITY|Paris|FR
+CITY|Marseille|FR
+CITY|Lyon|FR
+CITY|Toulouse|FR
+CITY|Libreville|GA
+CITY|Port-Gentil|GA
+CITY|Banjul|GM
+CITY|Tbilisi|GE
+CITY|Batumi|GE
+CITY|Kutaisi|GE
+CITY|Berlin|DE
+CITY|Hamburg|DE
+CITY|Munich|DE
+CITY|Frankfurt|DE
+CITY|Accra|GH
+CITY|Kumasi|GH
+CITY|Tamale|GH
+CITY|Athens|GR
+CITY|Thessaloniki|GR
+CITY|Patras|GR
+CITY|Heraklion|GR
+CITY|St. George's|GD
+CITY|Guatemala City|GT
+CITY|Quetzaltenango|GT
+CITY|Conakry|GN
+CITY|Nzérékoré|GN
+CITY|Bissau|GW
+CITY|Georgetown|GY
+CITY|Port-au-Prince|HT
+CITY|Cap-Haïtien|HT
+CITY|Tegucigalpa|HN
+CITY|San Pedro Sula|HN
+CITY|Budapest|HU
+CITY|Debrecen|HU
+CITY|Szeged|HU
+CITY|Reykjavík|IS
+CITY|Akureyri|IS
+CITY|New Delhi|IN
+CITY|Mumbai|IN
+CITY|Kolkata|IN
+CITY|Bengaluru|IN
+CITY|Jakarta|ID
+CITY|Surabaya|ID
+CITY|Medan|ID
+CITY|Makassar|ID
+CITY|Tehran|IR
+CITY|Mashhad|IR
+CITY|Isfahan|IR
+CITY|Tabriz|IR
+CITY|Baghdad|IQ
+CITY|Mosul|IQ
+CITY|Basra|IQ
+CITY|Erbil|IQ
+CITY|Dublin|IE
+CITY|Cork|IE
+CITY|Galway|IE
+CITY|Limerick|IE
+CITY|Jerusalem|IL
+CITY|Tel Aviv|IL
+CITY|Haifa|IL
+CITY|Rome|IT
+CITY|Milan|IT
+CITY|Naples|IT
+CITY|Turin|IT
+CITY|Yamoussoukro|CI
+CITY|Abidjan|CI
+CITY|Bouaké|CI
+CITY|Kingston|JM
+CITY|Montego Bay|JM
+CITY|Tokyo|JP
+CITY|Osaka|JP
+CITY|Nagoya|JP
+CITY|Sapporo|JP
+CITY|Amman|JO
+CITY|Irbid|JO
+CITY|Aqaba|JO
+CITY|Astana|KZ
+CITY|Almaty|KZ
+CITY|Shymkent|KZ
+CITY|Karaganda|KZ
+CITY|Nairobi|KE
+CITY|Mombasa|KE
+CITY|Kisumu|KE
+CITY|South Tarawa|KI
+CITY|Pristina|XK
+CITY|Prizren|XK
+CITY|Kuwait City|KW
+CITY|Bishkek|KG
+CITY|Osh|KG
+CITY|Vientiane|LA
+CITY|Luang Prabang|LA
+CITY|Savannakhet|LA
+CITY|Riga|LV
+CITY|Daugavpils|LV
+CITY|Beirut|LB
+CITY|Tripoli|LB
+CITY|Maseru|LS
+CITY|Monrovia|LR
+CITY|Tripoli|LY
+CITY|Benghazi|LY
+CITY|Misrata|LY
+CITY|Vaduz|LI
+CITY|Vilnius|LT
+CITY|Kaunas|LT
+CITY|Klaipėda|LT
+CITY|Luxembourg|LU
+CITY|Antananarivo|MG
+CITY|Toamasina|MG
+CITY|Antsirabe|MG
+CITY|Lilongwe|MW
+CITY|Blantyre|MW
+CITY|Mzuzu|MW
+CITY|Kuala Lumpur|MY
+CITY|George Town|MY
+CITY|Johor Bahru|MY
+CITY|Kuching|MY
+CITY|Malé|MV
+CITY|Bamako|ML
+CITY|Sikasso|ML
+CITY|Valletta|MT
+CITY|Majuro|MH
+CITY|Nouakchott|MR
+CITY|Nouadhibou|MR
+CITY|Port Louis|MU
+CITY|Mexico City|MX
+CITY|Guadalajara|MX
+CITY|Monterrey|MX
+CITY|Tijuana|MX
+CITY|Palikir|FM
+CITY|Chișinău|MD
+CITY|Bălți|MD
+CITY|Ulaanbaatar|MN
+CITY|Erdenet|MN
+CITY|Podgorica|ME
+CITY|Rabat|MA
+CITY|Casablanca|MA
+CITY|Fez|MA
+CITY|Marrakesh|MA
+CITY|Maputo|MZ
+CITY|Beira|MZ
+CITY|Nampula|MZ
+CITY|Naypyidaw|MM
+CITY|Yangon|MM
+CITY|Mandalay|MM
+CITY|Windhoek|NA
+CITY|Walvis Bay|NA
+CITY|Kathmandu|NP
+CITY|Pokhara|NP
+CITY|Biratnagar|NP
+CITY|Amsterdam|NL
+CITY|Rotterdam|NL
+CITY|The Hague|NL
+CITY|Eindhoven|NL
+CITY|Wellington|NZ
+CITY|Auckland|NZ
+CITY|Christchurch|NZ
+CITY|Managua|NI
+CITY|León|NI
+CITY|Niamey|NE
+CITY|Zinder|NE
+CITY|Abuja|NG
+CITY|Lagos|NG
+CITY|Kano|NG
+CITY|Ibadan|NG
+CITY|Pyongyang|KP
+CITY|Hamhung|KP
+CITY|Chongjin|KP
+CITY|Skopje|MK
+CITY|Bitola|MK
+CITY|Oslo|NO
+CITY|Bergen|NO
+CITY|Trondheim|NO
+CITY|Stavanger|NO
+CITY|Muscat|OM
+CITY|Salalah|OM
+CITY|Islamabad|PK
+CITY|Karachi|PK
+CITY|Lahore|PK
+CITY|Faisalabad|PK
+CITY|Ngerulmud|PW
+CITY|Ramallah|PS
+CITY|Gaza|PS
+CITY|Hebron|PS
+CITY|Panama City|PA
+CITY|Colón|PA
+CITY|David|PA
+CITY|Port Moresby|PG
+CITY|Lae|PG
+CITY|Asunción|PY
+CITY|Ciudad del Este|PY
+CITY|Encarnación|PY
+CITY|Lima|PE
+CITY|Arequipa|PE
+CITY|Trujillo|PE
+CITY|Iquitos|PE
+CITY|Manila|PH
+CITY|Davao|PH
+CITY|Cebu|PH
+CITY|Warsaw|PL
+CITY|Kraków|PL
+CITY|Wrocław|PL
+CITY|Gdańsk|PL
+CITY|Lisbon|PT
+CITY|Porto|PT
+CITY|Braga|PT
+CITY|Doha|QA
+CITY|Brazzaville|CG
+CITY|Pointe-Noire|CG
+CITY|Bucharest|RO
+CITY|Cluj-Napoca|RO
+CITY|Timișoara|RO
+CITY|Iași|RO
+CITY|Moscow|RU
+CITY|Saint Petersburg|RU
+CITY|Novosibirsk|RU
+CITY|Yekaterinburg|RU
+CITY|Kigali|RW
+CITY|Basseterre|KN
+CITY|Castries|LC
+CITY|Kingstown|VC
+CITY|Apia|WS
+CITY|São Tomé|ST
+CITY|Riyadh|SA
+CITY|Jeddah|SA
+CITY|Mecca|SA
+CITY|Medina|SA
+CITY|Dakar|SN
+CITY|Thiès|SN
+CITY|Ziguinchor|SN
+CITY|Belgrade|RS
+CITY|Niš|RS
+CITY|Novi Sad|RS
+CITY|Victoria|SC
+CITY|Freetown|SL
+CITY|Bo|SL
+CITY|Bratislava|SK
+CITY|Košice|SK
+CITY|Ljubljana|SI
+CITY|Maribor|SI
+CITY|Honiara|SB
+CITY|Mogadishu|SO
+CITY|Hargeisa|SO
+CITY|Kismayo|SO
+CITY|Pretoria|ZA
+CITY|Cape Town|ZA
+CITY|Bloemfontein|ZA
+CITY|Johannesburg|ZA
+CITY|Seoul|KR
+CITY|Busan|KR
+CITY|Incheon|KR
+CITY|Daegu|KR
+CITY|Juba|SS
+CITY|Wau|SS
+CITY|Madrid|ES
+CITY|Barcelona|ES
+CITY|Valencia|ES
+CITY|Seville|ES
+CITY|Colombo|LK
+CITY|Jaffna|LK
+CITY|Kandy|LK
+CITY|Khartoum|SD
+CITY|Port Sudan|SD
+CITY|Nyala|SD
+CITY|Paramaribo|SR
+CITY|Stockholm|SE
+CITY|Gothenburg|SE
+CITY|Malmö|SE
+CITY|Bern|CH
+CITY|Zurich|CH
+CITY|Geneva|CH
+CITY|Basel|CH
+CITY|Damascus|SY
+CITY|Aleppo|SY
+CITY|Homs|SY
+CITY|Latakia|SY
+CITY|Taipei|TW
+CITY|Kaohsiung|TW
+CITY|Taichung|TW
+CITY|Tainan|TW
+CITY|Dushanbe|TJ
+CITY|Khujand|TJ
+CITY|Dodoma|TZ
+CITY|Dar es Salaam|TZ
+CITY|Mwanza|TZ
+CITY|Arusha|TZ
+CITY|Bangkok|TH
+CITY|Chiang Mai|TH
+CITY|Hat Yai|TH
+CITY|Lomé|TG
+CITY|Sokodé|TG
+CITY|Nukuʻalofa|TO
+CITY|Port of Spain|TT
+CITY|San Fernando|TT
+CITY|Tunis|TN
+CITY|Sfax|TN
+CITY|Sousse|TN
+CITY|Ankara|TR
+CITY|Istanbul|TR
+CITY|İzmir|TR
+CITY|Bursa|TR
+CITY|Ashgabat|TM
+CITY|Türkmenabat|TM
+CITY|Funafuti|TV
+CITY|Kampala|UG
+CITY|Jinja|UG
+CITY|Kyiv|UA
+CITY|Kharkiv|UA
+CITY|Odesa|UA
+CITY|Lviv|UA
+CITY|Abu Dhabi|AE
+CITY|Dubai|AE
+CITY|Al Ain|AE
+CITY|London|GB
+CITY|Birmingham|GB
+CITY|Manchester|GB
+CITY|Glasgow|GB
+CITY|Washington, D.C.|US
+CITY|New York|US
+CITY|Los Angeles|US
+CITY|Chicago|US
+CITY|Montevideo|UY
+CITY|Salto|UY
+CITY|Tashkent|UZ
+CITY|Samarkand|UZ
+CITY|Namangan|UZ
+CITY|Port Vila|VU
+CITY|Luganville|VU
+CITY|Caracas|VE
+CITY|Maracaibo|VE
+CITY|Valencia|VE
+CITY|Barquisimeto|VE
+CITY|Hanoi|VN
+CITY|Ho Chi Minh City|VN
+CITY|Haiphong|VN
+CITY|Da Nang|VN
+CITY|Sana'a|YE
+CITY|Aden|YE
+CITY|Taiz|YE
+CITY|Lusaka|ZM
+CITY|Kitwe|ZM
+CITY|Harare|ZW
+CITY|Bulawayo|ZW

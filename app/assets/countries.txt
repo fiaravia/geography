@@ -1,0 +1,197 @@
+AF|ASIA|افغانستان (Afghānistān)
+AL|EUROPE|Shqipëria
+DZ|AFRICA|الجزائر (Al-Jazāʼir)
+AD|EUROPE|
+AO|AFRICA|
+AG|NORTH_AMERICA|
+AR|SOUTH_AMERICA|
+AM|ASIA;EUROPE|Հայաստան (Hayastan)
+AU|OCEANIA|
+AT|EUROPE|Österreich
+AZ|ASIA;EUROPE|Azərbaycan
+BS|NORTH_AMERICA|
+BH|ASIA|البحرين (Al-Baḥrayn)
+BD|ASIA|বাংলাদেশ (Bānglādesh)
+BB|NORTH_AMERICA|
+BY|EUROPE|Беларусь (Belarus)
+BE|EUROPE|België / Belgique / Belgien
+BZ|NORTH_AMERICA|
+BJ|AFRICA|
+BT|ASIA|འབྲུག་ཡུལ (Druk Yul)
+BO|SOUTH_AMERICA|
+BA|EUROPE|Bosna i Hercegovina
+BW|AFRICA|
+BR|SOUTH_AMERICA|Brasil
+BN|ASIA|
+BG|EUROPE|България (Bŭlgaria)
+BF|AFRICA|
+BI|AFRICA|Uburundi
+KH|ASIA|កម្ពុជា (Kâmpŭchéa)
+CM|AFRICA|
+CA|NORTH_AMERICA|
+CV|AFRICA|
+CF|AFRICA|Ködörösêse tî Bêafrîka
+TD|AFRICA|تشاد (Tshād)
+CL|SOUTH_AMERICA|
+CN|ASIA|中国 (Zhōngguó)
+CO|SOUTH_AMERICA|
+KM|AFRICA|Komori
+CR|NORTH_AMERICA|
+HR|EUROPE|Hrvatska
+CU|NORTH_AMERICA|
+CY|ASIA;EUROPE|Κύπρος (Kýpros)
+CZ|EUROPE|Česko
+DK|EUROPE|Danmark
+DJ|AFRICA|جيبوتي (Jībūtī)
+DM|NORTH_AMERICA|
+DO|NORTH_AMERICA|
+CD|AFRICA|
+TL|ASIA|Timor Lorosa'e
+EC|SOUTH_AMERICA|
+EG|AFRICA;ASIA|مصر (Miṣr)
+SV|NORTH_AMERICA|
+GQ|AFRICA|
+ER|AFRICA|ኤርትራ (Ertra)
+EE|EUROPE|Eesti
+SZ|AFRICA|
+ET|AFRICA|ኢትዮጵያ (Ītyōṗṗyā)
+FJ|OCEANIA|Viti
+FI|EUROPE|Suomi
+FR|EUROPE|
+GA|AFRICA|
+GM|AFRICA|
+GE|ASIA;EUROPE|საქართველო (Sakartvelo)
+DE|EUROPE|Deutschland
+GH|AFRICA|
+GR|EUROPE|Ελλάδα (Elláda)
+GD|NORTH_AMERICA|
+GT|NORTH_AMERICA|
+GN|AFRICA|
+GW|AFRICA|
+GY|SOUTH_AMERICA|
+HT|NORTH_AMERICA|Ayiti
+HN|NORTH_AMERICA|
+HU|EUROPE|Magyarország
+IS|EUROPE|Ísland
+IN|ASIA|भारत (Bhārat)
+ID|ASIA;OCEANIA|
+IR|ASIA|ایران (Irān)
+IQ|ASIA|العراق (Al-ʻIrāq)
+IE|EUROPE|Éire
+IL|ASIA|ישראל (Yisrael)
+IT|EUROPE|Italia
+CI|AFRICA|Côte d'Ivoire
+JM|NORTH_AMERICA|
+JP|ASIA|日本 (Nihon)
+JO|ASIA|الأردن (Al-Urdun)
+KZ|ASIA;EUROPE|Қазақстан (Qazaqstan)
+KE|AFRICA|
+KI|OCEANIA|
+XK|EUROPE|Kosova
+KW|ASIA|الكويت (Al-Kuwayt)
+KG|ASIA|Кыргызстан (Kyrgyzstan)
+LA|ASIA|ປະເທດລາວ (Pathet Lao)
+LV|EUROPE|Latvija
+LB|ASIA|لبنان (Lubnān)
+LS|AFRICA|
+LR|AFRICA|
+LY|AFRICA|ليبيا (Lībiyā)
+LI|EUROPE|
+LT|EUROPE|Lietuva
+LU|EUROPE|Lëtzebuerg
+MG|AFRICA|Madagasikara
+MW|AFRICA|
+MY|ASIA|
+MV|ASIA|ދިވެހިރާއްޖެ (Dhivehi Raajje)
+ML|AFRICA|
+MT|EUROPE|
+MH|OCEANIA|
+MR|AFRICA|موريتانيا (Mūrītāniyā)
+MU|AFRICA|Moris
+MX|NORTH_AMERICA|
+FM|OCEANIA|
+MD|EUROPE|
+MC|EUROPE|
+MN|ASIA|Монгол Улс (Mongol Uls)
+ME|EUROPE|Crna Gora
+MA|AFRICA|المغرب (Al-Maghrib)
+MZ|AFRICA|
+MM|ASIA|မြန်မာ (Myanma)
+NA|AFRICA|
+NR|OCEANIA|Naoero
+NP|ASIA|नेपाल (Nepāl)
+NL|EUROPE|Nederland
+NZ|OCEANIA|Aotearoa
+NI|NORTH_AMERICA|
+NE|AFRICA|
+NG|AFRICA|
+KP|ASIA|조선 (Chosŏn)
+MK|EUROPE|Северна Македонија (Severna Makedonija)
+NO|EUROPE|Norge
+OM|ASIA|عُمان (ʻUmān)
+PK|ASIA|پاکستان (Pākistān)
+PW|OCEANIA|Belau
+PS|ASIA|فلسطين (Filasṭīn)
+PA|NORTH_AMERICA|
+PG|OCEANIA|Papua Niugini
+PY|SOUTH_AMERICA|
+PE|SOUTH_AMERICA|
+PH|ASIA|Pilipinas
+PL|EUROPE|Polska
+PT|EUROPE|
+QA|ASIA|قطر (Qaṭar)
+CG|AFRICA|
+RO|EUROPE|
+RU|EUROPE;ASIA|Россия (Rossiya)
+RW|AFRICA|
+KN|NORTH_AMERICA|
+LC|NORTH_AMERICA|
+VC|NORTH_AMERICA|
+WS|OCEANIA|
+SM|EUROPE|
+ST|AFRICA|
+SA|ASIA|السعودية (As-Suʻūdiyya)
+SN|AFRICA|
+RS|EUROPE|Србија (Srbija)
+SC|AFRICA|Sesel
+SL|AFRICA|
+SG|ASIA|新加坡 (Xīnjiāpō)
+SK|EUROPE|Slovensko
+SI|EUROPE|Slovenija
+SB|OCEANIA|
+SO|AFRICA|Soomaaliya
+ZA|AFRICA|Suid-Afrika
+KR|ASIA|한국 (Hanguk)
+SS|AFRICA|
+ES|EUROPE|España
+LK|ASIA|ශ්‍රී ලංකාව (Shrī Laṁkāva)
+SD|AFRICA|السودان (As-Sūdān)
+SR|SOUTH_AMERICA|
+SE|EUROPE|Sverige
+CH|EUROPE|Schweiz / Suisse / Svizzera
+SY|ASIA|سورية (Sūriyā)
+TW|ASIA|臺灣 (Táiwān)
+TJ|ASIA|Тоҷикистон (Tojikiston)
+TZ|AFRICA|
+TH|ASIA|ประเทศไทย (Prathet Thai)
+TG|AFRICA|
+TO|OCEANIA|
+TT|NORTH_AMERICA|
+TN|AFRICA|تونس (Tūnis)
+TR|ASIA;EUROPE|Türkiye
+TM|ASIA|
+TV|OCEANIA|
+UG|AFRICA|
+UA|EUROPE|Україна (Ukraina)
+AE|ASIA|الإمارات (Al-Imārāt)
+GB|EUROPE|
+US|NORTH_AMERICA|
+UY|SOUTH_AMERICA|
+UZ|ASIA|Oʻzbekiston
+VU|OCEANIA|
+VA|EUROPE|
+VE|SOUTH_AMERICA|
+VN|ASIA|
+YE|ASIA|اليمن (Al-Yaman)
+ZM|AFRICA|
+ZW|AFRICA|

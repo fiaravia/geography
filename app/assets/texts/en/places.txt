@@ -1,0 +1,3799 @@
+# All places in English. An entry starts with the sort of the place and its name in the list, with the code of the country before that of a city.
+# names: the first one is shown, the others are right answers too.
+# about: a few sentences.
+# ignored: words that only say what kind of place it is. They do not count when answers are compared.
+
+WORDS
+ignored: the and river lake lac lago sea desert mountain mountains range island islands isle
+
+RIVER Nile
+names: Nile
+about: The longest river in the world by most measures. It flows north from the lakes of East Africa through the desert to the Mediterranean, and Egypt has lived from its floods since ancient times.
+
+RIVER Amazon
+names: Amazon; Amazonas
+about: It carries more water than any other river on Earth, about a fifth of all the river water that reaches the sea. It rises in the Andes of Peru and crosses the largest rainforest in the world.
+
+RIVER Yangtze
+names: Yangtze; Chang Jiang
+about: The longest river in Asia, it flows from the Tibetan Plateau to the sea at Shanghai. The Three Gorges Dam on it is the largest power station in the world.
+
+RIVER Mississippi
+names: Mississippi
+about: It drains much of the United States between the Rockies and the Appalachians and flows into the Gulf of Mexico below New Orleans. Mark Twain worked on it as a steamboat pilot.
+
+RIVER Missouri
+names: Missouri
+about: The longest river in North America, it rises in the Rocky Mountains and joins the Mississippi near St. Louis. Lewis and Clark traveled up it in 1804 on their way to the Pacific.
+
+RIVER Yenisei
+names: Yenisei; Yenisey
+about: It flows north through Siberia to the Arctic Ocean. Together with the Angara, which drains Lake Baikal, it forms one of the largest river systems on Earth.
+
+RIVER Yellow River
+names: Yellow River; Huang He
+about: It is named after the yellow silt it carries from the Loess Plateau. Chinese civilization began along it, but its floods have killed millions, which earned it the name "China's sorrow".
+
+RIVER Ob
+names: Ob
+about: It flows from the Altai Mountains across western Siberia to the Arctic. Its estuary, the Gulf of Ob, is one of the longest in the world.
+
+RIVER Irtysh
+names: Irtysh
+about: It rises in the Altai Mountains in China, crosses Kazakhstan and joins the Ob in Siberia. The city of Omsk lies on its banks.
+
+RIVER Lena
+names: Lena
+about: It flows north through eastern Siberia and forms a wide delta on the Laptev Sea. In winter it freezes so hard that trucks drive on it.
+
+RIVER Amur
+names: Amur; Heilong Jiang
+about: For much of its course it forms the border between Russia and China. It flows into the sea opposite the island of Sakhalin.
+
+RIVER Volga
+names: Volga
+about: The longest river in Europe, it flows through the heart of Russia to the Caspian Sea. Russians call it Mother Volga.
+
+RIVER Ural
+names: Ural
+about: It flows from the Ural Mountains to the Caspian Sea and is often taken as part of the border between Europe and Asia.
+
+RIVER Don
+names: Don
+about: It flows south to the Sea of Azov, and a canal links it with the Volga. The ancient Greeks called it the Tanais and saw it as the edge of Europe.
+
+RIVER Dnieper
+names: Dnieper; Dnipro; Dnepr
+about: It flows from Russia through Belarus and Ukraine to the Black Sea, past Kyiv. The Vikings sailed down it on their route from the Baltic to Constantinople.
+
+RIVER Dniester
+names: Dniester; Dnister; Nistru
+about: It flows from the Carpathians to the Black Sea, and for part of its course it forms the border between Moldova and Ukraine.
+
+RIVER Danube
+names: Danube; Donau; Duna; Dunav
+about: The second longest river in Europe, it flows from the Black Forest to the Black Sea through more countries than any other river. Vienna, Bratislava, Budapest and Belgrade all lie on it.
+
+RIVER Rhine
+names: Rhine; Rhein; Rhin; Rijn
+about: It flows from the Swiss Alps through Lake Constance and past Basel to the North Sea at Rotterdam. Castles line its steep middle valley, and it is one of the busiest waterways in the world.
+
+RIVER Elbe
+names: Elbe; Labe
+about: It rises in the mountains of Czechia and flows past Dresden and Hamburg to the North Sea. In 1945 American and Soviet troops met on its banks at Torgau.
+
+RIVER Oder
+names: Oder; Odra
+about: It rises in Czechia and forms much of the border between Germany and Poland before it reaches the Baltic Sea near Szczecin.
+
+RIVER Vistula
+names: Vistula; Wisła
+about: The longest river in Poland, it flows from the Carpathians past Kraków and Warsaw to the Baltic Sea near Gdańsk.
+
+RIVER Seine
+names: Seine
+about: It flows through Paris, where its banks are a World Heritage Site, and reaches the English Channel at Le Havre.
+
+RIVER Loire
+names: Loire
+about: The longest river in France, it flows from the Massif Central to the Atlantic. Its valley is famous for its châteaux.
+
+RIVER Rhône
+names: Rhône
+about: It rises in a glacier in the Swiss Alps, flows through Lake Geneva and past Lyon, and ends in a delta, the Camargue, on the Mediterranean.
+
+RIVER Garonne
+names: Garonne
+about: It rises in the Pyrenees in Spain and flows past Toulouse and Bordeaux to the Atlantic. Below Bordeaux it widens into the estuary of the Gironde.
+
+RIVER Ebro
+names: Ebro
+about: It flows across northeastern Spain to a delta on the Mediterranean. The Romans called it Iberus, which may have given Iberia its name.
+
+RIVER Tagus
+names: Tagus; Tajo; Tejo
+about: The longest river of the Iberian Peninsula, it flows past Toledo to Lisbon, where it widens into a great estuary.
+
+RIVER Douro
+names: Douro; Duero
+about: It flows across northern Spain and Portugal to Porto. Its steep valley, terraced with vineyards, produces port wine.
+
+RIVER Guadalquivir
+names: Guadalquivir
+about: It flows through Córdoba and Seville to the Atlantic. Ships could sail up it to Seville, which made the city the port for the trade with the Americas.
+
+RIVER Po
+names: Po
+about: The longest river of Italy. It flows from the Alps through the plain of the north to the Adriatic Sea.
+
+RIVER Tiber
+names: Tiber; Tevere
+about: Rome was built on its banks. It flows from the Apennines into the Tyrrhenian Sea.
+
+RIVER Thames
+names: Thames
+about: It flows through London to the North Sea, past Oxford and Windsor. For centuries it was the main street of London.
+
+RIVER Shannon
+names: Shannon
+about: The longest river in Ireland and Britain, it flows south through a chain of lakes in the middle of Ireland to the Atlantic near Limerick.
+
+RIVER Tigris
+names: Tigris
+about: With the Euphrates it enclosed Mesopotamia, where the first cities rose. Baghdad and Mosul lie on its banks.
+
+RIVER Euphrates
+names: Euphrates
+about: The longest river of Western Asia, it flows from Turkey through Syria and Iraq. Babylon stood on its banks.
+
+RIVER Jordan
+names: Jordan
+about: It flows from the slopes of Mount Hermon through the Sea of Galilee to the Dead Sea. The Bible says Jesus was baptized in it.
+
+RIVER Amu Darya
+names: Amu Darya; Oxus
+about: Known in ancient times as the Oxus, it flows from the Pamirs toward the Aral Sea. So much of its water is taken for cotton fields that it rarely reaches the sea today.
+
+RIVER Syr Darya
+names: Syr Darya
+about: It flows from the Tian Shan through the Fergana Valley toward the Aral Sea. The ancient Greeks called it the Jaxartes.
+
+RIVER Indus
+names: Indus
+about: It gave India its name, and the Indus Valley civilization grew up along it. It flows from Tibet through Pakistan to the Arabian Sea.
+
+RIVER Ganges
+names: Ganges; Ganga
+about: It flows from the Himalayas across northern India to the Bay of Bengal, where it forms the largest delta in the world with the Brahmaputra. It is the holiest river of Hinduism.
+
+RIVER Brahmaputra
+names: Brahmaputra; Yarlung Tsangpo
+about: It rises in Tibet, cuts through the Himalayas in one of the deepest canyons on Earth, and joins the Ganges in Bangladesh.
+
+RIVER Godavari
+names: Godavari
+about: The second longest river in India, it crosses the Deccan Plateau to the Bay of Bengal. It is sometimes called the Ganges of the south.
+
+RIVER Krishna
+names: Krishna
+about: It rises in the Western Ghats and crosses southern India to the Bay of Bengal. Its valley held some of the oldest diamond mines in the world.
+
+RIVER Mekong
+names: Mekong; Lancang
+about: It flows from Tibet through six countries to a great delta in Vietnam. More fish are caught in it than in any other river.
+
+RIVER Salween
+names: Salween; Thanlwin
+about: It flows from Tibet through deep gorges, and for a stretch it forms the border between Myanmar and Thailand before it reaches the Andaman Sea.
+
+RIVER Irrawaddy
+names: Irrawaddy; Ayeyarwady
+about: The main river of Myanmar, it flows from north to south past Mandalay to a delta near Yangon.
+
+RIVER Chao Phraya
+names: Chao Phraya
+about: It flows through the central plain of Thailand, the rice bowl of the country, past Bangkok to the Gulf of Thailand.
+
+RIVER Congo
+names: Congo; Zaire
+about: The deepest river in the world, it crosses the equator twice and carries more water than any other river except the Amazon.
+
+RIVER Niger
+names: Niger
+about: It rises near the Atlantic in Guinea but flows away from the sea, northeast into the Sahara, before it turns south to Nigeria. Its great bend passes Timbuktu.
+
+RIVER Blue Nile
+names: Blue Nile; Abay
+about: It flows out of Lake Tana in Ethiopia and joins the White Nile at Khartoum. It brings most of the water and silt of the Nile.
+
+RIVER Zambezi
+names: Zambezi
+about: It plunges over the Victoria Falls, one of the largest waterfalls in the world. The Kariba and Cahora Bassa dams hold back huge lakes on it.
+
+RIVER Orange
+names: Orange; Gariep
+about: The longest river of South Africa, it flows west from the mountains of Lesotho to the Atlantic. Diamonds were found near its banks in 1867.
+
+RIVER Limpopo
+names: Limpopo
+about: It curves around the north of South Africa to the Indian Ocean in Mozambique. Rudyard Kipling called it "great grey-green, greasy" in one of his Just So Stories.
+
+RIVER Okavango
+names: Okavango; Cubango
+about: It never reaches the sea. It ends in the Kalahari, where it spreads into the Okavango Delta, a great wetland full of wildlife.
+
+RIVER Senegal
+names: Senegal
+about: It flows from the highlands of Guinea to the Atlantic at Saint-Louis, and for much of its course it forms the border between Senegal and Mauritania.
+
+RIVER Volta
+names: Volta
+about: The Akosombo Dam on it created Lake Volta, one of the largest artificial lakes in the world. Its branches, the Black, White and Red Volta, rise in Burkina Faso.
+
+RIVER Orinoco
+names: Orinoco
+about: It flows in a great arc through Venezuela to a wide delta on the Atlantic. A natural channel, the Casiquiare, links it with the Amazon.
+
+RIVER Paraná
+names: Paraná
+about: The second longest river of South America, it flows past the Itaipú Dam and joins the Uruguay to form the Río de la Plata.
+
+RIVER Paraguay
+names: Paraguay
+about: It flows south through the Pantanal, the largest tropical wetland in the world, and past Asunción before it joins the Paraná.
+
+RIVER Uruguay
+names: Uruguay
+about: It forms the border between Argentina and Brazil and then between Argentina and Uruguay, before it reaches the Río de la Plata.
+
+RIVER Madeira
+names: Madeira
+about: The largest tributary of the Amazon, it was named "wood river" by the Portuguese for the logs that floated on it.
+
+RIVER São Francisco
+names: São Francisco
+about: The longest river entirely in Brazil, it flows north through the dry interior before it turns east to the Atlantic. It is called the river of national unity.
+
+RIVER Magdalena
+names: Magdalena
+about: The main river of Colombia, it flows north between ranges of the Andes to the Caribbean at Barranquilla. Steamboats once carried goods and people up it to the interior.
+
+RIVER Rio Grande
+names: Rio Grande; Río Bravo
+about: It forms the border between the United States and Mexico from El Paso to the Gulf of Mexico. In Mexico it is called the Río Bravo.
+
+RIVER Colorado
+names: Colorado
+about: It carved the Grand Canyon over millions of years. Dams such as the Hoover Dam take so much of its water that it rarely reaches the sea.
+
+RIVER Columbia
+names: Columbia
+about: It flows from the Canadian Rockies to the Pacific. Its dams, such as Grand Coulee, produce much of the electricity of the region.
+
+RIVER Ohio
+names: Ohio
+about: It begins at Pittsburgh and joins the Mississippi at Cairo, Illinois. It once marked the border between the free states and the slave states.
+
+RIVER Yukon
+names: Yukon
+about: It flows from British Columbia through the Yukon and Alaska to the Bering Sea. The Klondike gold rush of the 1890s took place on one of its tributaries.
+
+RIVER Mackenzie
+names: Mackenzie
+about: The longest river in Canada, it flows north from Great Slave Lake to the Arctic Ocean. It is named after the explorer Alexander Mackenzie, who traveled down it in 1789.
+
+RIVER Murray
+names: Murray
+about: The longest river in Australia, it flows from the Australian Alps to the sea near Adelaide. Paddle steamers carried wool on it in the 19th century.
+
+RIVER Darling
+names: Darling; Baaka
+about: It crosses the dry interior of New South Wales and joins the Murray. In droughts it can stop flowing for months.
+
+RIVER Gambia
+names: Gambia
+about: It flows from the highlands of Guinea through Senegal to the Atlantic at Banjul. The country named after it is little more than a strip of land along its lower course.
+
+RIVER Geba
+names: Geba; Kayanga
+about: It is called the Kayanga in Senegal and widens into a great estuary on the Atlantic, with Bissau on its bank.
+
+RIVER Cacheu
+names: Cacheu; Farim
+about: Mangrove forests line its long tidal mouth. The town of Cacheu on it was one of the first Portuguese settlements in West Africa and a center of the slave trade.
+
+RIVER Moa
+names: Moa; Makona
+about: It rises in the highlands of Guinea, where it is called the Makona, and forms parts of the borders with Liberia and Sierra Leone. Tiwai, an island in it, is a refuge for pygmy hippos and many kinds of monkeys.
+
+RIVER Rokel
+names: Rokel; Seli
+about: The largest river in Sierra Leone. Its mouth at Freetown is one of the largest natural harbors in the world, and on Bunce Island in it captives were sold to slave ships.
+
+RIVER Cavalla
+names: Cavalla; Cavally
+about: The longest river in Liberia, it forms much of the border with Ivory Coast. It is named after a kind of mackerel found at its mouth.
+
+RIVER Comoé
+names: Comoé; Komoé
+about: It flows south from Burkina Faso through the whole of Ivory Coast to the Gulf of Guinea. The national park around it is one of the largest protected areas in West Africa.
+
+RIVER Oti
+names: Oti; Pendjari
+about: It rises in Benin, where it is called the Pendjari, and flows into Lake Volta. Elephants and some of the last lions of West Africa live in the park along its upper course.
+
+RIVER Mono
+names: Mono
+about: It flows south through Togo and then along the border with Benin. The two countries built a dam on it together, which supplies both with electricity.
+
+RIVER Chari
+names: Chari; Shari
+about: It brings most of the water that still reaches Lake Chad. N'Djamena, the capital of Chad, lies on its bank.
+
+RIVER Ubangi
+names: Ubangi; Oubangui
+about: The largest river to join the Congo from the north, it flows past Bangui and forms the border of DR Congo with its two neighbors on the other bank.
+
+RIVER Sangha
+names: Sangha
+about: It flows through the rainforest to the Congo. Forest elephants, gorillas and chimpanzees live in the parks along it, which together are a World Heritage Site.
+
+RIVER Ogooué
+names: Ogooué; Ogowe
+about: The main river of Gabon, it drains almost the whole country. Albert Schweitzer built his hospital on its bank at Lambaréné in 1913.
+
+RIVER Benito
+names: Benito; Mbini
+about: It rises in Gabon and crosses the mainland of Equatorial Guinea from east to west. People there call it the Mbini.
+
+RIVER Kagera
+names: Kagera; Akagera
+about: It flows into Lake Victoria and carries water from the most distant source of the Nile. For much of its course it forms the border between Rwanda and Tanzania.
+
+RIVER Rusizi
+names: Rusizi; Ruzizi
+about: It carries water from Lake Kivu down to Lake Tanganyika, along the border of DR Congo with Rwanda and Burundi. Dams on its steep upper course supply all three with electricity.
+
+RIVER Sobat
+names: Sobat
+about: It begins on the border with Ethiopia, where the Baro comes down from the highlands. In flood it carries the pale mud that gave the White Nile its name.
+
+RIVER Bahr el Ghazal
+names: Bahr el Ghazal
+about: Its Arabic name means "sea of gazelles". It flows through the Sudd, one of the largest swamps in the world, to the White Nile.
+
+RIVER Jubba
+names: Jubba; Juba
+about: It flows from the highlands of Ethiopia to the Indian Ocean near Kismayo. The most fertile land of Somalia lies between it and the Shebelle.
+
+RIVER Shire
+names: Shire
+about: It carries the water of Lake Malawi to the Zambezi. David Livingstone traveled up it in 1859, and many hippos live along it in Liwonde National Park.
+
+RIVER Caledon
+names: Caledon; Mohokare
+about: It forms much of the border between Lesotho and South Africa and joins the Orange. Maseru, the capital of Lesotho, lies on its bank.
+
+RIVER Komati
+names: Komati; Incomati; Nkomazi
+about: It flows through Eswatini to the Indian Ocean north of Maputo. Its name comes from the Swazi word for a cow, because it always has water as a cow always has milk.
+
+RIVER Mangoky
+names: Mangoky
+about: It flows from the central highlands of Madagascar west to a wide delta on the Mozambique Channel. Since the forests around it were cut down, it carries so much soil that sandbanks fill its bed.
+
+RIVER Moselle
+names: Moselle; Mosel
+about: It flows from the Vosges past Metz and Trier to the Rhine at Koblenz, between steep slopes covered with vineyards. The Schengen Agreement, which opened many borders in Europe, was signed on a ship on it in 1985.
+
+RIVER Meuse
+names: Meuse; Maas
+about: It flows from France past Liège and Maastricht to the delta that it shares with the Rhine. Verdun, where one of the longest battles of the First World War was fought, lies on its banks.
+
+RIVER Daugava
+names: Daugava; Western Dvina; Dvina
+about: It flows from Russia through Belarus and Latvia to the Baltic Sea at Riga. Vikings rowed up it on their way to the Black Sea.
+
+RIVER Neman
+names: Neman; Nemunas; Memel
+about: The largest river in Lithuania, it flows past Kaunas to the Curonian Lagoon. In June 1812 Napoleon crossed it with his army to invade Russia.
+
+RIVER Prut
+names: Prut
+about: It flows from the Carpathians in Ukraine to the Danube. The border between Romania and Moldova runs along it.
+
+RIVER Vardar
+names: Vardar; Axios
+about: The longest river in North Macedonia, it flows through Skopje, where an old stone bridge crosses it. In Greece it is called the Axios and reaches the Aegean Sea near Thessaloniki.
+
+RIVER Drin
+names: Drin
+about: Its two branches meet in Albania: the White Drin from Kosovo, and the Black Drin, which flows out of Lake Ohrid. Dams on it produce most of the electricity of Albania.
+
+RIVER Aras
+names: Aras; Araks; Araxes
+about: It rises in Turkey, and for much of its course it is the border of Turkey and Iran with Armenia and Azerbaijan. In ancient times it was called the Araxes.
+
+RIVER Selenga
+names: Selenga; Selenge
+about: It flows from Mongolia to Lake Baikal, where it forms a wide delta. The lake gets about half of its river water from it.
+
+RIVER Kolyma
+names: Kolyma
+about: It flows through the far northeast of Siberia and is frozen for about eight months of the year. Under Stalin hundreds of thousands of prisoners were sent to the camps and gold mines in its region.
+
+RIVER Yalu
+names: Yalu; Amnok
+about: It forms the border between China and North Korea. When American troops came close to it in 1950, China entered the Korean War.
+
+RIVER Ghaghara
+names: Ghaghara; Karnali
+about: It flows from Tibet through the Himalayas and brings the Ganges more water than any other river. In Nepal it is called the Karnali and is the longest river of the country.
+
+RIVER Gandaki
+names: Gandaki; Gandak; Narayani
+about: It cuts through the Himalayas between Dhaulagiri and Annapurna in one of the deepest gorges in the world. Hindus revere the black fossils from its bed as signs of the god Vishnu.
+
+RIVER Manas
+names: Manas
+about: The largest river of Bhutan, it flows from the Himalayas to the Brahmaputra. Tigers, elephants and rhinos live in the national parks on both sides of the border.
+
+RIVER Sankosh
+names: Sankosh
+about: Its two upper branches, the Mother River and the Father River, meet below the great monastery fortress of Punakha, the old capital of Bhutan. From there it flows to the Brahmaputra.
+
+RIVER Nelson
+names: Nelson
+about: It carries the water of Lake Winnipeg to Hudson Bay. Its dams produce most of the electricity of Manitoba.
+
+RIVER Lempa
+names: Lempa
+about: The longest river in El Salvador rises in Guatemala and crosses a corner of Honduras. Its dams produce much of the electricity of El Salvador.
+
+RIVER Napo
+names: Napo
+about: It flows from the volcanoes of Ecuador to the Amazon. Francisco de Orellana came down it in 1541 and 1542, on the first journey of Europeans along the whole Amazon.
+
+RIVER Essequibo
+names: Essequibo
+about: The longest river in Guyana, with many rapids and waterfalls. Venezuela claims all the land west of it, about two thirds of the country.
+
+RIVER Courantyne
+names: Courantyne; Corentyne; Corantijn
+about: It forms the border between Guyana and Suriname. The two do not agree which of its upper branches the border follows, so both claim the land in between.
+
+RIVER Maroni
+names: Maroni; Marowijne
+about: It forms the border between Suriname and French Guiana. Maroons, the descendants of people who escaped from slavery, live in villages along it.
+
+RIVER Tocantins
+names: Tocantins
+about: It flows north through Brazil to the sea beside the mouth of the Amazon. Its name means "toucan's beak", and the Tucuruí Dam on it is one of the largest power stations in the world.
+
+RIVER Pilcomayo
+names: Pilcomayo
+about: It flows from the Andes to the dry plain of the Chaco. There it carries so much mud that it blocks its own bed and spreads into swamps along the border of Argentina and Paraguay.
+
+LAKE Lake Victoria
+names: Lake Victoria; Nyanza
+about: The largest lake in Africa and the largest tropical lake in the world. The White Nile flows out of it at Jinja.
+
+LAKE Lake Tanganyika
+names: Lake Tanganyika
+about: The longest freshwater lake in the world and the second deepest, it fills part of the Great Rift Valley. Hundreds of kinds of fish live only here.
+
+LAKE Lake Malawi
+names: Lake Malawi; Lake Nyasa; Lago Niassa
+about: More kinds of fish live in it than in any other lake in the world, most of them colorful cichlids. Livingstone called it the lake of stars.
+
+LAKE Lake Chad
+names: Lake Chad
+about: The map shows it as it was in the 1960s. Since then droughts and the water taken from its rivers have left marshes in much of it.
+
+LAKE Lake Turkana
+names: Lake Turkana; Lake Rudolf
+about: The largest desert lake in the world, it is called the Jade Sea for its color. Fossils of early humans have been found on its shores.
+
+LAKE Lake Albert
+names: Lake Albert
+about: It lies in the western arm of the Rift Valley, and the Nile flows through its northern end.
+
+LAKE Lake Tana
+names: Lake Tana
+about: The largest lake of Ethiopia and the source of the Blue Nile. Old monasteries stand on its islands.
+
+LAKE Lake Kivu
+names: Lake Kivu
+about: It lies in the Rift Valley among volcanoes, and huge amounts of methane gas are dissolved in its deep water.
+
+LAKE Lake Volta
+names: Lake Volta
+about: By area one of the largest artificial lakes in the world, it formed behind the Akosombo Dam in the 1960s.
+
+LAKE Lake Kariba
+names: Lake Kariba
+about: It formed behind a dam on the Zambezi in the late 1950s and holds more water than any other artificial lake.
+
+LAKE Lake Nasser
+names: Lake Nasser
+about: It formed behind the Aswan High Dam in the 1960s, and the temples of Abu Simbel were moved to higher ground to save them from its water.
+
+LAKE Lake Baikal
+names: Lake Baikal
+about: The deepest and oldest lake in the world, it holds about a fifth of all the fresh water on the surface of the Earth. The Baikal seal lives only here.
+
+LAKE Lake Ladoga
+names: Lake Ladoga
+about: The largest lake in Europe. During the siege of Leningrad, a road across its ice brought food into the city.
+
+LAKE Lake Onega
+names: Lake Onega
+about: The second largest lake in Europe, it has the wooden churches of Kizhi on one of its islands.
+
+LAKE Lake Balkhash
+names: Lake Balkhash
+about: A narrow strait divides it, and its western half holds fresh water while its eastern half is salty.
+
+LAKE Issyk-Kul
+names: Issyk-Kul
+about: A large, deep lake in the Tian Shan, it never freezes despite the cold winters, because its water is slightly salty.
+
+LAKE Aral Sea
+names: Aral Sea
+about: Once the fourth largest lake in the world, it has largely dried up since the rivers that fed it were turned to the cotton fields.
+
+LAKE Lake Van
+names: Lake Van
+about: The largest lake in Turkey, it is so salty that only one kind of fish lives in it. An Armenian church from the 10th century stands on its island of Akdamar.
+
+LAKE Lake Urmia
+names: Lake Urmia
+about: Once one of the largest salt lakes in the world, it has shrunk greatly because of droughts and dams.
+
+LAKE Dead Sea
+names: Dead Sea
+about: Its shore is the lowest land on Earth, and its water is so salty that people float on it easily. Its level falls every year.
+
+LAKE Lake Superior
+names: Lake Superior
+about: The largest of the Great Lakes, it is the largest freshwater lake in the world by area.
+
+LAKE Lake Michigan
+names: Lake Michigan
+about: The only one of the Great Lakes entirely in the United States, with Chicago on its shore.
+
+LAKE Lake Huron
+names: Lake Huron
+about: It has the longest shoreline of the Great Lakes, with thousands of islands, among them Manitoulin, the largest island in a lake in the world.
+
+LAKE Lake Erie
+names: Lake Erie
+about: The shallowest of the Great Lakes, it pours its water over Niagara Falls into Lake Ontario.
+
+LAKE Lake Ontario
+names: Lake Ontario
+about: The smallest of the Great Lakes, it drains into the Saint Lawrence River. Toronto lies on its shore.
+
+LAKE Lake Winnipeg
+names: Lake Winnipeg
+about: A large lake on the prairies, it drains north through the Nelson River to Hudson Bay.
+
+LAKE Great Bear Lake
+names: Great Bear Lake
+about: The largest lake entirely in Canada, it lies on the Arctic Circle and is frozen for most of the year.
+
+LAKE Great Slave Lake
+names: Great Slave Lake
+about: The deepest lake in North America, it is the source of the Mackenzie River. Yellowknife lies on its shore.
+
+LAKE Great Salt Lake
+names: Great Salt Lake
+about: The largest salt lake in the Western Hemisphere, it is what remains of a much larger lake of the ice age. Salt Lake City lies near it.
+
+LAKE Lake Nicaragua
+names: Lake Nicaragua; Cocibolca
+about: The largest lake in Central America, it has islands with volcanoes, and sharks swim into it up a river from the Caribbean.
+
+LAKE Lake Titicaca
+names: Lake Titicaca
+about: The largest lake in South America and one of the highest navigable lakes in the world. The Uros people live on floating islands made of reeds.
+
+LAKE Lake Geneva
+names: Lake Geneva; Lac Léman
+about: A crescent-shaped lake on the Rhône, between the Alps and the Jura. Geneva and Lausanne lie on its shore, and the Château de Chillon stands on a rock in its water.
+
+LAKE Lake Constance
+names: Lake Constance; Bodensee
+about: The Rhine flows through it, and the three countries on its shores have never agreed on a border across its water.
+
+LAKE Lake Garda
+names: Lake Garda
+about: The largest lake of Italy, between the Alps and the plain of the Po.
+
+LAKE Lake Balaton
+names: Lake Balaton
+about: The largest lake in Central Europe, it is shallow and warm in summer, and Hungarians call it their sea.
+
+LAKE Lake Skadar
+names: Lake Skadar; Lake Shkodër; Lake Scutari
+about: The largest lake in the Balkans, it is a reserve for pelicans and other birds.
+
+LAKE Vänern
+names: Vänern
+about: The largest lake in Sweden and the third largest in Europe. The Göta Canal links it with the Baltic Sea.
+
+LAKE Vättern
+names: Vättern
+about: The second largest lake in Sweden, it is known for its clear, cold water. The Göta Canal passes through it.
+
+LAKE Saimaa
+names: Saimaa
+about: The largest lake in Finland, a maze of islands and channels. The Saimaa ringed seal lives only here.
+
+LAKE Lake Peipus
+names: Lake Peipus; Lake Chudskoye
+about: In 1242 Alexander Nevsky defeated the Teutonic Knights in a battle on its ice. The border between Estonia and Russia now runs through it.
+
+LAKE Lake Eyre
+names: Lake Eyre; Kati Thanda
+about: The lowest point of Australia, it is usually a dry salt flat and fills with water only after rare heavy rains.
+
+LAKE Lake Taupo
+names: Lake Taupo
+about: The largest lake in New Zealand, it fills the crater of a volcano whose eruption about 1,800 years ago was one of the most violent of the past five thousand years.
+
+LAKE Lake Toba
+names: Lake Toba
+about: It fills the crater of a supervolcano that erupted about 74,000 years ago, one of the largest eruptions of the last few million years. Samosir, an island in it, is almost as large as Singapore.
+
+LAKE Tonlé Sap
+names: Tonlé Sap
+about: In the rainy season the Mekong rises and pushes water back up its river, and the lake grows to several times its size. Villages on stilts and boats line its shores.
+
+LAKE Qinghai Lake
+names: Qinghai Lake; Koko Nor
+about: The largest lake in China, it lies high on the Tibetan Plateau and is slightly salty.
+
+LAKE Lake Khanka
+names: Lake Khanka
+about: A large, shallow lake in the Far East, crossed by the border between Russia and China. Its marshes are a refuge for cranes and other birds.
+
+LAKE Lake Sevan
+names: Lake Sevan
+about: The largest lake in the Caucasus, about 1,900 meters above the sea. The old monastery of Sevanavank stood on an island until so much water was taken in Soviet times that the lake fell by about 20 meters.
+
+LAKE Lake Chilwa
+names: Lake Chilwa
+about: The second largest lake in Malawi is shallow and has no outlet. In very dry years, such as 1968, it has dried up completely.
+
+LAKE Curonian Lagoon
+names: Curonian Lagoon
+about: The Curonian Spit, a strip of sand dunes almost 100 kilometers long, separates it from the Baltic Sea. The border between Lithuania and Russia crosses both.
+
+LAKE Gatun Lake
+names: Gatun Lake; Lago Gatún
+about: It formed when a river was dammed for the Panama Canal, and ships cross it for 33 kilometers of their way between the oceans. When it was made, it was the largest artificial lake in the world.
+
+LAKE Lake Ilopango
+names: Lake Ilopango
+about: It fills the crater of a volcano beside San Salvador. In the 5th century a huge eruption destroyed the Maya towns around it.
+
+LAKE Lagoon Mirim
+names: Lagoon Mirim; Mirim Lagoon; Lagoa Mirim; Laguna Merín
+about: A large lagoon behind the sandy coast of the Atlantic, crossed by the border between Brazil and Uruguay. A channel joins it with the even larger Lagoa dos Patos in the north.
+
+SEA Mediterranean Sea
+names: Mediterranean Sea
+about: Its name means "sea in the middle of the land". It joins the Atlantic only through the narrow Strait of Gibraltar, and the civilizations of Egypt, Greece and Rome grew up around it.
+
+SEA Black Sea
+names: Black Sea
+about: Below a depth of about 150 meters its water holds no oxygen, which preserves old shipwrecks. The Bosporus links it with the Mediterranean.
+
+SEA Caspian Sea
+names: Caspian Sea
+about: The largest lake in the world, it is called a sea because its water is salty. It is a source of oil and of caviar from sturgeon.
+
+SEA Red Sea
+names: Red Sea
+about: One of the saltiest seas in the world, it is a young ocean, growing as Africa and Arabia drift apart. The Suez Canal links it with the Mediterranean.
+
+SEA Baltic Sea
+names: Baltic Sea
+about: A young sea formed after the ice age, its water is only slightly salty. The Hanseatic League traded around its shores.
+
+SEA North Sea
+names: North Sea
+about: Shallow and stormy, it lies between Britain and the European mainland. Oil and gas fields under it made Norway rich.
+
+SEA Norwegian Sea
+names: Norwegian Sea
+about: Warm water of the Gulf Stream crosses it and keeps the coast of Norway free of ice. The Lofoten islands rise from it.
+
+SEA Barents Sea
+names: Barents Sea
+about: Part of the Arctic Ocean, it is named after the Dutch explorer Willem Barentsz. Thanks to warm currents, its port of Murmansk stays free of ice all year.
+
+SEA Adriatic Sea
+names: Adriatic Sea
+about: The long arm of the Mediterranean between Italy and the Balkans. Venice was built on islands in a lagoon at its northern end.
+
+SEA Aegean Sea
+names: Aegean Sea
+about: It is dotted with Greek islands, where the Minoan and Greek civilizations grew. Its name may come from Aegeus, a legendary king of Athens.
+
+SEA Ionian Sea
+names: Ionian Sea
+about: It lies between Greece and southern Italy, and its deepest point is the deepest in the Mediterranean.
+
+SEA Tyrrhenian Sea
+names: Tyrrhenian Sea
+about: It lies between the west coast of Italy and the islands of Corsica, Sardinia and Sicily. Among its volcanic islands is Stromboli, which erupts almost all the time.
+
+SEA Irish Sea
+names: Irish Sea
+about: It lies between Ireland and Great Britain, with the Isle of Man in its middle. Ferries cross it between Dublin and Holyhead.
+
+SEA Bay of Biscay
+names: Bay of Biscay
+about: Known for its storms and high waves, it lies between the west coast of France and the north coast of Spain.
+
+SEA English Channel
+names: English Channel; La Manche
+about: One of the busiest sea lanes in the world, it separates England from France. Since 1994 a tunnel under it has joined the two countries.
+
+SEA Gulf of Bothnia
+names: Gulf of Bothnia
+about: The northern arm of the Baltic Sea, between Sweden and Finland. Its water is almost fresh, and its northern part freezes over every winter.
+
+SEA Sea of Azov
+names: Sea of Azov
+about: The shallowest sea in the world, it is linked to the Black Sea by the Kerch Strait.
+
+SEA Persian Gulf
+names: Persian Gulf; Arabian Gulf
+about: Some of the largest oil and gas fields in the world lie around it. The Strait of Hormuz joins it to the ocean.
+
+SEA Gulf of Oman
+names: Gulf of Oman
+about: It links the Strait of Hormuz with the Arabian Sea, and much of the oil of the world passes through it on tankers.
+
+SEA Gulf of Aden
+names: Gulf of Aden
+about: It links the Red Sea with the Arabian Sea and is one of the busiest shipping lanes in the world. Pirates troubled it in the 2000s.
+
+SEA Arabian Sea
+names: Arabian Sea
+about: Part of the Indian Ocean between Arabia and India. For centuries the monsoon winds carried trading ships across it.
+
+SEA Bay of Bengal
+names: Bay of Bengal
+about: The largest bay in the world, it receives the Ganges and the Brahmaputra. Powerful cyclones form over it.
+
+SEA Andaman Sea
+names: Andaman Sea
+about: It lies east of the Andaman and Nicobar Islands, and the tsunami of 2004 struck its coasts.
+
+SEA Gulf of Thailand
+names: Gulf of Thailand; Gulf of Siam
+about: A shallow, warm arm of the South China Sea, rich in fish and in natural gas.
+
+SEA South China Sea
+names: South China Sea
+about: One of the busiest shipping routes in the world, it has many small islands and reefs claimed by several countries.
+
+SEA East China Sea
+names: East China Sea
+about: The Yangtze flows into it near Shanghai, and some of its small islands are claimed by more than one country.
+
+SEA Yellow Sea
+names: Yellow Sea
+about: It is named after the yellow silt that rivers carry into it. Its tides uncover vast mudflats, where migrating birds stop to feed.
+
+SEA Sea of Japan
+names: Sea of Japan; East Sea
+about: It lies between Japan and the Asian mainland. Korea calls it the East Sea.
+
+SEA Sea of Okhotsk
+names: Sea of Okhotsk
+about: Ice covers it for much of the winter, and it is the southernmost sea in the Northern Hemisphere that freezes over.
+
+SEA Philippine Sea
+names: Philippine Sea
+about: It holds some of the deepest trenches in the ocean. A great naval battle was fought here in 1944.
+
+SEA Java Sea
+names: Java Sea
+about: A shallow sea between Java and Borneo, it was one of the main routes of the spice trade.
+
+SEA Celebes Sea
+names: Celebes Sea; Sulawesi Sea
+about: A deep sea between Mindanao, Borneo and Sulawesi, rich in coral reefs.
+
+SEA Banda Sea
+names: Banda Sea
+about: Nutmeg once grew only on the small Banda Islands in this sea, and the Dutch fought to control them.
+
+SEA Arafura Sea
+names: Arafura Sea
+about: A shallow sea between Australia and New Guinea. During the ice age it was dry land that joined the two.
+
+SEA Coral Sea
+names: Coral Sea
+about: The Great Barrier Reef, the largest coral reef in the world, lines its western edge. A battle here in 1942 was the first fought between aircraft carriers.
+
+SEA Tasman Sea
+names: Tasman Sea
+about: It lies between Australia and New Zealand and is named after the Dutch explorer Abel Tasman.
+
+SEA Gulf of Carpentaria
+names: Gulf of Carpentaria
+about: A large, shallow gulf in northern Australia, known for its long roll clouds, the morning glory.
+
+SEA Caribbean Sea
+names: Caribbean Sea
+about: Named after the Carib people, it saw the Spanish treasure fleets and the pirates who hunted them. Hurricanes cross it most summers.
+
+SEA Gulf of Mexico
+names: Gulf of Mexico; Gulf of America
+about: The Mississippi flows into it, and much of the oil of the United States comes from under it. Hurricanes often strike its coasts.
+
+SEA Gulf of California
+names: Gulf of California; Sea of Cortez
+about: A long, narrow sea between Baja California and the Mexican mainland. Jacques Cousteau called it the aquarium of the world.
+
+SEA Hudson Bay
+names: Hudson Bay
+about: A huge, shallow bay in northern Canada, frozen for half the year. The Hudson's Bay Company, founded in 1670, traded furs around it.
+
+SEA Labrador Sea
+names: Labrador Sea
+about: It lies between Labrador and Greenland, and icebergs drift south through it.
+
+SEA Baffin Bay
+names: Baffin Bay
+about: It lies between Greenland and Baffin Island and is covered by ice for most of the year. Explorers searched it for the Northwest Passage.
+
+SEA Gulf of Alaska
+names: Gulf of Alaska
+about: Glaciers flow into it from the high mountains along its coast, and its waters are rich in salmon and whales.
+
+SEA Gulf of Guinea
+names: Gulf of Guinea
+about: The equator and the prime meridian cross in it. Much of the oil of Africa comes from under its waters.
+
+SEA Mozambique Channel
+names: Mozambique Channel
+about: It separates Madagascar from the African mainland, and the Comoros lie at its northern end.
+
+SEA Levantine Sea
+names: Levantine Sea
+about: The easternmost part of the Mediterranean, around Cyprus. Phoenician traders sailed from its shores, and large gas fields have been found under it since 2009.
+
+SEA Gulf of Riga
+names: Gulf of Riga
+about: An arm of the Baltic Sea between Latvia and Estonia, almost closed off by the island of Saaremaa. Ice covers it in cold winters.
+
+SEA Greenland Sea
+names: Greenland Sea
+about: Cold, heavy water sinks to the bottom of the ocean here, which helps to drive the currents of the whole Atlantic. Ice from the Arctic drifts south through it along the coast of Greenland.
+
+SEA Gulf of Bahrain
+names: Gulf of Bahrain
+about: An arm of the Persian Gulf between Saudi Arabia and Qatar, with the islands of Bahrain in it. A causeway across it has joined Bahrain to the mainland since 1986.
+
+SEA Laccadive Sea
+names: Laccadive Sea; Lakshadweep Sea
+about: A warm sea between India, Sri Lanka and the Maldives, rich in fish and corals. It is named after the Laccadive Islands, which belong to India.
+
+SEA Palk Strait
+names: Palk Strait
+about: It separates India from Sri Lanka and is too shallow for large ships. In the Ramayana, an army of monkeys built the chain of sandbanks at its southern end so that Rama could cross.
+
+SEA Singapore Strait
+names: Singapore Strait; Strait of Singapore
+about: One of the busiest waterways in the world. Most ships between the Indian Ocean and East Asia pass through it, which made Singapore one of the largest ports on Earth.
+
+SEA Taiwan Strait
+names: Taiwan Strait; Formosa Strait
+about: It separates Taiwan from the Chinese mainland and is about 130 kilometers wide at its narrowest. In the ice age it was dry land.
+
+SEA Timor Sea
+names: Timor Sea
+about: A shallow sea between Timor and Australia, with fields of oil and gas under it. The first people of Australia may have crossed it by boat more than 50,000 years ago.
+
+SEA Great Australian Bight
+names: Great Australian Bight
+about: The dry Nullarbor Plain ends here in a long line of steep cliffs. In winter southern right whales come to the bight to give birth.
+
+SEA Shark Bay
+names: Shark Bay
+about: Its stromatolites, rocky mounds built by microbes, look like the oldest traces of life on Earth. Thousands of dugongs graze on its seagrass, and wild dolphins come to the beach at Monkey Mia.
+
+SEA Bering Sea
+names: Bering Sea
+about: It lies between Siberia and Alaska, and in the ice age people walked to America over land that is now under its northern part. It is named after Vitus Bering, who explored it for Russia in 1728.
+
+SEA Laptev Sea
+names: Laptev Sea
+about: Part of the Arctic Ocean north of Siberia, frozen for most of the year. Much of the ice that drifts across the Arctic forms here.
+
+SEA Straits of Florida
+names: Straits of Florida; Florida Strait
+about: The Gulf Stream begins here, between Florida, Cuba and the Bahamas. Many Cubans have crossed it on small boats and rafts to reach the United States.
+
+SEA Gulf of Honduras
+names: Gulf of Honduras
+about: An arm of the Caribbean Sea. Along the coast of Belize lies part of the second largest coral reef in the world.
+
+SEA Gulf of Fonseca
+names: Gulf of Fonseca
+about: El Salvador, Honduras and Nicaragua share its waters, and it is the only way for Honduras to the Pacific. The volcano Cosigüina beside it had one of the largest eruptions of Central America in 1835.
+
+SEA Río de la Plata
+names: Río de la Plata; River Plate
+about: The wide mouth of the Paraná and the Uruguay, with Buenos Aires and Montevideo on its shores. Its name means "river of silver", after the riches that the Spanish hoped to find upstream.
+
+MOUNTAINS Alps
+names: Alps
+about: The highest mountains in Western Europe, with Mont Blanc at their top. Hannibal crossed them with elephants in 218 BC.
+
+MOUNTAINS Andes
+names: Andes
+about: The longest mountain range in the world, they run along the whole west of South America. Aconcagua, their highest peak, is the highest mountain outside Asia.
+
+MOUNTAINS Rocky Mountains
+names: Rocky Mountains; Rockies
+about: They stretch from northern Canada to New Mexico and form the Continental Divide, which sends rivers either to the Pacific or to the Atlantic.
+
+MOUNTAINS Himalayas
+names: Himalayas
+about: The highest mountains in the world, with Mount Everest at their top. They are still rising as India pushes into Asia.
+
+MOUNTAINS Karakoram
+names: Karakoram
+about: They hold K2, the second highest mountain in the world, and some of the longest glaciers outside the polar regions.
+
+MOUNTAINS Hindu Kush
+names: Hindu Kush
+about: Alexander the Great crossed them on his way to India. Their highest peak, Tirich Mir, rises in Pakistan.
+
+MOUNTAINS Tian Shan
+names: Tian Shan
+about: Their name means "Celestial Mountains". They run across Central Asia, and the Silk Road passed along their foothills.
+
+MOUNTAINS Kunlun Mountains
+names: Kunlun Mountains
+about: One of the longest ranges in Asia, they form the northern edge of the Tibetan Plateau.
+
+MOUNTAINS Altai Mountains
+names: Altai Mountains
+about: Four countries meet in them, and many scholars see them as the early home of the Turkic peoples.
+
+MOUNTAINS Pamir Mountains
+names: Pamir Mountains; Pamirs
+about: Called the Roof of the World, they rise where the Himalayas, the Tian Shan and the Hindu Kush meet.
+
+MOUNTAINS Caucasus Mountains
+names: Caucasus Mountains
+about: They stretch between the Black Sea and the Caspian Sea, and their peak Elbrus is often called the highest mountain in Europe.
+
+MOUNTAINS Ural Mountains
+names: Ural Mountains; Urals
+about: They run from the Arctic to Kazakhstan and are seen as the border between Europe and Asia. They are rich in metals and gems.
+
+MOUNTAINS Carpathian Mountains
+names: Carpathian Mountains; Carpathians
+about: They curve through Central and Eastern Europe and hold some of the largest old forests of the continent, with bears, wolves and lynx.
+
+MOUNTAINS Pyrenees
+names: Pyrenees
+about: They separate the Iberian Peninsula from France, and the small country of Andorra lies among them.
+
+MOUNTAINS Apennines
+names: Apennines; Appennini
+about: They run down the whole length of the peninsula, and San Marino lies on them.
+
+MOUNTAINS Dinaric Alps
+names: Dinaric Alps
+about: They run along the Adriatic coast and are made of limestone, full of caves, sinkholes and underground rivers.
+
+MOUNTAINS Balkan Mountains
+names: Balkan Mountains; Stara Planina
+about: They gave their name to the whole Balkan Peninsula and run across Bulgaria into Serbia.
+
+MOUNTAINS Scandinavian Mountains
+names: Scandinavian Mountains
+about: They run along the length of Norway, and their glaciers carved its fjords.
+
+MOUNTAINS Atlas Mountains
+names: Atlas Mountains
+about: They separate the Mediterranean coast from the Sahara, and Berber villages cling to their slopes.
+
+MOUNTAINS Ethiopian Highlands
+names: Ethiopian Highlands
+about: The largest area of high land in Africa, called the Roof of Africa. The Blue Nile rises here.
+
+MOUNTAINS Drakensberg
+names: Drakensberg
+about: The highest mountains of southern Africa, they hold thousands of rock paintings by the San people.
+
+MOUNTAINS Tibesti Mountains
+names: Tibesti Mountains
+about: Volcanic mountains in the middle of the Sahara, with the highest peak of the desert, Emi Koussi.
+
+MOUNTAINS Hoggar Mountains
+names: Hoggar Mountains; Ahaggar Mountains
+about: A high land of volcanic rock in the Sahara and home of the Tuareg. The French hermit Charles de Foucauld lived among them.
+
+MOUNTAINS Great Dividing Range
+names: Great Dividing Range
+about: They run along the whole east of Australia and divide the rivers that flow to the coast from those that flow inland.
+
+MOUNTAINS Southern Alps
+names: Southern Alps
+about: They run along the South Island of New Zealand, with Aoraki, Mount Cook, at their top. Their glaciers reach almost down to the rainforest.
+
+MOUNTAINS Appalachian Mountains
+names: Appalachian Mountains; Appalachians
+about: Among the oldest mountains on Earth, they were once as high as the Alps. A hiking trail runs along them from Georgia to Maine.
+
+MOUNTAINS Cascade Range
+names: Cascade Range; Cascades
+about: A chain of volcanoes, among them Mount Rainier and Mount St. Helens, which erupted in 1980.
+
+MOUNTAINS Brooks Range
+names: Brooks Range
+about: The northernmost mountains of North America reach from Alaska into Canada, far above the Arctic Circle. Only one road crosses them.
+
+MOUNTAINS Sierra Madre Occidental
+names: Sierra Madre Occidental
+about: They run along western Mexico, cut by deep canyons such as the Copper Canyon, larger than the Grand Canyon.
+
+MOUNTAINS Sierra Madre Oriental
+names: Sierra Madre Oriental
+about: They run along eastern Mexico, and the city of Monterrey lies at their foot.
+
+MOUNTAINS Zagros Mountains
+names: Zagros Mountains
+about: They run from Turkey to the Persian Gulf, and some of the first farming villages grew in their valleys.
+
+MOUNTAINS Elburz Mountains
+names: Elburz Mountains; Alborz Mountains
+about: They separate the Caspian Sea from the Iranian plateau and hold Damavand, the highest volcano in Asia.
+
+MOUNTAINS Taurus Mountains
+names: Taurus Mountains
+about: They run along the south coast of Turkey, and the Tigris and the Euphrates rise near their eastern end.
+
+MOUNTAINS Western Ghats
+names: Western Ghats
+about: They run along the west coast of India and catch the monsoon rains. Their forests are among the richest in plants and animals in the world.
+
+MOUNTAINS Annamite Range
+names: Annamite Range
+about: They run along the border of Vietnam and Laos. The saola, a rare wild ox, was discovered in their forests only in 1992.
+
+MOUNTAINS Jura Mountains
+names: Jura Mountains
+about: They gave their name to the Jurassic period, after the rocks studied here. Their valleys are known for watchmaking.
+
+MOUNTAINS Vosges
+names: Vosges
+about: Low, wooded mountains in eastern France, with the vineyards of Alsace on their eastern slopes.
+
+MOUNTAINS Tatra Mountains
+names: Tatra Mountains
+about: The highest part of the Carpathians, they rise like small Alps on the border of Poland and Slovakia.
+
+MOUNTAINS Verkhoyansk Range
+names: Verkhoyansk Range
+about: They lie in eastern Siberia near Verkhoyansk and Oymyakon, the coldest towns in the Northern Hemisphere.
+
+MOUNTAINS Guinea Highlands
+names: Guinea Highlands
+about: The Niger rises in these wooded mountains, not far from the Atlantic. On Mount Nimba, where three countries meet, lives a toad that gives birth to live young.
+
+MOUNTAINS Mount Kenya
+names: Mount Kenya
+about: The second highest mountain in Africa is an old volcano with small glaciers, almost on the equator. It gave Kenya its name.
+
+MOUNTAINS Lebombo Mountains
+names: Lebombo Mountains; Lubombo Mountains
+about: A long, narrow ridge along the borders of South Africa, Eswatini and Mozambique. A notched bone found in a cave here is more than 40,000 years old and may be one of the oldest tools for counting.
+
+MOUNTAINS Ardennes
+names: Ardennes
+about: Old, low mountains covered with forest. German armies came through them in both world wars, and the Battle of the Bulge was fought here in the winter of 1944.
+
+MOUNTAINS Šar Mountains
+names: Šar Mountains; Sharr Mountains; Šar Planina
+about: Among the highest mountains of the Balkans, with wide meadows where sheep graze in summer. They gave their name to a breed of sheepdog, the Šarplaninac.
+
+MOUNTAINS Lesser Caucasus
+names: Lesser Caucasus
+about: Mountains and high plateaus south of the main range of the Caucasus, many of them old volcanoes. Lake Sevan lies among them.
+
+MOUNTAINS Troodos Mountains
+names: Troodos Mountains
+about: They were once the bottom of an ocean, and their copper was traded all over the ancient Mediterranean. Small churches painted in Byzantine times stand in their valleys.
+
+MOUNTAINS Blue Mountains
+names: Blue Mountains
+about: The highest mountains of Jamaica, often covered in a blue mist. One of the most expensive coffees in the world grows on their slopes.
+
+MOUNTAINS Maya Mountains
+names: Maya Mountains
+about: The first reserve for jaguars in the world was set up in their forests in the 1980s. The ruins of Caracol, a great city of the Maya, lie at their western edge.
+
+MOUNTAINS Talamanca Mountains
+names: Talamanca Mountains; Cordillera de Talamanca
+about: The highest mountains of Costa Rica and Panama. The park that protects their forests on both sides of the border is called La Amistad, "friendship".
+
+MOUNTAINS Guiana Highlands
+names: Guiana Highlands
+about: Mountains as flat as tables, the tepuis, rise out of the forest here. Angel Falls, the highest waterfall in the world, drops from one of them.
+
+DESERT Sahara
+names: Sahara
+about: The largest hot desert in the world, almost as large as the United States. Thousands of years ago it was green, with lakes and herds of animals.
+
+DESERT Gobi
+names: Gobi
+about: A cold desert of rock and gravel more than sand. The first dinosaur eggs known to science were found here in the 1920s.
+
+DESERT Kalahari
+names: Kalahari
+about: A semi-desert of red sand and grass, home to the San people, who have lived here as hunters for thousands of years.
+
+DESERT Namib
+names: Namib
+about: Often called the oldest desert in the world, it has some of the highest sand dunes, which run down to the Atlantic.
+
+DESERT Atacama
+names: Atacama
+about: The driest desert outside the polar regions, where some places have never recorded rain. Its clear skies have made it a home for great telescopes.
+
+DESERT Rub' al Khali
+names: Rub' al Khali; Empty Quarter
+about: The Empty Quarter, the largest continuous desert of sand in the world, covers much of the south of the Arabian Peninsula.
+
+DESERT Syrian Desert
+names: Syrian Desert
+about: A desert of rock and gravel between the Euphrates and the Levant. The ancient city of Palmyra stood at an oasis in it.
+
+DESERT An Nafud
+names: An Nafud
+about: A desert of red sand dunes in the north of Arabia, which T. E. Lawrence and his allies crossed in 1917.
+
+DESERT Karakum
+names: Karakum
+about: Its name means "black sand". The Darvaza gas crater, called the Door to Hell, has been burning in it since 1971.
+
+DESERT Kyzylkum
+names: Kyzylkum; Kyzyl Kum
+about: Its name means "red sand". It lies between the Amu Darya and the Syr Darya and holds large deposits of gold and uranium.
+
+DESERT Taklamakan
+names: Taklamakan
+about: A sea of sand dunes in western China, ringed by oases of the Silk Road. Its name is often said to mean "you go in and do not come out".
+
+DESERT Thar Desert
+names: Thar Desert
+about: The Great Indian Desert is one of the most densely populated deserts in the world. The city of Jaisalmer was built of yellow sandstone in it.
+
+DESERT Great Sandy Desert
+names: Great Sandy Desert
+about: A desert of red sand dunes in northwestern Australia, crossed by the Canning Stock Route.
+
+DESERT Great Victoria Desert
+names: Great Victoria Desert
+about: The largest desert in Australia, with sand hills and salt lakes. British nuclear tests took place at Maralinga on its edge.
+
+DESERT Gibson Desert
+names: Gibson Desert
+about: It is named after Alfred Gibson, an explorer who disappeared in it in 1874.
+
+DESERT Simpson Desert
+names: Simpson Desert
+about: It has the longest parallel sand dunes in the world, running for hundreds of kilometers.
+
+DESERT Sonoran Desert
+names: Sonoran Desert
+about: It is the home of the saguaro, a giant cactus that can live for two hundred years. Phoenix and Tucson lie in it.
+
+DESERT Chihuahuan Desert
+names: Chihuahuan Desert
+about: The largest desert in North America, it is rich in kinds of cactus. The White Sands, dunes of gypsum, lie at its northern end.
+
+DESERT Negev
+names: Negev
+about: It covers more than half of Israel. The Nabataeans built towns across it along the incense route.
+
+DESERT Dasht-e Kavir
+names: Dasht-e Kavir
+about: The Great Salt Desert of central Iran, with crusts of salt over mud that can trap travelers.
+
+DESERT Dasht-e Lut
+names: Dasht-e Lut
+about: Satellites have measured some of the hottest ground temperatures on Earth here, and its winds have carved huge ridges in the rock.
+
+DESERT Danakil Desert
+names: Danakil Desert
+about: One of the hottest places on Earth, it lies below sea level and has salt flats, sulfur springs and the lava lake of Erta Ale.
+
+DESERT Ténéré
+names: Ténéré
+about: Its name means "desert" in the language of the Tuareg. A lone acacia here was called the most isolated tree in the world until a truck knocked it down in 1973.
+
+DESERT Patagonian Desert
+names: Patagonian Desert; Patagonian Steppe
+about: A cold, windy desert behind the Andes, which keep the rain away. Some of the largest dinosaurs ever found were dug up here, and guanacos and sheep graze on its dry grass.
+
+ISLAND Sicily
+names: Sicily; Sicilia
+about: The largest island in the Mediterranean, with Mount Etna, one of the most active volcanoes on Earth.
+
+ISLAND Sardinia
+names: Sardinia; Sardegna
+about: The second largest island in the Mediterranean, known for its thousands of old stone towers.
+
+ISLAND Crete
+names: Crete; Kriti
+about: The largest Greek island, it was the home of the Minoans, the first great civilization of Europe, who built the palace of Knossos.
+
+ISLAND Rhodes
+names: Rhodes; Rodos
+about: Its giant statue of the sun god Helios, the Colossus, was one of the Seven Wonders of the World. The Knights of St. John held the island until 1522.
+
+ISLAND Corfu
+names: Corfu; Kerkyra
+about: Venice held it for four centuries, and the Ottomans never took it. Its old town with two fortresses is a World Heritage Site.
+
+ISLAND Lesbos
+names: Lesbos; Lesvos
+about: It was the home of the poet Sappho in the 7th century BC. It lies close to the coast of Turkey.
+
+ISLAND Mallorca
+names: Mallorca; Majorca
+about: The largest of the Balearic Islands, with the Gothic cathedral of Palma standing over the sea. The composer Chopin spent a winter here.
+
+ISLAND Ibiza
+names: Ibiza
+about: The Phoenicians founded a town here, and its walled old town is a World Heritage Site. It is famous for its nightlife.
+
+ISLAND Tenerife
+names: Tenerife
+about: The largest of the Canary Islands. Its volcano, Mount Teide, is the highest mountain in Spain.
+
+ISLAND Corsica
+names: Corsica; Corse
+about: Napoleon was born here in 1769, a year after France bought the island from Genoa. Its mountains rise straight from the sea.
+
+ISLAND Réunion
+names: Réunion
+about: A French island in the Indian Ocean, it has one of the most active volcanoes in the world, the Piton de la Fournaise.
+
+ISLAND Martinique
+names: Martinique
+about: In 1902 the eruption of Mount Pelée destroyed its largest town, Saint-Pierre, and killed almost all its people.
+
+ISLAND Madeira
+names: Madeira
+about: Portuguese sailors found it empty in 1419 and covered it with sugar cane and later with vineyards. Madeira wine and the footballer Cristiano Ronaldo come from here.
+
+ISLAND Azores
+names: Azores; Açores
+about: Nine volcanic islands in the middle of the Atlantic, where the plates of America, Europe and Africa meet. Ships crossing the ocean have stopped here for centuries.
+
+ISLAND Isle of Skye
+names: Isle of Skye
+about: The largest island of the Inner Hebrides in Scotland, known for the jagged Cuillin mountains. Flora MacDonald helped Bonnie Prince Charlie escape here in 1746.
+
+ISLAND Isle of Wight
+names: Isle of Wight
+about: It lies off the south coast of England, and Queen Victoria died at her house here, Osborne, in 1901.
+
+ISLAND Shetland Islands
+names: Shetland Islands
+about: The northernmost part of the United Kingdom, they belonged to Norway until 1469. Shetland ponies come from here.
+
+ISLAND Zealand
+names: Zealand; Sjælland
+about: The largest island of Denmark, with Copenhagen on its east coast. Bridges join it with Funen and with Sweden.
+
+ISLAND Bornholm
+names: Bornholm
+about: A Danish island in the Baltic Sea, closer to Sweden than to the rest of Denmark, known for its round churches.
+
+ISLAND Greenland
+names: Greenland; Kalaallit Nunaat
+about: The largest island in the world, mostly covered by an ice sheet up to three kilometers thick. Norse settlers lived here from about 985 until the 15th century.
+
+ISLAND Gotland
+names: Gotland
+about: The largest island in the Baltic Sea. Its town of Visby was a rich Hanseatic port and still has its medieval walls.
+
+ISLAND Öland
+names: Öland
+about: A long, narrow island off the coast of Sweden, joined to the mainland by a bridge. Its southern limestone plain is a World Heritage Site.
+
+ISLAND Spitsbergen
+names: Spitsbergen
+about: The largest island of Svalbard, far north of Norway. A vault inside one of its mountains stores seeds of crops from all over the world.
+
+ISLAND Åland
+names: Åland; Ahvenanmaa
+about: Its people speak Swedish, and it governs itself as a demilitarized part of Finland.
+
+ISLAND Saaremaa
+names: Saaremaa
+about: The largest island of Estonia, it has a medieval castle at Kuressaare and a crater left by a meteorite.
+
+ISLAND Rügen
+names: Rügen
+about: The largest island of Germany, famous for its white chalk cliffs, which Caspar David Friedrich painted.
+
+ISLAND Krk
+names: Krk
+about: One of the two largest islands of the Adriatic, joined to the mainland by a bridge. The Baška tablet, one of the oldest texts in Croatian, was found here.
+
+ISLAND Gozo
+names: Gozo
+about: The second island of Malta, it has the temples of Ġgantija, older than the pyramids of Egypt.
+
+ISLAND Djerba
+names: Djerba
+about: The largest island of Tunisia has one of the oldest synagogues in the world, El Ghriba. Legend says it was the island of the lotus-eaters in the Odyssey.
+
+ISLAND Zanzibar
+names: Zanzibar; Unguja
+about: It was the center of the spice and slave trade of the sultans of Oman, and its Stone Town is a World Heritage Site. Freddie Mercury was born here.
+
+ISLAND Pemba Island
+names: Pemba Island
+about: It lies north of Zanzibar and grows most of the cloves of Tanzania.
+
+ISLAND Socotra
+names: Socotra
+about: About a third of its plants grow nowhere else, among them the dragon's blood tree with its umbrella-shaped crown.
+
+ISLAND Bioko
+names: Bioko
+about: Its volcanic peaks rise from the Gulf of Guinea, and rare monkeys live in its forests. The old capital, Malabo, lies on its north coast.
+
+ISLAND Nosy Be
+names: Nosy Be
+about: A tropical island off northwestern Madagascar, known as the perfume island for its ylang-ylang flowers.
+
+ISLAND Grande Comore
+names: Grande Comore; Ngazidja
+about: The largest island of the Comoros, home to the capital. The coelacanth, a fish once thought to have died out with the dinosaurs, lives in its waters.
+
+ISLAND Mahé
+names: Mahé
+about: The largest island of the Seychelles, with the capital, Victoria, and granite mountains covered with forest.
+
+ISLAND Rodrigues
+names: Rodrigues
+about: A small island of Mauritius, it was home to the Rodrigues solitaire, a relative of the dodo that also died out.
+
+ISLAND Boa Vista
+names: Boa Vista
+about: An island of Cape Verde with sand dunes blown from the Sahara, where loggerhead turtles lay their eggs.
+
+ISLAND Robben Island
+names: Robben Island
+about: Nelson Mandela was held prisoner here for eighteen years. The prison is now a museum and a World Heritage Site.
+
+ISLAND Qeshm
+names: Qeshm
+about: The largest island in the Persian Gulf, at the Strait of Hormuz. Its salt cave and valleys of eroded stone are a geopark.
+
+ISLAND Masirah
+names: Masirah
+about: A desert island off the east coast of Oman, where many sea turtles nest.
+
+ISLAND Andaman Islands
+names: Andaman Islands
+about: The Sentinelese, who live on one of them, have rejected all contact with outsiders. The British held prisoners in the Cellular Jail at Port Blair.
+
+ISLAND Java
+names: Java; Jawa
+about: The most populous island in the world, home to more than half of all Indonesians. The volcano Merapi and the temple of Borobudur are here.
+
+ISLAND Sumatra
+names: Sumatra; Sumatera
+about: The largest island entirely in Indonesia, it has forests where orangutans and tigers live. The tsunami of 2004 struck its northern tip.
+
+ISLAND Sulawesi
+names: Sulawesi; Celebes
+about: Its shape looks like a giant orchid, with four long arms. Some of the oldest cave paintings in the world are here.
+
+ISLAND Bali
+names: Bali
+about: Most of its people are Hindu, unlike the rest of Indonesia, and its rice terraces and temples draw visitors from around the world.
+
+ISLAND Lombok
+names: Lombok
+about: The large volcano Rinjani rises over it. The Wallace Line, which divides the animals of Asia from those of Australia, runs between it and Bali.
+
+ISLAND Flores
+names: Flores
+about: The remains of a small human species, Homo floresiensis, were found in a cave here. Its volcano Kelimutu has three crater lakes of different colors.
+
+ISLAND Langkawi
+names: Langkawi
+about: A group of islands off the west coast of Malaysia, known for their forests and beaches and a cable car to a mountain top.
+
+ISLAND Penang
+names: Penang; Pinang
+about: Its town of George Town was the first British settlement in Malaya. A long bridge joins it to the mainland.
+
+ISLAND Luzon
+names: Luzon
+about: The largest island of the Philippines, with Manila and the rice terraces of the Cordillera, carved into the mountains centuries ago.
+
+ISLAND Mindanao
+names: Mindanao
+about: The second largest island of the Philippines, it has a large Muslim population and Mount Apo, the highest peak of the country.
+
+ISLAND Palawan
+names: Palawan
+about: A long, narrow island in the west of the Philippines, with an underground river that flows through a cave to the sea.
+
+ISLAND Phuket
+names: Phuket
+about: The largest island of Thailand, it grew rich from tin mining before tourism. The tsunami of 2004 struck its beaches.
+
+ISLAND Koh Samui
+names: Koh Samui; Ko Samui
+about: An island in the Gulf of Thailand, known for its coconut palms and beaches.
+
+ISLAND Phú Quốc
+names: Phú Quốc
+about: The largest island of Vietnam, close to Cambodia, known for its fish sauce and its pearls.
+
+ISLAND Hainan
+names: Hainan
+about: A tropical island in the South China Sea, it is the southernmost province of China.
+
+ISLAND Jeju
+names: Jeju; Cheju
+about: A volcanic island south of Korea with Hallasan, the highest mountain of South Korea. Its women divers, the haenyeo, gather seafood without breathing equipment.
+
+ISLAND Honshu
+names: Honshu
+about: The largest island of Japan, with Tokyo, Kyoto and Osaka, and Mount Fuji.
+
+ISLAND Hokkaido
+names: Hokkaido
+about: The northernmost of the main islands of Japan, with cold, snowy winters. The Ainu are its native people.
+
+ISLAND Kyushu
+names: Kyushu
+about: The southernmost of the main islands of Japan, with active volcanoes such as Sakurajima. Nagasaki, where Europeans traded during the years of isolation, lies here.
+
+ISLAND Shikoku
+names: Shikoku
+about: The smallest of the main islands of Japan, known for a pilgrimage route to 88 Buddhist temples.
+
+ISLAND Okinawa
+names: Okinawa
+about: The largest of the Ryukyu Islands, it was the center of an independent kingdom until Japan took it in 1879. A fierce battle was fought here in 1945.
+
+ISLAND Sakhalin
+names: Sakhalin
+about: A long island north of Japan, divided between Japan and Russia from 1905 to 1945. It has large fields of oil and gas.
+
+ISLAND Novaya Zemlya
+names: Novaya Zemlya
+about: Two Arctic islands where the Soviet Union tested its nuclear weapons, among them the largest bomb ever exploded, in 1961.
+
+ISLAND Tasmania
+names: Tasmania
+about: An island state south of the Australian mainland, home to the Tasmanian devil. Much of it is protected as national parks.
+
+ISLAND Kangaroo Island
+names: Kangaroo Island
+about: The third largest island of Australia, rich in wildlife. Bushfires burned about half of it in 2020.
+
+ISLAND South Island
+names: South Island; Te Waipounamu
+about: The larger of the main islands of New Zealand, with the Southern Alps, glaciers and fjords.
+
+ISLAND Stewart Island
+names: Stewart Island; Rakiura
+about: The third island of New Zealand, almost all of it a national park, home to the kiwi.
+
+ISLAND New Britain
+names: New Britain
+about: The largest island of the Bismarck Archipelago, with active volcanoes around the town of Rabaul.
+
+ISLAND Bougainville
+names: Bougainville
+about: It voted for independence from Papua New Guinea in 2019, after a long conflict that began over a copper mine.
+
+ISLAND Guadalcanal
+names: Guadalcanal
+about: The largest island of the Solomon Islands, where American and Japanese forces fought for months in 1942 and 1943.
+
+ISLAND Malaita
+names: Malaita
+about: The most populous island of the Solomon Islands, where people still use shell money and some live on islands they built in the lagoons.
+
+ISLAND Espiritu Santo
+names: Espiritu Santo
+about: The largest island of Vanuatu, it was a large American base in the Second World War, and James Michener set his Tales of the South Pacific here.
+
+ISLAND Tanna
+names: Tanna
+about: Its volcano, Mount Yasur, has erupted almost without pause for centuries. Some of its villagers revere a figure named John Frum.
+
+ISLAND Viti Levu
+names: Viti Levu
+about: The largest island of Fiji, with the capital, Suva, and most of its people.
+
+ISLAND Vanua Levu
+names: Vanua Levu
+about: The second largest island of Fiji, known for its sugar cane and its coral reefs.
+
+ISLAND Upolu
+names: Upolu
+about: The main island of Samoa, with the capital, Apia.
+
+ISLAND Savai'i
+names: Savai'i
+about: The largest island of Samoa, made of volcanoes, where lava flows of the early 20th century still cover old villages.
+
+ISLAND Tongatapu
+names: Tongatapu
+about: The main island of Tonga, with the capital and an ancient stone gateway, the Haʻamonga ʻa Maui.
+
+ISLAND Kiritimati
+names: Kiritimati; Christmas Island
+about: The largest coral atoll in the world by land area. It is one of the first places on Earth to see each new year.
+
+ISLAND Bikini Atoll
+names: Bikini Atoll
+about: The United States tested nuclear bombs here from 1946, after moving its people away. The swimsuit was named after it.
+
+ISLAND Pohnpei
+names: Pohnpei
+about: One of the wettest places on Earth, its mountains are covered with rainforest. It holds the capital of Micronesia.
+
+ISLAND Babeldaob
+names: Babeldaob
+about: The largest island of Palau, with the capital. Ancient stone monoliths stand at Badrulchau on its northern tip.
+
+ISLAND Oahu
+names: Oahu
+about: It holds Honolulu and Pearl Harbor, where the Japanese attack of 1941 brought the United States into the Second World War.
+
+ISLAND Maui
+names: Maui
+about: The second largest island of Hawaii, with the volcano Haleakalā. A wildfire destroyed the town of Lahaina in 2023.
+
+ISLAND Long Island
+names: Long Island
+about: It stretches east from New York City, with Brooklyn and Queens at its western end.
+
+ISLAND Kodiak Island
+names: Kodiak Island
+about: The largest island of Alaska, home to the Kodiak bear, one of the largest bears in the world.
+
+ISLAND Newfoundland
+names: Newfoundland
+about: Vikings landed here around the year 1000, at L'Anse aux Meadows. It was a separate British dominion until it joined Canada in 1949.
+
+ISLAND Vancouver Island
+names: Vancouver Island
+about: The largest island on the Pacific coast of North America, with Victoria, the capital of British Columbia.
+
+ISLAND Baffin Island
+names: Baffin Island
+about: The largest island of Canada and the fifth largest in the world. Most of its people are Inuit.
+
+ISLAND Prince Edward Island
+names: Prince Edward Island
+about: The smallest province of Canada, where the novel Anne of Green Gables is set.
+
+ISLAND Cozumel
+names: Cozumel
+about: The Maya made pilgrimages here to the goddess Ixchel. Its coral reefs are among the best for diving in the world.
+
+ISLAND Roatán
+names: Roatán
+about: The largest of the Bay Islands of Honduras, where the British left the Garifuna they had deported in 1797. Coral reefs surround it.
+
+ISLAND Eleuthera
+names: Eleuthera
+about: A long, thin island of the Bahamas, settled in 1648 by English Puritans who came from Bermuda.
+
+ISLAND Margarita Island
+names: Margarita Island; Isla Margarita
+about: Its pearl beds made it rich in the 16th century. It lies off the coast of Venezuela.
+
+ISLAND Galápagos Islands
+names: Galápagos Islands
+about: Their giant tortoises and finches helped Charles Darwin form his theory of evolution after his visit in 1835.
+
+ISLAND Easter Island
+names: Easter Island; Rapa Nui
+about: One of the most remote inhabited islands in the world, famous for the moai, giant stone figures carved by the Rapa Nui.
+
+ISLAND Chiloé
+names: Chiloé
+about: Its wooden churches are a World Heritage Site, and many of its houses stand on stilts above the water.
+
+ISLAND Marajó
+names: Marajó
+about: The largest island in the world surrounded by both fresh and salt water, at the mouth of the Amazon. Water buffalo outnumber people here.
+
+ISLAND Fernando de Noronha
+names: Fernando de Noronha
+about: A volcanic island in the Atlantic, protected as a marine park, with dolphins and nesting turtles.
+
+ISLAND Surtsey
+names: Surtsey
+about: It rose from the sea in an eruption from 1963 to 1967, and scientists study how life settles on it.
+
+ISLAND Ireland
+names: Ireland
+about: The third largest island in Europe. Most of it became independent in 1922, while Northern Ireland stayed with the United Kingdom. In the 1840s the potato harvest failed, and about a million people died of hunger.
+
+ISLAND Borneo
+names: Borneo; Kalimantan
+about: The third largest island in the world, shared by three countries. Orangutans live in its rainforest, one of the oldest on Earth.
+
+ISLAND New Guinea
+names: New Guinea
+about: The second largest island in the world. About a thousand languages are spoken on it, more than anywhere else, and birds of paradise live in its forests.
+
+ISLAND Timor
+names: Timor
+about: The Portuguese and the Dutch divided it between them. The eastern half became independent from Indonesia in 2002, after a long struggle.
+
+ISLAND Tierra del Fuego
+names: Tierra del Fuego
+about: Its name means "land of fire", after the fires of its people that Magellan saw from his ship in 1520. A straight border divides it between Chile and Argentina.
+
+ISLAND Hispaniola
+names: Hispaniola
+about: Columbus founded the first Spanish settlements in the Americas here. The western part became a French colony, today's Haiti, and the eastern part the Dominican Republic.
+
+ISLAND Greater Antilles
+names: Greater Antilles
+about: The large islands of the Caribbean: Cuba, Hispaniola, Jamaica and Puerto Rico. The Taíno lived here when Columbus came, and the words hammock, hurricane and canoe come from them.
+
+ISLAND Lesser Antilles
+names: Lesser Antilles
+about: A long arc of small islands between Puerto Rico and Venezuela. Many of them are volcanoes, and those on Martinique, Saint Vincent and Montserrat have been deadly.
+
+ISLAND Grenadines
+names: Grenadines
+about: A chain of small islands between Saint Vincent and Grenada, popular with sailors. The largest, Carriacou, belongs to Grenada and most of the others to Saint Vincent.
+
+ISLAND Trinidad
+names: Trinidad
+about: The southernmost island of the Caribbean lies close to Venezuela and is rich in oil and gas. The steel drum was invented here.
+
+ISLAND Barbuda
+names: Barbuda
+about: A flat island of coral with one of the largest colonies of frigatebirds in the world. After Hurricane Irma in 2017 all of its people had to leave for a time.
+
+ISLAND Nevis
+names: Nevis
+about: A volcano stands in the middle of this small, round island. Alexander Hamilton, one of the founders of the United States, was born here.
+
+ISLAND San Salvador Island
+names: San Salvador Island; Watling Island
+about: Columbus probably first set foot in the Americas here, on October 12, 1492. The people who lived here called the island Guanahani.
+
+ISLAND Cocos Island
+names: Cocos Island; Isla del Coco
+about: An island of rainforest far out in the Pacific, where only park rangers live. Many have searched it for the treasure of pirates, and divers come to see its hammerhead sharks.
+
+ISLAND Victoria Island
+names: Victoria Island
+about: One of the ten largest islands in the world, with only about 2,000 people. It lies in the Arctic, and part of it belongs to Nunavut and part to the Northwest Territories.
+
+ISLAND Bermuda
+names: Bermuda
+about: The oldest British territory overseas, settled after a ship on its way to Virginia was wrecked here in 1609. The story may have given Shakespeare the idea for The Tempest.
+
+ISLAND Santiago
+names: Santiago
+about: The largest island of Cape Verde, with the capital, Praia. Cidade Velha, founded in 1462, was the first European town in the tropics.
+
+ISLAND Fogo
+names: Fogo
+about: Its name means "fire": the whole island is an active volcano. People live and grow wine inside its huge crater, where lava buried two villages in 2014.
+
+ISLAND Bijagós Islands
+names: Bijagós Islands; Bissagos Islands
+about: About 88 islands off the coast of Guinea-Bissau, some of them sacred. On Orango, hippos swim in the sea.
+
+ISLAND São Tomé
+names: São Tomé
+about: The larger island of its country, just north of the equator. In the early 20th century it grew more cocoa than any other place in the world.
+
+ISLAND Príncipe
+names: Príncipe
+about: In 1919 Arthur Eddington watched an eclipse of the sun here, which confirmed Einstein's theory of relativity. Rainforest covers most of the island.
+
+ISLAND Saint Helena
+names: Saint Helena
+about: Napoleon was sent into exile here in 1815 and died here in 1821. Until 2017, when flights began, the island could only be reached by ship.
+
+ISLAND Tristan da Cunha
+names: Tristan da Cunha
+about: The most remote inhabited island in the world, about a week by ship from Cape Town. Its few hundred people had to leave in 1961, when the volcano erupted, but most of them came back.
+
+ISLAND Falkland Islands
+names: Falkland Islands; Islas Malvinas
+about: Argentina, which calls them the Malvinas, occupied them in April 1982, and Britain took them back after ten weeks of war. Sheep and penguins far outnumber the people.
+
+ISLAND Comino
+names: Comino; Kemmuna
+about: A tiny island between Malta and Gozo, known for the clear water of its Blue Lagoon. Only a few people live on it.
+
+ISLAND Bubiyan
+names: Bubiyan
+about: The largest island of Kuwait is flat and marshy, and almost nobody lives on it. A bridge joins it to the mainland.
+
+ISLAND Failaka
+names: Failaka
+about: Greeks who came with Alexander the Great settled here and called it Ikaros. Its people were driven out when Iraq invaded Kuwait in 1990, and most never came back.
+
+ISLAND Hawar Islands
+names: Hawar Islands
+about: They lie just off the coast of Qatar, but an international court decided in 2001 that they belong to Bahrain. A huge colony of cormorants nests on them.
+
+ISLAND Anjouan
+names: Anjouan; Nzwani
+about: It broke away from the Comoros in 1997, until troops of the African Union ended the rebellion in 2008. Ylang-ylang for perfume grows on its steep slopes.
+
+ISLAND Mascarene Islands
+names: Mascarene Islands
+about: Mauritius, Réunion and Rodrigues, three volcanic islands east of Madagascar. The dodo and many other birds that lived only here died out after people came.
+
+ISLAND Agaléga
+names: Agaléga
+about: Two small islands covered with coconut palms, about 1,000 kilometers north of Mauritius. About 300 people live here, and India built a long runway for airplanes that opened in 2024.
+
+ISLAND Praslin
+names: Praslin
+about: The coco de mer, a palm with the largest seed in the world, grows in its forest, the Vallée de Mai. The British general Charles Gordon believed that this was the Garden of Eden.
+
+ISLAND Aldabra
+names: Aldabra
+about: One of the largest coral atolls in the world, home to about 100,000 giant tortoises. It is so hard to reach that people have hardly changed it.
+
+ISLAND Kerguelen
+names: Kerguelen; Desolation Islands
+about: Also called the Desolation Islands, they lie in the stormy south of the Indian Ocean. Only scientists and their helpers live here, and a ship visits a few times a year.
+
+ISLAND Cocos (Keeling) Islands
+names: Cocos (Keeling) Islands; Cocos Islands; Keeling Islands
+about: Charles Darwin came here in 1836 and found support for his idea of how atolls form. Most of the islanders are Malays whose ancestors were brought here to work on coconut plantations.
+
+ISLAND Sentosa
+names: Sentosa
+about: A holiday island beside Singapore, with beaches, a cable car and a theme park. It was once a British fortress, and its new name means "peace".
+
+ISLAND Caroline Islands
+names: Caroline Islands
+about: Hundreds of small islands spread over more than 3,000 kilometers of the Pacific. Sailors here found their way without instruments, by the stars and the waves.
+
+ISLAND Guam
+names: Guam
+about: The largest island of Micronesia, an American territory since 1898. A snake that came with ships after the Second World War has wiped out most of its forest birds.
+
+ISLAND Kwajalein
+names: Kwajalein
+about: About a hundred small islands around one of the largest lagoons in the world. American troops took it from Japan in 1944, and missiles have been tested here since the Cold War.
+
+ISLAND Gilbert Islands
+names: Gilbert Islands
+about: Sixteen atolls and coral islands along the equator, the heart of Kiribati, whose name is the local way to say "Gilberts". A bloody battle was fought on Tarawa in 1943.
+
+ISLAND Funafuti
+names: Funafuti
+about: More than half of the people of Tuvalu live on this atoll, on strips of land that are often less than 100 meters wide. When no plane is due, people play football on the runway.
+
+ISLAND Nanumea
+names: Nanumea
+about: The atoll in the far northwest of Tuvalu. American troops built an airfield here in 1943, and the wreck of a landing ship still lies on the reef.
+
+ISLAND Vavaʻu
+names: Vavaʻu
+about: An island with a deep, sheltered harbor, popular with sailors. From July to October humpback whales come here to have their calves.
+
+ISLAND Taveuni
+names: Taveuni
+about: Called the Garden Island of Fiji, it is a long volcano covered with rainforest. The 180th meridian, halfway around the world from Greenwich, runs across it.
+
+ISLAND New Caledonia
+names: New Caledonia; Nouvelle-Calédonie
+about: It is rich in nickel and surrounded by one of the largest lagoons in the world. In three votes between 2018 and 2021 its people chose to stay with France.
+
+ISLAND Tahiti
+names: Tahiti
+about: The largest island of French Polynesia. The crew of the Bounty spent five months here before their mutiny in 1789, and Paul Gauguin came to paint in 1891.
+
+ISLAND Midway
+names: Midway; Midway Atoll
+about: In June 1942 the American navy sank four Japanese aircraft carriers near this atoll, the turning point of the war in the Pacific. It has the largest colony of albatrosses in the world.
+
+CITY AF Kabul
+names: Kabul
+about: An old city in a high valley of the Hindu Kush, it lay on the routes between India and Central Asia. Timur Shah Durrani made it the capital of Afghanistan in 1776.
+
+CITY AF Kandahar
+names: Kandahar
+about: It may have been founded by Alexander the Great as one of his many Alexandrias. It was the first capital of the Durrani Empire, and its founder Ahmad Shah is buried here.
+
+CITY AF Herat
+names: Herat
+about: An oasis city near the border with Iran, it was a capital of the Timurids in the 15th century and a center of Persian art and poetry. Its Great Mosque and its citadel still stand.
+
+CITY AL Tirana
+names: Tirana
+about: An Ottoman general founded it in 1614. It was still a small town when it became the capital of Albania in 1920.
+
+CITY AL Durrës
+names: Durrës
+about: Greek colonists founded it as Epidamnos in the 7th century BC, and under Rome it was Dyrrachium, the start of the road to Constantinople. A large Roman amphitheater lies in its center, and it is the main port of Albania.
+
+CITY AL Shkodër
+names: Shkodër; Shkodra
+about: One of the oldest cities in the Balkans, it was the capital of the Illyrian king Gentius. The castle of Rozafa stands on a hill above the lake and the rivers.
+
+CITY DZ Algiers
+names: Algiers
+about: It was founded in the 10th century on the site of the Roman port of Icosium, and under the Ottomans it was a base of corsairs. France took it in 1830.
+
+CITY DZ Oran
+names: Oran
+about: Andalusian traders founded it in the 10th century, and Spain held it for most of the 16th to 18th centuries. Raï music took shape here, and Albert Camus set his novel The Plague in the city.
+
+CITY DZ Constantine
+names: Constantine
+about: Built on a rock above a deep gorge, it was the Numidian city of Cirta. The Roman emperor Constantine rebuilt it and gave it his name, and bridges now span the gorge.
+
+CITY AD Andorra la Vella
+names: Andorra la Vella
+about: Its Casa de la Vall, a stone house from 1580, was the seat of Andorra's parliament for centuries. The old village has become a busy shopping town, where visitors come for goods without tax.
+
+CITY AO Luanda
+names: Luanda
+about: Its fortress of São Miguel, built in the 16th century, overlooks the bay. During the civil war people fled the countryside to the city, which grew into one of the largest in Africa.
+
+CITY AO Huambo
+names: Huambo
+about: The Portuguese founded it in 1912 on the central plateau, on the Benguela railway, and later called it Nova Lisboa. It was badly damaged in the civil war.
+
+CITY AO Lobito
+names: Lobito
+about: Its port at the end of the Benguela railway ships copper from Zambia and Congo across the Atlantic. Part of the town stands on a long sandspit that shelters its bay.
+
+CITY AG St. John's
+names: St. John's
+about: The English settled it in the 17th century, and it later became the capital of the British Leeward Islands. Fort James guards the entrance to its harbor.
+
+CITY AR Buenos Aires
+names: Buenos Aires
+about: Pedro de Mendoza founded it in 1536, but it was abandoned and founded again in 1580. In 1810 its people began Argentina's struggle for independence, and it grew into one of the largest cities in the Americas.
+
+CITY AR Córdoba
+names: Córdoba
+about: Founded in 1573, it has the oldest university in Argentina, opened by the Jesuits in 1613. Its Jesuit buildings are a World Heritage Site.
+
+CITY AR Rosario
+names: Rosario
+about: On the bank of the Paraná here, General Belgrano first raised the Argentine flag in 1812. It grew into a great grain port, and Che Guevara and Lionel Messi were born here.
+
+CITY AR Mendoza
+names: Mendoza
+about: Founded in 1561 at the foot of the Andes, it was rebuilt after an earthquake destroyed it in 1861. Channels water its trees and vineyards, and it is the center of Argentine wine.
+
+CITY AM Yerevan
+names: Yerevan
+about: It became the capital of Armenia in 1918, and the architect Alexander Tamanian replanned it in pink volcanic stone. Its Matenadaran holds one of the richest collections of old manuscripts in the world.
+
+CITY AM Gyumri
+names: Gyumri
+about: The second city of Armenia, it was the Russian fortress town of Alexandropol and later Leninakan. An earthquake in 1988 destroyed much of it.
+
+CITY AU Canberra
+names: Canberra
+about: The site was chosen in 1908, and Parliament first met here in 1927. Its center is laid out around an artificial lake.
+
+CITY AU Sydney
+names: Sydney
+about: Britain founded its first colony in Australia here in 1788, as a prison for convicts. It became the largest city in Australia, known for its harbor, its bridge and its Opera House.
+
+CITY AU Melbourne
+names: Melbourne
+about: Founded in 1835, it grew rich in the gold rush of the 1850s. It was the seat of Australia's government from 1901 until 1927, while Canberra was being built.
+
+CITY AU Perth
+names: Perth
+about: Founded in 1829 on the Swan River, it is one of the most isolated large cities in the world. It grew quickly after gold was found in Western Australia in the 1890s.
+
+CITY AT Vienna
+names: Vienna
+about: Rome had a camp here called Vindobona. The Ottomans besieged the city twice, in 1529 and 1683, and in the 19th century its coffee houses and waltzes became famous.
+
+CITY AT Graz
+names: Graz
+about: Its old town grew below a castle hill, and for a time it was a seat of the Habsburgs. It is one of the best preserved old towns in Central Europe.
+
+CITY AT Linz
+names: Linz
+about: A Roman fort on the Danube, it was where the astronomer Johannes Kepler worked for many years. Today it is known for its steelworks and its festival of electronic art.
+
+CITY AT Salzburg
+names: Salzburg
+about: Its prince-archbishops grew rich on salt from nearby mines and filled the city with Baroque churches. Mozart was born here in 1756.
+
+CITY AZ Baku
+names: Baku
+about: Its walled old town has the Maiden Tower and the palace of the Shirvanshahs. Oil wells made it one of the first oil cities in the world in the late 19th century.
+
+CITY AZ Ganja
+names: Ganja; Gəncə
+about: One of the oldest cities of the Caucasus, it was the home of the 12th-century poet Nizami. Under Russian rule it was called Elisavetpol.
+
+CITY BS Nassau
+names: Nassau
+about: The English founded it as Charles Town in the 17th century, and in 1695 it was renamed after William III of the House of Orange-Nassau. It was later a base for blockade runners in the American Civil War and for rum runners during Prohibition.
+
+CITY BS Freeport
+names: Freeport
+about: It was built in the 1950s as a free-trade zone on the island of Grand Bahama. Hurricane Dorian struck it hard in 2019.
+
+CITY BH Manama
+names: Manama
+about: The Portuguese and then the Persians held it before the Al Khalifa rulers. Its gate, Bab al-Bahrain, once stood at the edge of the sea, which has since been filled in.
+
+CITY BD Dhaka
+names: Dhaka; Dacca
+about: Its Lalbagh Fort was begun by a Mughal prince in 1678 and never finished. The city became the capital of East Pakistan in 1947 and of Bangladesh in 1971.
+
+CITY BD Chittagong
+names: Chittagong; Chattogram
+about: An old seaport on the Bay of Bengal, known to Arab traders, it is the main port of Bangladesh. Old ships are broken up for scrap on the beaches north of the city.
+
+CITY BD Khulna
+names: Khulna
+about: It lies near the Sundarbans, the largest mangrove forest in the world and home of the Bengal tiger. It grew as a river port for jute and shrimp.
+
+CITY BB Bridgetown
+names: Bridgetown
+about: The English founded it in 1628. Its old center and its fort are a World Heritage Site, and the island's parliament is one of the oldest in the Commonwealth.
+
+CITY BY Minsk
+names: Minsk
+about: First mentioned in 1067, it belonged to the Grand Duchy of Lithuania for centuries. The Commonwealth of Independent States, which replaced the Soviet Union, was founded nearby in 1991.
+
+CITY BY Gomel
+names: Gomel; Homyel
+about: The palace and park of the Rumyantsev and Paskevich families still stand on the Sozh River here. The city lies close to the area contaminated by the Chernobyl disaster of 1986.
+
+CITY BY Brest
+names: Brest
+about: Its fortress held out for weeks when Germany invaded the Soviet Union in 1941. The Treaty of Brest-Litovsk, which took Russia out of the First World War, was signed here in 1918.
+
+CITY BE Brussels
+names: Brussels
+about: It grew around a chapel on an island in the Senne River, and its Grand-Place is lined with guild houses. It is the main seat of the European Union.
+
+CITY BE Antwerp
+names: Antwerp; Antwerpen; Anvers
+about: In the 16th century it was the richest port in Europe, and Rubens painted here. It is still one of the largest ports in Europe and a world center of the diamond trade.
+
+CITY BE Ghent
+names: Ghent; Gent; Gand
+about: In the Middle Ages it was one of the largest cities north of the Alps, rich from cloth. Its cathedral holds the Ghent Altarpiece of the Van Eyck brothers.
+
+CITY BE Liège
+names: Liège; Luik; Lüttich
+about: For eight centuries it was the capital of a prince-bishopric. It became a center of coal mining and steel in the Industrial Revolution.
+
+CITY BZ Belmopan
+names: Belmopan
+about: It was planned as a small garden city in the hills, and the government moved here in 1970. It is one of the smallest capitals in the Americas.
+
+CITY BZ Belize City
+names: Belize City
+about: It grew from a settlement of British loggers who cut logwood and mahogany. It was the capital until 1970 and is still the largest city and the main port of Belize.
+
+CITY BJ Porto-Novo
+names: Porto-Novo
+about: It was the capital of the small kingdom of Hogbonou before France made it the capital of its colony of Dahomey. The old royal palace is now a museum.
+
+CITY BJ Cotonou
+names: Cotonou
+about: A fishing village that grew into the largest city and the main port of Benin. The president and most ministries work here, and its Dantokpa market is one of the largest in West Africa.
+
+CITY BJ Parakou
+names: Parakou
+about: A market town in the north, it grew as the end of the railway from Cotonou. It is a crossroads for trade with Niger and Nigeria.
+
+CITY BT Thimphu
+names: Thimphu
+about: It became the capital in 1961, around Tashichho Dzong, a fortress that houses both the government and the monks. A giant bronze Buddha looks down on the valley.
+
+CITY BO Sucre
+names: Sucre
+about: The Spanish founded it in 1538 as La Plata, and it became the seat of a royal court and a university. It is named after Antonio José de Sucre, a hero of independence.
+
+CITY BO La Paz
+names: La Paz
+about: Founded in 1548, it lies in a deep canyon below the high plain, with the snowy peak of Illimani above it. It is the highest seat of government in the world, and cable cars link it with El Alto.
+
+CITY BO Santa Cruz
+names: Santa Cruz; Santa Cruz de la Sierra
+about: Founded in the 16th century, it was a remote town until roads and a railway reached it in the 1950s. It is now the largest city in Bolivia and the center of its farming and gas industry.
+
+CITY BO Cochabamba
+names: Cochabamba
+about: Lying in a fertile valley, it was long called the granary of Bolivia. A huge statue of Christ stands on a hill above the city.
+
+CITY BA Sarajevo
+names: Sarajevo
+about: The Ottomans founded it in the 15th century, and its old bazaar, Baščaršija, dates from that time. It hosted the Winter Olympics in 1984 and was besieged for nearly four years during the war of the 1990s.
+
+CITY BA Banja Luka
+names: Banja Luka
+about: An Ottoman town on the Vrbas River, it is the largest city of the Republika Srpska. Its Ferhadija Mosque, destroyed in 1993, was rebuilt and reopened in 2016.
+
+CITY BA Mostar
+names: Mostar
+about: Its name comes from the keepers of its bridge. The Old Bridge, built by the Ottomans in 1566, was destroyed in 1993 and rebuilt in 2004.
+
+CITY BW Gaborone
+names: Gaborone
+about: It is named after Chief Gaborone of the Tlokwa people. It grew from a small village into one of the fastest-growing cities in Africa.
+
+CITY BW Francistown
+names: Francistown
+about: It grew in the 1890s around a gold rush and is named after Daniel Francis, a British prospector. It is the second largest city in Botswana.
+
+CITY BR Brasília
+names: Brasília
+about: President Juscelino Kubitschek had it built in the interior to open up the country, in less than four years. It replaced Rio de Janeiro as the capital in 1960.
+
+CITY BR São Paulo
+names: São Paulo
+about: Jesuit priests founded it as a mission in 1554. Coffee and then industry made it the largest city in Brazil and one of the largest in the world.
+
+CITY BR Rio de Janeiro
+names: Rio de Janeiro
+about: Portuguese sailors arrived in January 1502 and took the bay for the mouth of a river, which gave the city its name, "January River". It was the capital of Brazil until 1960, and the statue of Christ the Redeemer stands above it.
+
+CITY BR Belo Horizonte
+names: Belo Horizonte
+about: It was one of the first planned cities in Brazil, built in the 1890s as the new capital of the state of Minas Gerais. Oscar Niemeyer designed his first famous buildings in its district of Pampulha.
+
+CITY BN Bandar Seri Begawan
+names: Bandar Seri Begawan
+about: It was called Brunei Town until 1970, when it was renamed in honor of the sultan's father. Its mosque with a golden dome rises above an artificial lagoon.
+
+CITY BG Sofia
+names: Sofia
+about: It became the capital of Bulgaria in 1879, soon after the end of Ottoman rule. The Alexander Nevsky Cathedral, with its golden domes, honors the Russian soldiers who died in that war.
+
+CITY BG Plovdiv
+names: Plovdiv
+about: One of the oldest cities in Europe that has always been inhabited, it was taken by Philip II of Macedon and named Philippopolis. A Roman theater has been uncovered in its old town.
+
+CITY BG Varna
+names: Varna
+about: The Greek colony of Odessos stood here on the Black Sea. A cemetery near the city held some of the oldest worked gold in the world, more than six thousand years old.
+
+CITY BF Ouagadougou
+names: Ouagadougou
+about: It was the seat of the Mogho Naba, the king of the Mossi, from the 15th century. France made it the capital of its colony of Upper Volta.
+
+CITY BF Bobo-Dioulasso
+names: Bobo-Dioulasso
+about: Its name means the home of the Bobo and the Dioula, merchants who traded here. Its Grand Mosque, built of mud in 1880, is a fine example of the style of the Sahel.
+
+CITY BI Gitega
+names: Gitega
+about: The Germans moved their administration here in 1912 and laid out the town, close to the royal court. Its National Museum keeps objects of the old kingdom, which was famous for its sacred drums.
+
+CITY BI Bujumbura
+names: Bujumbura
+about: The Germans founded it as a military post on Lake Tanganyika at the end of the 19th century. It was the capital until 2019 and is still the largest city and the main port.
+
+CITY KH Phnom Penh
+names: Phnom Penh
+about: Legend says a woman named Penh found statues of the Buddha in the river and built a shrine for them on a hill, which gave the city its name. It became the capital in the 15th century and again under French rule in the 1860s.
+
+CITY KH Siem Reap
+names: Siem Reap
+about: It is the town nearest to the temples of Angkor, among them Angkor Wat, the largest religious monument in the world. Its name means "defeat of Siam".
+
+CITY CM Yaoundé
+names: Yaoundé
+about: It became the capital of French Cameroon after the First World War. It is built on seven hills, among them Mount Fébé.
+
+CITY CM Douala
+names: Douala
+about: It was the first capital of the German colony of Kamerun. It is now the largest city and the main port of Cameroon, on the estuary of the Wouri River.
+
+CITY CM Garoua
+names: Garoua
+about: Fulani settlers founded it in the 19th century on the Benue River. In the rainy season boats once carried cotton from here down the river to Nigeria.
+
+CITY CA Ottawa
+names: Ottawa
+about: It began as Bytown, a camp for the builders of the Rideau Canal in the 1820s. Its Parliament buildings stand on a hill above the Ottawa River.
+
+CITY CA Toronto
+names: Toronto
+about: It began as the British town of York in 1793 and took its present name in 1834. It is the largest city in Canada and one of the most diverse in the world.
+
+CITY CA Montreal
+names: Montreal
+about: It was founded in 1642 on an island in the Saint Lawrence River, below the hill of Mount Royal. It is one of the largest French-speaking cities in the world.
+
+CITY CA Vancouver
+names: Vancouver
+about: Named after the navigator George Vancouver, it grew after the railway across Canada reached it in 1887. It is the largest port in Canada, between the mountains and the Pacific.
+
+CITY CV Praia
+names: Praia
+about: It replaced Ribeira Grande, the first town on the islands, as the capital in 1770, after pirates had attacked the old town.
+
+CITY CV Mindelo
+names: Mindelo
+about: Its deep harbor made it a coaling station for ships crossing the Atlantic in the 19th century. It is known for its music and its carnival, and the singer Cesária Évora lived here.
+
+CITY CF Bangui
+names: Bangui
+about: It takes its name from the rapids of the Ubangi River beside it. It is the largest city and the main river port of a country without a coast.
+
+CITY TD N'Djamena
+names: N'Djamena
+about: The French founded it in 1900, after defeating the warlord Rabih az-Zubayr nearby. It faces Cameroon across the river.
+
+CITY TD Moundou
+names: Moundou
+about: The second city of Chad, it lies on the Logone River in the green south. It is known for its brewery and its cotton industry.
+
+CITY CL Santiago
+names: Santiago
+about: It grew around the hill of Santa Lucía, where Valdivia built a fort. More than a third of all Chileans now live in the city and its region.
+
+CITY CL Concepción
+names: Concepción
+about: Founded in 1550, it was moved to its present site after an earthquake and tsunami in 1751. A strong earthquake shook it again in 2010.
+
+CITY CL Antofagasta
+names: Antofagasta
+about: It belonged to Bolivia until Chile took it in the War of the Pacific. It grew as the port for nitrate and copper from the Atacama Desert.
+
+CITY CN Beijing
+names: Beijing; Peking
+about: It was the capital of Kublai Khan, who called it Khanbaliq, and of the Ming and Qing emperors. The Temple of Heaven and Tiananmen Square lie in its center.
+
+CITY CN Shanghai
+names: Shanghai
+about: A fishing and trading town, it was opened to foreign trade in 1842 and grew into the largest city in China. Its riverside Bund is lined with buildings from that time.
+
+CITY CN Guangzhou
+names: Guangzhou; Canton
+about: Known in the West as Canton, it was for a long time the only Chinese port open to European traders. Its trade fair has been held since 1957.
+
+CITY CN Wuhan
+names: Wuhan
+about: Three towns where the Han River meets the Yangtze joined to form it. The uprising that ended the Qing dynasty began here in 1911.
+
+CITY CO Bogotá
+names: Bogotá
+about: Gonzalo Jiménez de Quesada founded it in 1538 on the land of the Muisca. It was the capital of the Viceroyalty of New Granada and later of Gran Colombia.
+
+CITY CO Medellín
+names: Medellín
+about: It grew from a colonial town into the industrial center of Colombia, known for its textiles. Once feared for its drug cartel, it has been rebuilt with cable cars that link its hillside neighborhoods.
+
+CITY CO Cali
+names: Cali
+about: Founded in 1536, it grew rich on sugar cane from the Cauca valley. It calls itself the world capital of salsa.
+
+CITY CO Barranquilla
+names: Barranquilla
+about: It grew in the 19th century as a port near the mouth of the Magdalena River. Its Carnival is one of the largest in the world.
+
+CITY KM Moroni
+names: Moroni
+about: An old Arab trading town on Grande Comore, it has a Friday Mosque from the 15th century. It took over from Dzaoudzi on Mayotte as the capital of the islands, a move decided in 1958.
+
+CITY CR San José
+names: San José
+about: It became the capital in 1823, after a short civil war with the older capital, Cartago. In 1884 it was one of the first cities in the world with electric street lighting.
+
+CITY CR Limón
+names: Limón; Puerto Limón
+about: Columbus anchored here in 1502 on his last voyage. It grew as a port for bananas, and many of its people descend from Jamaican workers who built the railway.
+
+CITY HR Zagreb
+names: Zagreb
+about: It became the capital of an independent Croatia in 1991. Its cathedral towers over the old upper town, which is reached by one of the shortest funicular railways in the world.
+
+CITY HR Split
+names: Split
+about: It grew inside the palace that the Roman emperor Diocletian built for his retirement around 300. People still live and work within its walls.
+
+CITY HR Rijeka
+names: Rijeka
+about: The main port of Croatia, it belonged to Hungary for a long time and was briefly the Free State of Fiume after the First World War. The torpedo was developed here in the 1860s.
+
+CITY CU Havana
+names: Havana
+about: The Spanish founded it at its present site in 1519 and guarded it with great fortresses such as the Morro. Its old town is famous for its colonial streets and its old American cars.
+
+CITY CU Santiago de Cuba
+names: Santiago de Cuba
+about: It was the capital of Cuba in the 16th century, before Havana, and Fidel Castro began his revolution here with an attack on the Moncada barracks in 1953. It is known as a home of Cuban music.
+
+CITY CU Camagüey
+names: Camagüey
+about: Its winding streets were laid out, it is said, to confuse pirates. It is known for its large clay jars, the tinajones.
+
+CITY CY Nicosia
+names: Nicosia
+about: It has been the capital of Cyprus since the 10th century. The Venetians surrounded it with star-shaped walls in the 16th century.
+
+CITY CY Limassol
+names: Limassol; Lemesos
+about: Richard the Lionheart married Berengaria of Navarre in its castle in 1191. It is now the second city of Cyprus and its main port.
+
+CITY CZ Prague
+names: Prague
+about: It grew below its castle, one of the largest in the world, on a bend of the Vltava. The Prague Spring of 1968 and the Velvet Revolution of 1989 both took place here.
+
+CITY CZ Brno
+names: Brno
+about: The capital of Moravia, it is where Gregor Mendel discovered the rules of heredity by growing peas in a monastery garden. Its Villa Tugendhat by Mies van der Rohe is a World Heritage Site.
+
+CITY CZ Ostrava
+names: Ostrava
+about: It grew into the center of coal and steel of Czechoslovakia. Its old ironworks at Dolní Vítkovice have become a center for culture.
+
+CITY DK Copenhagen
+names: Copenhagen; København
+about: Bishop Absalon built a castle here in 1167, where the parliament stands today. Its name means "merchants' harbor", and it became the capital of Denmark in the 15th century.
+
+CITY DK Aarhus
+names: Aarhus; Århus
+about: The Vikings founded it in the 8th century at the mouth of a river. It is the second city of Denmark, and its open-air museum shows how Danish towns used to look.
+
+CITY DK Odense
+names: Odense
+about: One of the oldest towns in Denmark, it takes its name from the god Odin. Hans Christian Andersen was born here in 1805.
+
+CITY DK Aalborg
+names: Aalborg; Ålborg
+about: It grew on the Limfjord as a trading town for herring in the Middle Ages. Its aquavit was distilled here for more than a century and a half.
+
+CITY DJ Djibouti
+names: Djibouti; Djibouti City
+about: The French founded it in 1888 on a coral peninsula, and it soon became the capital of their colony. Its port is the main outlet to the sea for Ethiopia.
+
+CITY DM Roseau
+names: Roseau
+about: It lies at the mouth of the Roseau River, below green volcanic mountains. Hurricane Maria damaged most of its buildings in 2017.
+
+CITY DO Santo Domingo
+names: Santo Domingo
+about: Bartholomew Columbus, a brother of Christopher, founded it in 1496. Under the dictator Trujillo it was called Ciudad Trujillo, from 1936 to 1961.
+
+CITY DO Santiago
+names: Santiago; Santiago de los Caballeros
+about: Founded in 1495, it is the second city of the Dominican Republic and the center of its tobacco country. A monument to the heroes of its war against Spain stands over the city.
+
+CITY CD Kinshasa
+names: Kinshasa
+about: It became the capital of the Belgian Congo in the 1920s. It has grown into one of the largest cities in Africa and the largest French-speaking city in the world.
+
+CITY CD Lubumbashi
+names: Lubumbashi
+about: The Belgians founded it in 1910 as Élisabethville, the center of the copper mines of Katanga. In 1960 it was the capital of Katanga when the province tried to break away.
+
+CITY CD Mbuji-Mayi
+names: Mbuji-Mayi
+about: It grew around the diamond mines of the Kasai region, among the largest sources of industrial diamonds in the world.
+
+CITY CD Kisangani
+names: Kisangani
+about: Henry Morton Stanley reached this bend of the Congo River in 1877, and it was called Stanleyville. Boats from Kinshasa can sail up the river as far as here.
+
+CITY TL Dili
+names: Dili
+about: The Portuguese made it the capital of their colony in 1769. Much of it was burned in the violence after the vote for independence in 1999.
+
+CITY EC Quito
+names: Quito
+about: It was a northern capital of the Inca Empire before the Spanish founded their city in 1534. In 1978 its old town was one of the first two cities named World Heritage Sites.
+
+CITY EC Guayaquil
+names: Guayaquil
+about: The Spanish founded it in the 1530s on the Guayas River, and it became the main port and the largest city of Ecuador. Simón Bolívar and José de San Martín met here in 1822.
+
+CITY EC Cuenca
+names: Cuenca
+about: The Spanish built it on the ruins of Tomebamba, an Inca city, and its colonial center is a World Heritage Site. Panama hats are woven in the area.
+
+CITY EG Cairo
+names: Cairo
+about: Saladin built its citadel in the 12th century, and the pyramids of Giza stand on its edge. It is the largest city in Africa and the Arab world.
+
+CITY EG Alexandria
+names: Alexandria
+about: Alexander the Great founded it in 331 BC, and its lighthouse and library were famous throughout the ancient world. Cleopatra ruled Egypt from here.
+
+CITY EG Luxor
+names: Luxor
+about: It stands on the site of Thebes, the capital of the pharaohs of the New Kingdom. The temples of Karnak and Luxor are here, and the Valley of the Kings lies across the Nile.
+
+CITY SV San Salvador
+names: San Salvador
+about: The Spanish founded it in 1525, and it has been rebuilt many times after earthquakes. Archbishop Óscar Romero was shot here in 1980 while saying Mass.
+
+CITY SV Santa Ana
+names: Santa Ana
+about: The second city of El Salvador, it grew rich on coffee, which paid for its Gothic cathedral and its theater. The Maya ruins of Tazumal lie nearby.
+
+CITY SV San Miguel
+names: San Miguel
+about: Founded in 1530 near the volcano of the same name, it is the main city of the east of the country. Its carnival every November is one of the largest in Central America.
+
+CITY GQ Ciudad de la Paz
+names: Ciudad de la Paz; Oyala
+about: It was begun in the 2000s under the name Oyala, on the mainland. Its new government buildings stand among the forests of the interior.
+
+CITY GQ Malabo
+names: Malabo
+about: The British used it as a base against the slave trade in the 1820s and called it Port Clarence. Under Spain it was Santa Isabel, and it was the capital until 2026.
+
+CITY GQ Bata
+names: Bata
+about: The largest city of the mainland, it is a port on the Gulf of Guinea. It has grown quickly since oil was found.
+
+CITY ER Asmara
+names: Asmara
+about: Italy made it the capital of its colony in 1897 and built it into a modern city. In 2017 it became a World Heritage Site.
+
+CITY ER Massawa
+names: Massawa
+about: An old port on the Red Sea, it was ruled by the Ottomans and by Egypt before Italy made it the first capital of its colony. It was badly damaged in the war of independence.
+
+CITY EE Tallinn
+names: Tallinn
+about: Danish crusaders took it in 1219, and its name may mean "Danish town". Its old town is one of the best preserved medieval towns in Northern Europe.
+
+CITY EE Tartu
+names: Tartu
+about: It is home to the oldest university of Estonia, founded by the Swedish king Gustavus Adolphus in 1632. It is seen as the intellectual center of the country.
+
+CITY EE Narva
+names: Narva
+about: It lies on the border with Russia, facing the Russian fortress of Ivangorod across the river. The Swedes defeated the army of Peter the Great here in 1700.
+
+CITY SZ Mbabane
+names: Mbabane
+about: It lies in the hills near the border with South Africa and grew around a trading post from the 1880s. It is said to be named after a local chief, Mbabane Kunene.
+
+CITY SZ Manzini
+names: Manzini
+about: The largest town of Eswatini, it was the administrative center under the name Bremersdorp until 1902. It is the center of the country's industry and trade.
+
+CITY ET Addis Ababa
+names: Addis Ababa
+about: Emperor Menelik II founded it in 1886, at a place with hot springs. Its National Museum keeps the bones of Lucy, a human ancestor who lived more than three million years ago.
+
+CITY ET Dire Dawa
+names: Dire Dawa
+about: It was founded in 1902, when the railway from Djibouti reached the area. It is one of the largest cities in Ethiopia.
+
+CITY ET Gondar
+names: Gondar
+about: Emperor Fasilides made it his capital in 1636, and the castles of its royal enclosure still stand. It remained the capital of Ethiopia for about two centuries.
+
+CITY FJ Suva
+names: Suva
+about: It became the capital of Fiji in 1882. The University of the South Pacific, shared by a dozen island countries, has its main campus here.
+
+CITY FJ Lautoka
+names: Lautoka
+about: It is called the Sugar City for its large mill. It lies on the dry west coast of Viti Levu.
+
+CITY FI Helsinki
+names: Helsinki
+about: The Russian tsar made it the capital of the Grand Duchy of Finland in 1812, and its center was rebuilt in a neoclassical style. The sea fortress of Suomenlinna guards its harbor.
+
+CITY FI Tampere
+names: Tampere
+about: Built between two lakes, it became the main industrial city of Finland, its mills powered by the rapids that join them. It is called the Manchester of Finland.
+
+CITY FI Turku
+names: Turku; Åbo
+about: The oldest city in Finland, it was the capital until 1812. Its castle and its cathedral date from the Middle Ages.
+
+CITY FI Oulu
+names: Oulu
+about: Founded in 1605 at the mouth of the Oulu River, it grew rich on the trade in tar. Today it is a center of technology.
+
+CITY FR Paris
+names: Paris
+about: It began on an island in the Seine, where Notre-Dame stands, and the Romans called it Lutetia. It has been the capital of France for most of the past thousand years.
+
+CITY FR Marseille
+names: Marseille; Marseilles
+about: Greeks from Phocaea founded it around 600 BC, which makes it the oldest city in France. The French national anthem is named after volunteers who marched from here to Paris in 1792.
+
+CITY FR Lyon
+names: Lyon; Lyons
+about: The Romans founded it as Lugdunum in 43 BC, and it became the capital of Gaul. Its silk weavers were famous, and the Lumière brothers made some of the first films here.
+
+CITY FR Toulouse
+names: Toulouse
+about: Its buildings of red brick give it the name "the pink city". It is the center of the European aircraft industry, where Airbus planes are assembled.
+
+CITY GA Libreville
+names: Libreville
+about: France signed a treaty with local chiefs in 1839 to build a post on the estuary. It became the capital of Gabon at independence in 1960.
+
+CITY GA Port-Gentil
+names: Port-Gentil
+about: Built on an island at the mouth of the Ogooué River, it is the center of the oil industry of Gabon. It is named after Émile Gentil, a French colonial governor.
+
+CITY GM Banjul
+names: Banjul
+about: The British founded it in 1816 on St Mary's Island as a base against the slave trade. It is one of the smallest capitals in Africa.
+
+CITY GE Tbilisi
+names: Tbilisi; Tiflis
+about: It has been the capital of Georgia since the 6th century and has been destroyed by invaders many times, among them Mongols and Persians. Its old town lies below the fortress of Narikala.
+
+CITY GE Batumi
+names: Batumi
+about: The main Georgian port on the Black Sea, it belonged to the Ottomans until 1878. Oil from Baku was once shipped abroad from here.
+
+CITY GE Kutaisi
+names: Kutaisi
+about: It was the capital of ancient Colchis, where the Greek legend of the Golden Fleece is set. King David the Builder founded the Gelati Monastery nearby in 1106.
+
+CITY DE Berlin
+names: Berlin
+about: It grew from two trading towns on the Spree and became the capital of Prussia and then of the German Empire. It became the capital of reunited Germany in 1990.
+
+CITY DE Hamburg
+names: Hamburg
+about: A member of the Hanseatic League, it grew into the largest port of Germany on the Elbe. It has more bridges than Venice.
+
+CITY DE Munich
+names: Munich; München
+about: Monks founded it, and its name means "by the monks". The Wittelsbach family ruled Bavaria from here, and the Oktoberfest began with a royal wedding in 1810.
+
+CITY DE Frankfurt
+names: Frankfurt; Frankfurt am Main
+about: German kings were elected and later crowned here, and the first German parliament met in its St. Paul's Church in 1848. It is the seat of the European Central Bank.
+
+CITY GH Accra
+names: Accra
+about: The Ga people founded it, and it became the capital of the Gold Coast in 1877. Kwame Nkrumah declared the independence of Ghana here in 1957.
+
+CITY GH Kumasi
+names: Kumasi
+about: It was the capital of the Ashanti Empire, and the Golden Stool, the symbol of the Ashanti nation, is kept here. Its Kejetia market is one of the largest in West Africa.
+
+CITY GH Tamale
+names: Tamale
+about: The largest city of northern Ghana, it is the capital of the Northern Region and a center of the Dagomba people. It has grown quickly since the 20th century.
+
+CITY GR Athens
+names: Athens
+about: In the 5th century BC it was the birthplace of democracy and the home of Socrates and Plato. It became the capital of modern Greece in 1834.
+
+CITY GR Thessaloniki
+names: Thessaloniki; Salonica
+about: Founded in 315 BC and named after a sister of Alexander the Great, it was the second city of the Byzantine Empire. Atatürk was born here in 1881.
+
+CITY GR Patras
+names: Patras; Patra
+about: An old port on the Gulf of Corinth, it is where Saint Andrew is said to have died. Its carnival is the largest in Greece.
+
+CITY GR Heraklion
+names: Heraklion; Iraklio
+about: The largest city of Crete, it lies near Knossos, the great palace of the Minoans. The Venetians fortified it and called it Candia.
+
+CITY GD St. George's
+names: St. George's
+about: The French founded it in the 17th century, and early in the 18th they built the fort above its harbor, later called Fort George. Old warehouses line its inner harbor, the Carenage.
+
+CITY GT Guatemala City
+names: Guatemala City
+about: It was the capital of the Captaincy General of Guatemala, which ruled most of Central America. Earthquakes badly damaged it again in 1917 and 1976.
+
+CITY GT Quetzaltenango
+names: Quetzaltenango; Xela
+about: Known by its Maya name Xela, it is the second city of Guatemala, high in the mountains. Spanish conquerors defeated the Kʼicheʼ Maya nearby in 1524.
+
+CITY GN Conakry
+names: Conakry
+about: It grew as the port of the French colony and became the capital of Guinea at independence in 1958. It ships bauxite, the ore of aluminum.
+
+CITY GN Nzérékoré
+names: Nzérékoré
+about: The largest town of the forest region in the southeast, it lies near the borders with Liberia and Ivory Coast. It is a market town for coffee and palm oil.
+
+CITY GW Bissau
+names: Bissau
+about: It became the capital of Portuguese Guinea in 1941. In 1959 a strike of its dockworkers was put down with force, which helped start the war of independence.
+
+CITY GY Georgetown
+names: Georgetown
+about: The British founded it in 1781, the Dutch later called it Stabroek, and in 1812 it was renamed after King George III.
+
+CITY HT Port-au-Prince
+names: Port-au-Prince
+about: The French founded it in 1749, and it became the capital of their colony of Saint-Domingue in 1770. It has been the capital of independent Haiti since 1804.
+
+CITY HT Cap-Haïtien
+names: Cap-Haïtien
+about: As Cap-Français it was the richest city of the French colony and its first capital. King Henri Christophe built the Citadelle Laferrière on a mountain nearby.
+
+CITY HN Tegucigalpa
+names: Tegucigalpa
+about: It became the capital of Honduras in 1880. Its airport, Toncontín, between the hills, was long known as one of the most dangerous in the world.
+
+CITY HN San Pedro Sula
+names: San Pedro Sula
+about: The Spanish founded it in 1536, and it grew into the industrial center of Honduras among the banana plantations of the north.
+
+CITY HU Budapest
+names: Budapest
+about: Its Parliament on the Danube is one of the largest in Europe. The first underground railway on the European mainland opened here in 1896.
+
+CITY HU Debrecen
+names: Debrecen
+about: The second city of Hungary, it was a stronghold of the Reformation, called the Calvinist Rome. Hungary declared its independence from the Habsburgs here in 1849.
+
+CITY HU Szeged
+names: Szeged
+about: It lies on the Tisza River and was rebuilt after a great flood in 1879. It is famous for its paprika and its salami.
+
+CITY IS Reykjavík
+names: Reykjavík
+about: Ingólfur Arnarson, the first Norse settler, is said to have made his home here around 874. It stayed a small trading town until the 19th century, and today most Icelanders live in and around it.
+
+CITY IS Akureyri
+names: Akureyri
+about: It lies at the end of a long fjord in the north, close to the Arctic Circle. It is the largest town outside the southwest of the country.
+
+CITY IN New Delhi
+names: New Delhi; Delhi
+about: It was built next to the old city of Delhi after the British decided in 1911 to move their capital here from Calcutta. India Gate and the presidential palace stand at the two ends of its great avenue.
+
+CITY IN Mumbai
+names: Mumbai; Bombay
+about: Seven islands were joined by filling in the sea between them, after Portugal gave them to England in 1661. It is the home of the Indian film industry and of its oldest stock exchange.
+
+CITY IN Kolkata
+names: Kolkata; Calcutta
+about: The British East India Company founded it in 1690, and it was the capital of British India until 1911. The poet Rabindranath Tagore was born here.
+
+CITY IN Bengaluru
+names: Bengaluru; Bangalore
+about: A local chief, Kempe Gowda, founded it in 1537, and it became known as a garden city with a mild climate. It is now the center of the Indian technology industry.
+
+CITY ID Jakarta
+names: Jakarta; Djakarta
+about: The Dutch East India Company made it the center of its Asian trade in 1619. Indonesia declared its independence here in 1945.
+
+CITY ID Surabaya
+names: Surabaya
+about: A port in the east of Java, it saw a fierce battle between Indonesian fighters and British troops in November 1945, which the country remembers as Heroes' Day.
+
+CITY ID Medan
+names: Medan
+about: It grew in the late 19th century as the center of the tobacco plantations of Sumatra. It is the largest city of Indonesia outside Java.
+
+CITY ID Makassar
+names: Makassar
+about: The sultanate of Gowa ruled from here and traded spices across the eastern islands, until the Dutch took it in the 1660s. It is the largest city of Sulawesi.
+
+CITY IR Tehran
+names: Tehran; Teheran
+about: It was a village near the ancient city of Rey before it grew into the capital of Iran. The Azadi Tower was built at its western entrance in 1971.
+
+CITY IR Mashhad
+names: Mashhad
+about: It grew around the shrine of Imam Reza, who died here in 818, and it is one of the holiest cities of Shia Islam. Millions of pilgrims visit it every year.
+
+CITY IR Isfahan
+names: Isfahan; Esfahan
+about: Shah Abbas the Great made it the capital of Persia in 1598 and built its great square and mosques. A Persian saying called it "half the world".
+
+CITY IR Tabriz
+names: Tabriz
+about: It was a capital of the Mongol Ilkhanate and the first capital of the Safavids. Its covered bazaar is one of the largest in the world.
+
+CITY IQ Baghdad
+names: Baghdad
+about: Under the Abbasid caliphs it was one of the largest and most learned cities in the world, with its House of Wisdom. The Mongols sacked it in 1258.
+
+CITY IQ Mosul
+names: Mosul
+about: It lies on the Tigris opposite the ruins of Nineveh, the capital of Assyria. The Islamic State held it from 2014 until 2017, and much of its old city was destroyed.
+
+CITY IQ Basra
+names: Basra
+about: Arab conquerors founded it in 636, and it is the main port of Iraq, on the river formed where the Tigris and Euphrates meet. In the tales of the Arabian Nights, Sinbad the Sailor set out from here.
+
+CITY IQ Erbil
+names: Erbil; Irbil
+about: Its citadel stands on a mound that may be one of the oldest places in the world inhabited without a break. It is the capital of the Kurdistan Region.
+
+CITY IE Dublin
+names: Dublin
+about: For centuries England ruled Ireland from Dublin Castle. The Easter Rising of 1916 began here.
+
+CITY IE Cork
+names: Cork
+about: It began as a monastery founded by Saint Finbarr in the 6th century. Many emigrants left from its harbor, where the Titanic made its last stop in 1912.
+
+CITY IE Galway
+names: Galway
+about: Fourteen merchant families, the Tribes of Galway, ruled this walled town on the west coast. It is a center of the Irish language and of Irish music.
+
+CITY IE Limerick
+names: Limerick
+about: The Vikings founded it on the Shannon, and King John's Castle dates from the 13th century. The Treaty of Limerick ended a war in 1691.
+
+CITY IL Jerusalem
+names: Jerusalem
+about: King David made it his capital about three thousand years ago, and Solomon built the First Temple here. The walls of its old city were built by the Ottoman sultan Suleiman the Magnificent.
+
+CITY IL Tel Aviv
+names: Tel Aviv
+about: It was founded in 1909 on the sand dunes north of the old port of Jaffa. Its many white buildings in the Bauhaus style are a World Heritage Site.
+
+CITY IL Haifa
+names: Haifa
+about: It lies on the slopes of Mount Carmel above a wide bay, the main port of Israel. The Bahá'í World Centre and its terraced gardens are here.
+
+CITY IT Rome
+names: Rome
+about: From a town on seven hills it grew into the capital of an empire that reached from Britain to Egypt. Later it was the seat of the popes, and in 1871 it became the capital of Italy.
+
+CITY IT Milan
+names: Milan; Milano
+about: Celts founded it, and for about a century it was the capital of the Western Roman Empire. Its cathedral took nearly six hundred years to finish. Today it is the center of Italian business and fashion.
+
+CITY IT Naples
+names: Naples; Napoli
+about: Greeks founded it and called it Neapolis, the new city. For centuries it was the capital of its own kingdom, at the foot of Mount Vesuvius.
+
+CITY IT Turin
+names: Turin; Torino
+about: The dukes of Savoy made it their capital, and in 1861 it became the first capital of united Italy. Fiat was founded here in 1899.
+
+CITY CI Yamoussoukro
+names: Yamoussoukro
+about: It became the official capital in 1983, though most of the government stayed in Abidjan. Crocodiles live in a lake beside the presidential palace.
+
+CITY CI Abidjan
+names: Abidjan
+about: It grew after a canal opened its lagoon to the sea in 1951 and made it a deep-water port. It was the capital until 1983 and is still the largest city.
+
+CITY CI Bouaké
+names: Bouaké
+about: The second city of Ivory Coast, it lies in the middle of the country among the Baoulé people. It was the rebel capital during the civil war that began in 2002.
+
+CITY JM Kingston
+names: Kingston
+about: It became the capital of Jamaica in 1872. Its harbor is one of the largest natural harbors in the world.
+
+CITY JM Montego Bay
+names: Montego Bay
+about: Once a port for sugar and bananas, it is now the center of Jamaican tourism. A slave rebellion led by Samuel Sharpe broke out near here in 1831.
+
+CITY JP Tokyo
+names: Tokyo
+about: The emperor moved here from Kyoto in 1868. Rebuilt after an earthquake in 1923 and the bombing of 1945, it grew into one of the largest cities in the world.
+
+CITY JP Osaka
+names: Osaka
+about: A city of merchants for centuries, it was called the kitchen of Japan for its trade in rice. Toyotomi Hideyoshi built its great castle in the 1580s.
+
+CITY JP Nagoya
+names: Nagoya
+about: It grew around its castle, built in the early 17th century and topped with two golden fish. It is the center of the Japanese car industry.
+
+CITY JP Sapporo
+names: Sapporo
+about: It was founded in 1868 and laid out on a grid with American advice, to settle the island of Hokkaido. It hosted the Winter Olympics in 1972.
+
+CITY JO Amman
+names: Amman
+about: It grew from a small town after Emir Abdullah made it his capital in the 1920s. It has grown quickly with refugees from wars in neighboring countries.
+
+CITY JO Irbid
+names: Irbid
+about: A large university town in the north, it lies near the ruins of several cities of the Roman Decapolis.
+
+CITY JO Aqaba
+names: Aqaba; Al Aqabah
+about: The only seaport of Jordan, on the Red Sea, it was taken by Arab forces with T. E. Lawrence in 1917. Its coral reefs attract divers.
+
+CITY KZ Astana
+names: Astana; Nur-Sultan
+about: It began as the Russian fort of Akmolinsk in the 19th century. Since it became the capital it has been filled with new buildings, among them the Baiterek tower.
+
+CITY KZ Almaty
+names: Almaty; Alma-Ata
+about: It was the capital of Kazakhstan until 1997 and is still its largest city. Its name comes from the apple, which is thought to have first grown in the forests around it.
+
+CITY KZ Shymkent
+names: Shymkent
+about: An old stop on the Silk Road in the south, it grew into an industrial city in Soviet times. It is the third city of Kazakhstan.
+
+CITY KZ Karaganda
+names: Karaganda; Qaraghandy
+about: It grew in the 1930s around coal mines, worked in part by prisoners of Soviet labor camps.
+
+CITY KE Nairobi
+names: Nairobi
+about: It became the capital of British East Africa in 1905. Today it is a center for all of East Africa and home to offices of the United Nations.
+
+CITY KE Mombasa
+names: Mombasa
+about: A Swahili port for centuries, it was held by the Portuguese, who built Fort Jesus in 1593, and later by Oman. It is the main port of Kenya.
+
+CITY KE Kisumu
+names: Kisumu
+about: It lies on Lake Victoria and grew as the end of the Uganda Railway from Mombasa, which reached it in 1901.
+
+CITY KI South Tarawa
+names: South Tarawa; Tarawa
+about: Most of the country's people live here, crowded onto a thin strip of land between the lagoon and the ocean.
+
+CITY XK Pristina
+names: Pristina; Prishtina
+about: It was a small Ottoman town until it became the capital of the province in the 1940s. Its National Library, covered with domes and a metal net, is one of its landmarks.
+
+CITY XK Prizren
+names: Prizren
+about: Its old town below a fortress has Ottoman mosques, a stone bridge and Serbian churches. The League of Prizren, an Albanian national movement, was founded here in 1878.
+
+CITY KW Kuwait City
+names: Kuwait City
+about: It grew from a small town of fishermen and pearl divers, walled in the 18th century. It was badly damaged during the Iraqi occupation of 1990 and 1991.
+
+CITY KG Bishkek
+names: Bishkek
+about: It began in 1825 as a fort of the Khanate of Kokand, which the Russians took and destroyed in 1862. The modern city grew from a Russian settlement.
+
+CITY KG Osh
+names: Osh
+about: One of the oldest cities in Central Asia, it lies below the mountain of Sulaiman-Too, a holy site for Muslims. It is the main city of southern Kyrgyzstan.
+
+CITY LA Vientiane
+names: Vientiane
+about: It became the capital of Lan Xang in the 16th century. Siamese armies destroyed it in 1827, and the French rebuilt it as their colonial capital.
+
+CITY LA Luang Prabang
+names: Luang Prabang; Louangphrabang
+about: It was the royal capital of Laos, and its many Buddhist temples are a World Heritage Site. At dawn, monks walk through the streets to collect alms.
+
+CITY LA Savannakhet
+names: Savannakhet
+about: A town on the Mekong with old French colonial buildings, it faces Thailand across a bridge opened in 2006.
+
+CITY LV Riga
+names: Riga
+about: Bishop Albert founded it in 1201, and it became a rich Hanseatic port. Its old town is a World Heritage Site.
+
+CITY LV Daugavpils
+names: Daugavpils
+about: The second city of Latvia, it lies on the Daugava River near the borders with Lithuania and Belarus. The painter Mark Rothko was born here in 1903.
+
+CITY LB Beirut
+names: Beirut
+about: Under the Romans it had a famous school of law. It became a center of trade, banking and culture, often called the Paris of the Middle East, until the civil war began in 1975.
+
+CITY LB Tripoli
+names: Tripoli; Trablous; Tarabulus
+about: Founded by the Phoenicians, it was held by the crusaders for almost two centuries, and its citadel bears the name of Raymond of Saint-Gilles. Its old town has many buildings from the Mamluk period.
+
+CITY LS Maseru
+names: Maseru
+about: The British founded it in 1869 as a police camp. It stayed small until independence and has grown into the only large city of Lesotho.
+
+CITY LR Monrovia
+names: Monrovia
+about: The first settlers landed on Providence Island, at the mouth of the river. The city was badly damaged during the civil wars of 1989 to 2003.
+
+CITY LY Tripoli
+names: Tripoli
+about: Under the Ottomans it was a base of Barbary corsairs, and the young United States fought a war against it in the early 19th century. Its walled old city lies beside the harbor.
+
+CITY LY Benghazi
+names: Benghazi; Banghazi
+about: It stands on the site of the Greek colony of Euesperides. The uprising against Gaddafi began here in 2011.
+
+CITY LY Misrata
+names: Misrata
+about: An old trading town on the coast, it is now one of the main ports and industrial cities of Libya. It held out against a long siege in 2011.
+
+CITY LI Vaduz
+names: Vaduz
+about: It is a small town with a museum of art and a museum of postage stamps. The princes moved here from Vienna only in 1938.
+
+CITY LT Vilnius
+names: Vilnius
+about: Grand Duke Gediminas made it his capital in the 14th century. Its baroque old town is one of the largest in Eastern Europe, and it was long a great center of Jewish learning.
+
+CITY LT Kaunas
+names: Kaunas
+about: It was the temporary capital of Lithuania between the two world wars, while Poland held Vilnius. In 1940 the Japanese diplomat Chiune Sugihara issued visas here that saved thousands of Jews.
+
+CITY LT Klaipėda
+names: Klaipėda
+about: The Teutonic Knights founded it as Memel in 1252. It is the only seaport of Lithuania.
+
+CITY LU Luxembourg
+names: Luxembourg; Luxembourg City
+about: Its old quarters and fortifications on cliffs above two rivers are a World Heritage Site. It is one of the three main seats of the European Union.
+
+CITY MG Antananarivo
+names: Antananarivo; Tananarive
+about: King Andrianjaka of the Merina took the hill around 1610, and it became the capital of the Merina kingdom and later of all Madagascar. Under French rule it was called Tananarive.
+
+CITY MG Toamasina
+names: Toamasina; Tamatave
+about: The main port of Madagascar, on the east coast, it was called Tamatave. Most of the island's trade passes through it.
+
+CITY MG Antsirabe
+names: Antsirabe
+about: Norwegian missionaries founded it in 1872 near hot springs in the highlands, and it became a spa town. It is known for its colorful rickshaws, the pousse-pousse.
+
+CITY MW Lilongwe
+names: Lilongwe
+about: It was a small market town before President Banda chose it as the new capital, closer to the center of the country.
+
+CITY MW Blantyre
+names: Blantyre
+about: Scottish missionaries founded it in 1876 and named it after David Livingstone's birthplace. They built its church of St Michael and All Angels without an architect.
+
+CITY MW Mzuzu
+names: Mzuzu
+about: The main city of northern Malawi, it grew in the 1940s as a center for plantations of tung trees, grown for their oil. It lies in the hills near Lake Malawi.
+
+CITY MY Kuala Lumpur
+names: Kuala Lumpur; KL
+about: Chinese tin miners founded it in 1857 where two rivers meet. It became the capital of the Federated Malay States in 1896 and of independent Malaya in 1957.
+
+CITY MY George Town
+names: George Town
+about: Francis Light founded it in 1786 on the island of Penang, the first British settlement in Malaya. Its old town of Chinese shophouses is a World Heritage Site.
+
+CITY MY Johor Bahru
+names: Johor Bahru
+about: It lies at the southern tip of the Malay Peninsula, joined to Singapore by a causeway. The sultan of Johor made it his capital in 1866.
+
+CITY MY Kuching
+names: Kuching
+about: It was the capital of the White Rajahs, the British Brooke family who ruled Sarawak for a century from 1841. Its name is said to mean "cat", and it has a museum of cats.
+
+CITY MV Malé
+names: Malé
+about: It was the seat of the sultans for centuries, and its old Friday Mosque is built of coral stone. Land has been won from the sea nearby to make room for its people.
+
+CITY ML Bamako
+names: Bamako
+about: It was a small town on the Niger when the French made it the capital of French Sudan in 1908. It is one of the fastest-growing cities in Africa.
+
+CITY ML Sikasso
+names: Sikasso
+about: It was the capital of the kingdom of Kénédougou, whose rulers built a great wall of mud around it. It fell to the French in 1898.
+
+CITY MT Valletta
+names: Valletta
+about: Its St. John's Co-Cathedral holds paintings by Caravaggio, who lived in Malta for a time. The whole city is a World Heritage Site.
+
+CITY MH Majuro
+names: Majuro
+about: It became the capital when the Marshall Islands began to govern themselves in 1979. Most of the atoll lies only a few meters above the sea.
+
+CITY MR Nouakchott
+names: Nouakchott
+about: Planned for about fifteen thousand people, it grew quickly as nomads fled droughts in the 1970s. Nearly a third of the country's people now live here.
+
+CITY MR Nouadhibou
+names: Nouadhibou
+about: It lies on a peninsula at the border with Western Sahara and ships iron ore brought by one of the longest trains in the world. Old ships lie wrecked in its bay.
+
+CITY MU Port Louis
+names: Port Louis
+about: The French founded it around 1735 under Governor Mahé de La Bourdonnais. It is the main port and the center of business of Mauritius.
+
+CITY MX Mexico City
+names: Mexico City
+about: Spain made it the capital of New Spain after the conquest of 1521. Its cathedral stands on the great square, the Zócalo, and it is one of the largest cities in the world.
+
+CITY MX Guadalajara
+names: Guadalajara
+about: Founded in 1542, it is one of the largest cities in Mexico. Mariachi music and tequila come from its region.
+
+CITY MX Monterrey
+names: Monterrey
+about: Founded in 1596, it grew into the industrial center of Mexico, with steel mills and breweries. The mountain Cerro de la Silla rises above it.
+
+CITY MX Tijuana
+names: Tijuana
+about: It lies on the border with San Diego, and the crossing between the two is one of the busiest in the world. It grew quickly in the 1920s, when alcohol was banned in the United States.
+
+CITY FM Palikir
+names: Palikir
+about: It became the capital of the Federated States of Micronesia in 1989, replacing the nearby town of Kolonia.
+
+CITY MD Chișinău
+names: Chișinău; Kishinev
+about: First mentioned in 1436, it grew under Russian rule after 1812 into the capital of Bessarabia. Its Cathedral Park and its triumphal arch date from that time.
+
+CITY MD Bălți
+names: Bălți
+about: The second city of Moldova, it lies in the north on the Răut River, in a farming region of sugar beet and sunflowers.
+
+CITY MN Ulaanbaatar
+names: Ulaanbaatar; Ulan Bator
+about: It settled at its present place in 1778 and was called Urga. It took its present name, "red hero", in 1924.
+
+CITY MN Erdenet
+names: Erdenet
+about: It was built in the 1970s around one of the largest copper mines in Asia.
+
+CITY ME Podgorica
+names: Podgorica
+about: It was mostly destroyed by bombing in the Second World War and rebuilt as the capital of Montenegro. The ruins of the Roman town of Doclea lie nearby.
+
+CITY MA Rabat
+names: Rabat
+about: The Almohads built it as a fortified camp, and the Kasbah of the Udayas still stands at the mouth of its river. France made it the capital of its protectorate in 1912.
+
+CITY MA Casablanca
+names: Casablanca
+about: Portuguese sailors called it "white house", and under French rule it grew into the largest city and the main port of Morocco. Its Hassan II Mosque stands partly over the sea.
+
+CITY MA Fez
+names: Fez; Fès
+about: Founded in the 8th century, it has one of the oldest universities in the world, al-Qarawiyyin. Its walled old city has thousands of narrow lanes without cars.
+
+CITY MA Marrakesh
+names: Marrakesh; Marrakech
+about: The Almoravids founded it around 1070, and it gave Morocco its name. Its square, Jemaa el-Fnaa, fills every evening with storytellers, musicians and food stalls.
+
+CITY MZ Maputo
+names: Maputo
+about: It became the capital of Mozambique in 1898, replacing the Island of Mozambique. The Portuguese laid out its wide avenues.
+
+CITY MZ Beira
+names: Beira
+about: It was founded in the 1890s as the port for the railway from Rhodesia. Cyclone Idai devastated the city in 2019.
+
+CITY MZ Nampula
+names: Nampula
+about: The largest city of northern Mozambique, it grew as a crossroads on the railway to the port of Nacala.
+
+CITY MM Naypyidaw
+names: Naypyidaw; Nay Pyi Taw
+about: It was built in secret in the forest, and its name means "abode of kings". It has a copy of the Shwedagon Pagoda.
+
+CITY MM Yangon
+names: Yangon; Rangoon
+about: Its golden Shwedagon Pagoda is said to hold relics of the Buddha. The British made it the capital of Burma, as Rangoon, and it stayed the capital until 2005.
+
+CITY MM Mandalay
+names: Mandalay
+about: King Mindon founded it in 1857 as the last royal capital of Burma. Its palace stood behind a wide moat until the British took the city in 1885.
+
+CITY NA Windhoek
+names: Windhoek
+about: The Nama leader Jonker Afrikaner founded it around 1840 near hot springs. It lies on a high plateau in the middle of the country.
+
+CITY NA Walvis Bay
+names: Walvis Bay
+about: Its deep natural harbor belonged to the British Cape Colony and then to South Africa, which handed it over to Namibia only in 1994. Flamingos gather in its lagoon.
+
+CITY NP Kathmandu
+names: Kathmandu
+about: Its valley was ruled by the Malla kings, who filled it with temples and palace squares. Prithvi Narayan Shah conquered it in 1768 and made it his capital.
+
+CITY NP Pokhara
+names: Pokhara
+about: It lies by a lake below the Annapurna range, with the peak of Machapuchare above it. It is the starting point for many treks in the mountains.
+
+CITY NP Biratnagar
+names: Biratnagar
+about: An industrial town in the plains near the border with India, it had the first jute mill in Nepal.
+
+CITY NL Amsterdam
+names: Amsterdam
+about: It began as a fishing village at a dam on the Amstel. In the 17th century it was the richest port in the world, and Anne Frank hid here during the Second World War.
+
+CITY NL Rotterdam
+names: Rotterdam
+about: Its port was the largest in the world for decades and is still the largest in Europe. Its center was bombed in 1940 and rebuilt with bold modern architecture.
+
+CITY NL The Hague
+names: The Hague; Den Haag
+about: It is the seat of the Dutch government and parliament, and of the International Court of Justice in the Peace Palace.
+
+CITY NL Eindhoven
+names: Eindhoven
+about: It grew from a small town after Philips began making light bulbs here in 1891. It is now a center of technology and design.
+
+CITY NZ Wellington
+names: Wellington
+about: It replaced Auckland as the capital in 1865 because of its central position. Its parliament building is known as the Beehive.
+
+CITY NZ Auckland
+names: Auckland
+about: It is built on dozens of old volcanoes between two harbors. It was the capital of New Zealand until 1865 and is now its largest city.
+
+CITY NZ Christchurch
+names: Christchurch
+about: English settlers founded it in 1850 as a planned town around a cathedral. Earthquakes in 2010 and 2011 destroyed much of its center.
+
+CITY NI Managua
+names: Managua
+about: It became the capital in 1852, as a compromise between the rival cities of León and Granada.
+
+CITY NI León
+names: León
+about: It was the capital for more than two centuries and has the largest cathedral in Central America. The poet Rubén Darío is buried here.
+
+CITY NE Niamey
+names: Niamey
+about: It lies on the Niger River, and its National Museum shows skeletons of dinosaurs found in the Sahara.
+
+CITY NE Zinder
+names: Zinder
+about: It was the capital of the Sultanate of Damagaram and the first capital of the French colony of Niger. The sultan's palace and the old quarter still stand.
+
+CITY NG Abuja
+names: Abuja
+about: It was chosen in 1976 as a capital away from the rivalries of the main regions, and the Japanese architect Kenzo Tange helped plan its center.
+
+CITY NG Lagos
+names: Lagos
+about: A Yoruba town on a lagoon, it was a slave port and then the capital of the colony and of Nigeria until 1991. It is one of the largest cities in Africa.
+
+CITY NG Kano
+names: Kano
+about: One of the old Hausa city-states, it was a great trading town at the end of caravan routes across the Sahara. Its dye pits have been used for centuries.
+
+CITY NG Ibadan
+names: Ibadan
+about: Founded as a war camp in the 19th century, it grew into one of the largest cities in Africa. The first university of Nigeria opened here in 1948.
+
+CITY KP Pyongyang
+names: Pyongyang
+about: It was the capital of the ancient kingdom of Goguryeo from 427. It was almost entirely rebuilt after the Korean War.
+
+CITY KP Hamhung
+names: Hamhung
+about: The second city of North Korea, it is a center of the chemical industry. The founder of the Joseon dynasty came from this region.
+
+CITY KP Chongjin
+names: Chongjin
+about: A port on the Sea of Japan, it grew under Japanese rule as a center of steel making.
+
+CITY MK Skopje
+names: Skopje
+about: Its stone bridge and its old bazaar date from Ottoman times. The Japanese architect Kenzo Tange planned the rebuilding of its center after the earthquake.
+
+CITY MK Bitola
+names: Bitola
+about: It lies near the ruins of Heraclea Lynkestis, founded by Philip II of Macedon. Under the Ottomans it was called the city of consuls for its many foreign consulates.
+
+CITY NO Oslo
+names: Oslo
+about: It was founded around 1040, and after a fire in 1624 King Christian IV rebuilt it below the fortress of Akershus. Its museums hold Viking ships and the paintings of Edvard Munch.
+
+CITY NO Bergen
+names: Bergen
+about: A member of the Hanseatic League, it traded dried fish from northern Norway. Its row of wooden merchant houses, Bryggen, is a World Heritage Site.
+
+CITY NO Trondheim
+names: Trondheim
+about: Founded in 997, it was the first capital of Norway. Its Nidaros Cathedral was built over the grave of Saint Olaf.
+
+CITY NO Stavanger
+names: Stavanger
+about: An old town of fishing and canning, it became the center of the Norwegian oil industry after oil was found in the North Sea.
+
+CITY OM Muscat
+names: Muscat
+about: The Portuguese held it from 1507 until Omani forces drove them out in 1650. Its Sultan Qaboos Grand Mosque was completed in 2001.
+
+CITY OM Salalah
+names: Salalah
+about: It lies in the south, where the summer monsoon turns the hills green. Frankincense trees have grown here since ancient times.
+
+CITY PK Islamabad
+names: Islamabad
+about: It was built in the 1960s to replace Karachi as the capital, next to the old city of Rawalpindi. The Margalla Hills rise behind it.
+
+CITY PK Karachi
+names: Karachi
+about: A small fishing town until the British developed its port in the 19th century, it was the first capital of Pakistan. It is now the largest city of the country.
+
+CITY PK Lahore
+names: Lahore
+about: It was a capital of the Mughals, who built its Badshahi Mosque and the Shalimar Gardens. It is the cultural center of Pakistan.
+
+CITY PK Faisalabad
+names: Faisalabad
+about: The British founded it in the 1890s as Lyallpur, with streets laid out like the British flag around a clock tower. It is the center of the textile industry of Pakistan.
+
+CITY PW Ngerulmud
+names: Ngerulmud
+about: It lies on Babeldaob, the largest island of Palau, and replaced the town of Koror as the capital. Its capitol building is modeled on the Capitol in Washington.
+
+CITY PS Ramallah
+names: Ramallah
+about: It was a small Christian village north of Jerusalem until the 20th century. Yasser Arafat is buried in the compound of the Palestinian president here.
+
+CITY PS Gaza
+names: Gaza; Gaza City
+about: One of the oldest cities in the world, it was a stop on the coastal road between Egypt and Syria. It has been devastated by the war that began in 2023.
+
+CITY PS Hebron
+names: Hebron; Al Khalil
+about: Abraham is said to be buried here, in the Cave of the Patriarchs, which is holy to Jews and Muslims. The city is known for its glass and its pottery.
+
+CITY PA Panama City
+names: Panama City
+about: The Spanish founded the first city in 1519, the first European city on the Pacific coast of the Americas. Its old quarter, Casco Viejo, dates from the rebuilding after 1673.
+
+CITY PA Colón
+names: Colón
+about: It was founded in 1850 as the Atlantic end of the Panama Railroad and lies at the Caribbean entrance of the canal. It has one of the largest free-trade zones in the world.
+
+CITY PA David
+names: David
+about: The main city of western Panama, it lies in a farming region near the volcano Barú, the highest point of the country.
+
+CITY PG Port Moresby
+names: Port Moresby
+about: It is named after Admiral Fairfax Moresby, whose son explored the harbor in 1873. Its Parliament House is built in the style of a spirit house of the Sepik region.
+
+CITY PG Lae
+names: Lae
+about: It grew in the 1920s as a base for planes carrying gold from the mountains. Amelia Earhart took off from here in 1937 on her last flight.
+
+CITY PY Asunción
+names: Asunción
+about: Spanish explorers founded it in 1537 on the Paraguay River, which makes it one of the oldest cities in South America.
+
+CITY PY Ciudad del Este
+names: Ciudad del Este
+about: It was founded in 1957 at the Friendship Bridge to Brazil and has become a large market for goods without tax. The Itaipú Dam and the Iguazú Falls are nearby.
+
+CITY PY Encarnación
+names: Encarnación
+about: It lies on the Paraná River across from Argentina, near the ruins of Jesuit missions. It holds a large carnival every summer.
+
+CITY PE Lima
+names: Lima
+about: It was the capital of the Viceroyalty of Peru, which ruled most of Spanish South America. Its old center has fine wooden balconies, and its university of San Marcos dates from 1551.
+
+CITY PE Arequipa
+names: Arequipa
+about: It is built of white volcanic stone at the foot of the volcano El Misti, which gives it the name White City.
+
+CITY PE Trujillo
+names: Trujillo
+about: Pizarro's men founded it in 1534 near Chan Chan, the largest city of adobe in the Americas, built by the Chimú.
+
+CITY PE Iquitos
+names: Iquitos
+about: It is the largest city in the world that cannot be reached by road, on the Amazon. It grew rich in the rubber boom around 1900.
+
+CITY PH Manila
+names: Manila
+about: Miguel López de Legazpi founded the Spanish city in 1571 on the site of a Muslim settlement. Much of it was destroyed in the battle of 1945.
+
+CITY PH Davao
+names: Davao; Davao City
+about: The largest city of Mindanao, it lies at the foot of Mount Apo, the highest mountain in the Philippines. It is known for its durian fruit.
+
+CITY PH Cebu
+names: Cebu; Cebu City
+about: Magellan landed here in 1521 and planted a cross that is still kept in a chapel. Spain founded its first settlement in the Philippines here in 1565.
+
+CITY PL Warsaw
+names: Warsaw
+about: It became the capital in 1596, when King Sigismund III moved his court here from Kraków. Marie Curie was born here, and in 1944 its people rose against the German occupation.
+
+CITY PL Kraków
+names: Kraków; Cracow
+about: It was the royal capital of Poland until 1596, and kings were crowned in its Wawel Cathedral. Its old town escaped destruction in the Second World War.
+
+CITY PL Wrocław
+names: Wrocław
+about: As Breslau it belonged to Bohemia, Austria and Prussia, and it became Polish in 1945. Hundreds of small bronze dwarfs are hidden around its streets.
+
+CITY PL Gdańsk
+names: Gdańsk
+about: A rich Hanseatic port, it was the Free City of Danzig between the world wars. The Second World War began here in 1939, and the Solidarity movement was born in its shipyard in 1980.
+
+CITY PT Lisbon
+names: Lisbon
+about: Vasco da Gama sailed from here to India in 1497, and the Tower of Belém and the Jerónimos Monastery recall that age. It is one of the oldest cities in Western Europe.
+
+CITY PT Porto
+names: Porto; Oporto
+about: It gave its name to Portugal and to port wine, which is aged in cellars across the Douro River. Its old center climbs the steep riverbank.
+
+CITY PT Braga
+names: Braga
+about: The Romans founded it as Bracara Augusta, and it has been the seat of an archbishop since early Christian times. The pilgrimage church of Bom Jesus stands on a hill above it.
+
+CITY QA Doha
+names: Doha
+about: It was a small town of pearl divers and fishermen until the 1950s. Money from oil and gas turned it into a modern city with skyscrapers around its bay.
+
+CITY CG Brazzaville
+names: Brazzaville
+about: Pierre Savorgnan de Brazza founded it in 1880 on the Congo River. It became the capital of French Equatorial Africa.
+
+CITY CG Pointe-Noire
+names: Pointe-Noire
+about: It is the main port of the country and the center of its oil industry. It was the capital of the French colony of Middle Congo for a time.
+
+CITY RO Bucharest
+names: Bucharest
+about: Vlad the Impaler is the first known to mention it, in 1459. Its wide boulevards earned it the name "little Paris" between the world wars.
+
+CITY RO Cluj-Napoca
+names: Cluj-Napoca; Cluj
+about: The main city of Transylvania, it was a center of Hungarian culture for centuries. The Romans called it Napoca.
+
+CITY RO Timișoara
+names: Timișoara
+about: The revolution that overthrew Ceaușescu began here in December 1989. In 1884 it was one of the first cities in Europe with electric street lighting.
+
+CITY RO Iași
+names: Iași
+about: It was the capital of the principality of Moldavia for centuries. The first university of Romania opened here in 1860.
+
+CITY RU Moscow
+names: Moscow
+about: It is first mentioned in 1147, and the Kremlin and Red Square stand at its center. Peter the Great moved the capital to Saint Petersburg, but Moscow became the capital again in 1918.
+
+CITY RU Saint Petersburg
+names: Saint Petersburg
+about: Peter the Great founded it in 1703 as a window on Europe, and it was the capital of Russia for two centuries. As Leningrad it was besieged for almost 900 days in the Second World War.
+
+CITY RU Novosibirsk
+names: Novosibirsk
+about: It was founded in 1893 where the Trans-Siberian Railway crossed the Ob River. It is the largest city of Siberia.
+
+CITY RU Yekaterinburg
+names: Yekaterinburg
+about: Founded in 1723 and named after Empress Catherine I, it lies in the Urals on the border between Europe and Asia. The last tsar and his family were killed here in 1918.
+
+CITY RW Kigali
+names: Kigali
+about: It became the capital at independence in 1962. Its Genocide Memorial remembers the victims of 1994, and the city is known for its clean streets.
+
+CITY KN Basseterre
+names: Basseterre
+about: The French founded it in 1627, and it became the capital of the whole island in 1727. A fire destroyed much of it in 1867.
+
+CITY LC Castries
+names: Castries
+about: Its deep, sheltered harbor made it a coaling station for ships. Fires destroyed much of the town several times, the last time in 1948.
+
+CITY VC Kingstown
+names: Kingstown
+about: It lies on the southwest coast of Saint Vincent, below green hills. When the volcano La Soufrière in the north of the island erupted in 2021, ash covered the town.
+
+CITY WS Apia
+names: Apia
+about: In 1889 a cyclone wrecked German and American warships in its harbor, while the powers argued over Samoa. It became the capital of independent Samoa in 1962.
+
+CITY ST São Tomé
+names: São Tomé
+about: The Portuguese founded it in 1485 as a port for sugar and slaves. Its old colonial buildings line a bay on the northeast coast.
+
+CITY SA Riyadh
+names: Riyadh
+about: It became the capital of the Saudi state in 1824 and of the kingdom in 1932. The mud-brick ruins of Diriyah, the first capital of the Saudis, lie on its edge.
+
+CITY SA Jeddah
+names: Jeddah
+about: For centuries pilgrims to Mecca arrived through its port. Its old town, Al-Balad, has tall houses of coral stone with wooden balconies.
+
+CITY SA Mecca
+names: Mecca; Makkah
+about: The birthplace of the Prophet Muhammad, it is the holiest city of Islam, with the Kaaba at its center. Millions of pilgrims come here for the Hajj.
+
+CITY SA Medina
+names: Medina
+about: The Prophet Muhammad moved here from Mecca in 622, the start of the Islamic calendar, and he is buried in its great mosque.
+
+CITY SN Dakar
+names: Dakar
+about: It became the capital of French West Africa in 1902. For many years the car rally from Paris to Dakar ended here.
+
+CITY SN Thiès
+names: Thiès
+about: It grew as a railway town where the line from Dakar to Saint-Louis met the line to the east. It is known for its workshop of woven tapestries.
+
+CITY SN Ziguinchor
+names: Ziguinchor
+about: The main city of the Casamance region, it was founded by the Portuguese in 1645 and became French in 1888.
+
+CITY RS Belgrade
+names: Belgrade
+about: Its Kalemegdan fortress has been fought over more than a hundred times. It was the capital of Yugoslavia for most of the 20th century.
+
+CITY RS Niš
+names: Niš
+about: The Roman emperor Constantine the Great was born here. In 1809 the Ottomans built a tower from the skulls of Serbian rebels, which still stands.
+
+CITY RS Novi Sad
+names: Novi Sad
+about: It grew in the 18th century opposite the Petrovaradin fortress on the Danube. A large music festival fills the fortress every summer.
+
+CITY SC Victoria
+names: Victoria
+about: One of the smallest capitals in the world, it lies on the island of Mahé. A colorful Hindu temple and a market stand in its small center.
+
+CITY SL Freetown
+names: Freetown
+about: Its harbor is one of the largest natural harbors in the world and made it an important British naval base. Fourah Bay College, founded in 1827, was the first university of the Western kind in West Africa.
+
+CITY SL Bo
+names: Bo
+about: The main city of the south of Sierra Leone, it grew as a railway town and a center of the diamond trade.
+
+CITY SK Bratislava
+names: Bratislava
+about: Its castle on a hill above the Danube looks like an upturned table. The city was long called Pressburg in German and Pozsony in Hungarian.
+
+CITY SK Košice
+names: Košice
+about: The second city of Slovakia, it has the largest cathedral in the country and one of its best preserved medieval centers.
+
+CITY SI Ljubljana
+names: Ljubljana
+about: It began as the Roman town of Emona. Its castle stands on a hill above the old town and the Ljubljanica River.
+
+CITY SI Maribor
+names: Maribor
+about: The second city of Slovenia, it has the oldest grapevine in the world, more than four hundred years old, on a house by the Drava River.
+
+CITY SB Honiara
+names: Honiara
+about: It became the capital of the British Solomon Islands after the war, replacing Tulagi. Its central market sells fish, fruit and shell money.
+
+CITY SO Mogadishu
+names: Mogadishu
+about: Arab and Persian traders helped found it more than a thousand years ago. Fighting after 1991 destroyed much of the city.
+
+CITY SO Hargeisa
+names: Hargeisa
+about: It is the capital of Somaliland, which declared independence in 1991 but is recognized by hardly any other country. The rock paintings of Laas Geel nearby are thousands of years old.
+
+CITY SO Kismayo
+names: Kismayo; Kismaayo
+about: A port in the far south near the mouth of the Jubba River, it has changed hands often in the fighting since 1991.
+
+CITY ZA Pretoria
+names: Pretoria; Tshwane
+about: It was founded in 1855 as the capital of the Boer South African Republic and named after Andries Pretorius. Nelson Mandela was sworn in as president at its Union Buildings in 1994.
+
+CITY ZA Cape Town
+names: Cape Town
+about: The Dutch founded it in 1652 below Table Mountain, as a supply station for ships to the East. Parliament sits here, and Nelson Mandela was held on Robben Island in its bay.
+
+CITY ZA Bloemfontein
+names: Bloemfontein
+about: It was the capital of the Boer Orange Free State and is now the seat of the highest court of appeal of South Africa. J. R. R. Tolkien was born here in 1892.
+
+CITY ZA Johannesburg
+names: Johannesburg
+about: It was founded in 1886 after gold was found on the Witwatersrand, and it quickly grew into the largest city in South Africa. Its township of Soweto was a center of the struggle against apartheid.
+
+CITY KR Seoul
+names: Seoul
+about: It has been the capital of Korea since 1394, and its old city wall still runs over the hills. It hosted the Summer Olympics in 1988.
+
+CITY KR Busan
+names: Busan; Pusan
+about: The main port of South Korea, it was one of the few cities the North did not take in the Korean War, and it served as the temporary capital.
+
+CITY KR Incheon
+names: Incheon
+about: American troops landed here in 1950 in a surprise attack that turned the Korean War. Its airport is the main gateway to Korea.
+
+CITY KR Daegu
+names: Daegu; Taegu
+about: A center of the textile industry, it is known for a market of herbal medicine held here since the 17th century.
+
+CITY SS Juba
+names: Juba
+about: It grew from a small river port under British rule. At a conference here in 1947 the south was kept as part of Sudan.
+
+CITY SS Wau
+names: Wau
+about: The second city of South Sudan, it lies on the Jur River and has a large Catholic cathedral of red brick.
+
+CITY ES Madrid
+names: Madrid
+about: It began as a Moorish fortress, and its name may come from the Arabic word for a water channel. Its Royal Palace is one of the largest in Europe.
+
+CITY ES Barcelona
+names: Barcelona
+about: Founded by the Romans, it became the capital of Catalonia and a great trading city on the Mediterranean. Antoni Gaudí designed its Sagrada Família, still unfinished after more than a century.
+
+CITY ES Valencia
+names: Valencia
+about: The Romans founded it in 138 BC, and El Cid ruled it for a few years in the 11th century. Paella comes from the rice fields around it.
+
+CITY ES Seville
+names: Seville; Sevilla
+about: For two centuries it held the monopoly of trade with the Spanish colonies in the Americas. Its cathedral is one of the largest Gothic churches in the world and holds the tomb of Columbus.
+
+CITY LK Colombo
+names: Colombo
+about: Colombo, next to the official capital, was a port for Arab traders before the Portuguese built a fort here in 1517. The Dutch and then the British ruled the island from it, and it was the capital until 1982.
+
+CITY LK Jaffna
+names: Jaffna
+about: The capital of a Tamil kingdom in the Middle Ages, it is the main city of the Tamil north. It was badly damaged during the civil war.
+
+CITY LK Kandy
+names: Kandy
+about: It was the capital of the last Sinhalese kingdom, which held out against the Europeans until 1815. Its Temple of the Tooth holds a tooth said to be the Buddha's.
+
+CITY SD Khartoum
+names: Khartoum
+about: It began as an Egyptian army camp in 1821. General Gordon was killed here in 1885 when the forces of the Mahdi took the city, and it was badly damaged in the war that began in 2023.
+
+CITY SD Port Sudan
+names: Port Sudan
+about: The British built it in the early 20th century as the main port of Sudan on the Red Sea. During the war that began in 2023 the government moved here.
+
+CITY SD Nyala
+names: Nyala
+about: The largest city of Darfur, it is a market town at the end of the railway from the east.
+
+CITY SR Paramaribo
+names: Paramaribo
+about: It grew around Fort Zeelandia, which the English and then the Dutch held in the 17th century. Its old center is a World Heritage Site.
+
+CITY SE Stockholm
+names: Stockholm
+about: Birger Jarl is said to have founded it around 1252. Its old town, Gamla stan, holds the royal palace, and most Nobel Prizes are awarded here every December.
+
+CITY SE Gothenburg
+names: Gothenburg; Göteborg
+about: King Gustavus Adolphus founded it in 1621 as a port on the west coast, and Dutch builders laid out its canals. It is the home of Volvo.
+
+CITY SE Malmö
+names: Malmö
+about: It belonged to Denmark until 1658. The Öresund Bridge, opened in 2000, links it with Copenhagen.
+
+CITY CH Bern
+names: Bern; Berne
+about: Duke Berthold V of Zähringen founded it in 1191 on a loop of the Aare. Its old town with long arcades is a World Heritage Site, and bears have been kept here as its symbol.
+
+CITY CH Zurich
+names: Zurich; Zürich
+about: The Romans had a customs post here called Turicum. Huldrych Zwingli led the Reformation here in the 16th century, and it is now the main financial center of Switzerland.
+
+CITY CH Geneva
+names: Geneva; Genève; Genf
+about: John Calvin made it a stronghold of the Reformation in the 16th century. It is home to the Red Cross and to many offices of the United Nations.
+
+CITY CH Basel
+names: Basel
+about: It lies on the Rhine where Switzerland, France and Germany meet. Its university, founded in 1460, is the oldest in Switzerland, and it is a center of the chemical and drug industry.
+
+CITY SY Damascus
+names: Damascus
+about: It is often called the oldest capital in the world inhabited without a break. Saint Paul was converted on the road to it, and its Street Called Straight is still there.
+
+CITY SY Aleppo
+names: Aleppo
+about: Its citadel on a hill was one of the largest medieval castles. Its covered markets were among the largest in the world before the civil war, which destroyed much of the old city.
+
+CITY SY Homs
+names: Homs
+about: It was the Roman city of Emesa, home of a family that gave Rome its emperors in the 3rd century. Much of it was destroyed in the civil war.
+
+CITY SY Latakia
+names: Latakia
+about: The main port of Syria, it was founded by the Seleucids as Laodicea. Its region is known for its tobacco.
+
+CITY TW Taipei
+names: Taipei
+about: It became the capital of the Qing province of Taiwan at the end of the 19th century. Its National Palace Museum holds treasures brought from the Forbidden City in Beijing.
+
+CITY TW Kaohsiung
+names: Kaohsiung
+about: It grew from a fishing village into the largest port of Taiwan.
+
+CITY TW Taichung
+names: Taichung
+about: It lies in the middle of the western plain and has a mild climate. Bubble tea is said to have been invented here in the 1980s.
+
+CITY TW Tainan
+names: Tainan
+about: The oldest city of Taiwan, it grew next to the fort the Dutch built in 1624, and it was the capital of the island for two centuries. It has hundreds of temples.
+
+CITY TJ Dushanbe
+names: Dushanbe
+about: It grew from a village into the capital of the Tajik Soviet Republic, called Stalinabad from 1929 to 1961. Its flagpole was once the tallest in the world.
+
+CITY TJ Khujand
+names: Khujand
+about: One of the oldest cities in Central Asia, it is thought to stand on the site of Alexandria Eschate, "the farthest Alexandria", founded by Alexander the Great.
+
+CITY TZ Dodoma
+names: Dodoma
+about: It grew from a small town on the central railway, built by the Germans in the early 20th century. Vineyards around it produce wine.
+
+CITY TZ Dar es Salaam
+names: Dar es Salaam
+about: The sultan of Zanzibar founded it in the 1860s as his "haven of peace". It was the capital until the government began moving to Dodoma, and it is still the largest city of Tanzania.
+
+CITY TZ Mwanza
+names: Mwanza
+about: It lies on the southern shore of Lake Victoria, among large granite rocks. It is a center of fishing and cotton.
+
+CITY TZ Arusha
+names: Arusha
+about: It lies at the foot of Mount Meru and is the starting point for safaris to the Serengeti and Kilimanjaro. The tribunal for the genocide in Rwanda sat here.
+
+CITY TH Bangkok
+names: Bangkok; Krung Thep
+about: King Rama I made it the capital in 1782, after Ayutthaya had been destroyed. The Grand Palace and the temple of the Emerald Buddha stand by the Chao Phraya River.
+
+CITY TH Chiang Mai
+names: Chiang Mai
+about: King Mangrai founded it in 1296 as the capital of the Lanna kingdom. Its old town is surrounded by a moat and has many temples.
+
+CITY TH Hat Yai
+names: Hat Yai
+about: The largest city of southern Thailand, it grew around a railway junction in the 20th century. It is a busy market town near the border with Malaysia.
+
+CITY TG Lomé
+names: Lomé
+about: It became the capital of the German colony of Togoland in 1897. The Lomé Convention between Europe and dozens of countries was signed here in 1975.
+
+CITY TG Sokodé
+names: Sokodé
+about: The second city of Togo, it lies in the middle of the country and is the main city of the Tem people.
+
+CITY TO Nukuʻalofa
+names: Nukuʻalofa
+about: Its name means "abode of love". Riots in 2006 burned much of its center, which has since been rebuilt.
+
+CITY TT Port of Spain
+names: Port of Spain
+about: It became the capital of Trinidad in 1757, replacing San José. Its Queen's Park Savannah is one of the largest city parks in the Caribbean.
+
+CITY TT San Fernando
+names: San Fernando
+about: The second city of Trinidad, it lies below San Fernando Hill on the west coast. It grew with sugar and then with oil.
+
+CITY TN Tunis
+names: Tunis
+about: It became the capital in the 13th century under the Hafsid dynasty. Its medina, with the Zitouna Mosque at its heart, is a World Heritage Site.
+
+CITY TN Sfax
+names: Sfax
+about: The second city of Tunisia, it is a port for olive oil and phosphate. Its medina is still surrounded by walls.
+
+CITY TN Sousse
+names: Sousse
+about: Founded by the Phoenicians as Hadrumetum, it has a fortified monastery, the ribat, from the 8th century. Its medina is a World Heritage Site.
+
+CITY TR Ankara
+names: Ankara
+about: It was the Roman city of Ancyra, where an account of the deeds of Emperor Augustus survives on a temple wall. It was a small town before it became the capital.
+
+CITY TR Istanbul
+names: Istanbul
+about: Founded by Greeks as Byzantium, it became Constantinople, the capital of the Roman and then of the Ottoman Empire. It lies on both sides of the Bosporus, in Europe and in Asia.
+
+CITY TR İzmir
+names: İzmir
+about: Founded as Smyrna by the Greeks, it was one of the great trading ports of the eastern Mediterranean. A fire destroyed much of it in 1922.
+
+CITY TR Bursa
+names: Bursa
+about: It was the first capital of the Ottoman Empire, and the early sultans are buried here. It was a center of the silk trade.
+
+CITY TM Ashgabat
+names: Ashgabat; Ashkhabad
+about: It began as a Russian fort in 1881. Its name means "city of love".
+
+CITY TM Türkmenabat
+names: Türkmenabat
+about: It lies on the Amu Darya near the border with Uzbekistan and was long called Chardzhou. It is a center of cotton growing.
+
+CITY TV Funafuti
+names: Funafuti
+about: During the Second World War American forces built an airfield here. The atoll lies only a few meters above the sea, and rising water threatens it.
+
+CITY UG Kampala
+names: Kampala
+about: It grew around the hill of Mengo, seat of the kings of Buganda, and the fort that the British agent Lugard built on a nearby hill. It became the capital at independence in 1962.
+
+CITY UG Jinja
+names: Jinja
+about: It lies where the White Nile leaves Lake Victoria. A dam here supplies much of the electricity of Uganda.
+
+CITY UA Kyiv
+names: Kyiv; Kiev
+about: Legend says three brothers and their sister founded it, and it became the center of Kievan Rus' in the 10th century. The Mongols destroyed it in 1240.
+
+CITY UA Kharkiv
+names: Kharkiv; Kharkov
+about: Founded in the 17th century, it was the first capital of Soviet Ukraine, until 1934. It has been heavily shelled since 2022.
+
+CITY UA Odesa
+names: Odesa; Odessa
+about: Catherine the Great founded it in 1794 as a port on the Black Sea. Its Potemkin Stairs lead down from the city to the harbor.
+
+CITY UA Lviv
+names: Lviv; Lvov
+about: Founded in the 13th century, it belonged to Poland and then to Austria, when it was called Lemberg. Its old town is a World Heritage Site.
+
+CITY AE Abu Dhabi
+names: Abu Dhabi
+about: The Al Nahyan family has ruled it since the 18th century, and the discovery of oil in 1958 made it rich. Its Sheikh Zayed Grand Mosque is one of the largest in the world.
+
+CITY AE Dubai
+names: Dubai
+about: A small town of traders and pearl divers on its creek, it grew into a global city with the tallest building in the world, the Burj Khalifa.
+
+CITY AE Al Ain
+names: Al Ain; Al Ayn
+about: An oasis city on the border with Oman, it has ancient tombs and old water channels. Sheikh Zayed, the founder of the country, governed it before he became ruler of Abu Dhabi.
+
+CITY GB London
+names: London
+about: The Romans founded it as Londinium. The Great Fire of 1666 destroyed most of the old city, and in the 19th century it was the largest city in the world.
+
+CITY GB Birmingham
+names: Birmingham
+about: It grew in the Industrial Revolution into a city of workshops and factories, called the city of a thousand trades.
+
+CITY GB Manchester
+names: Manchester
+about: It was the first industrial city in the world, built on cotton mills. The first railway between two cities linked it with Liverpool in 1830.
+
+CITY GB Glasgow
+names: Glasgow
+about: It grew rich on tobacco and then on shipbuilding on the Clyde. It is the largest city in Scotland.
+
+CITY US Washington, D.C.
+names: Washington, D.C.; Washington
+about: George Washington chose the site on the Potomac in 1791. British troops burned the White House and the Capitol in 1814.
+
+CITY US New York
+names: New York; New York City
+about: The Dutch founded it as New Amsterdam, and the English renamed it in 1664. Millions of immigrants arrived through Ellis Island, and the United Nations has its headquarters here.
+
+CITY US Los Angeles
+names: Los Angeles
+about: The Spanish founded it in 1781, and it became American in 1848. Hollywood made it the center of the film industry.
+
+CITY US Chicago
+names: Chicago
+about: It grew in the 19th century as the hub of the railways and of the Great Lakes. After a great fire in 1871 it was rebuilt with the first skyscrapers.
+
+CITY UY Montevideo
+names: Montevideo
+about: The Spanish founded it in the 1720s as a fortress on the Río de la Plata. More than a third of all Uruguayans live here.
+
+CITY UY Salto
+names: Salto
+about: It lies on the Uruguay River across from Argentina, near hot springs and the Salto Grande dam.
+
+CITY UZ Tashkent
+names: Tashkent
+about: An old oasis on the Silk Road, it was taken by Russia in 1865 and became the center of Russian Turkestan.
+
+CITY UZ Samarkand
+names: Samarkand
+about: Timur made it the capital of his empire in the 14th century and filled it with mosques and madrasas covered in blue tiles. Its square, the Registan, is one of the finest in the Islamic world.
+
+CITY UZ Namangan
+names: Namangan
+about: A city of the fertile Fergana Valley, it is known for its gardens and its crafts.
+
+CITY VU Port Vila
+names: Port Vila
+about: It was the seat of the joint British and French government of the New Hebrides. Cyclone Pam struck it hard in 2015.
+
+CITY VU Luganville
+names: Luganville
+about: The second town of Vanuatu, on Espiritu Santo, it grew around a large American base in the Second World War. Equipment dumped into the sea after the war is now a diving site called Million Dollar Point.
+
+CITY VE Caracas
+names: Caracas
+about: Diego de Losada founded it in 1567. Its old center was rebuilt after an earthquake in 1812, and the mountain El Ávila rises above it.
+
+CITY VE Maracaibo
+names: Maracaibo
+about: It lies on the lake of the same name, over one of the richest oil fields in the world. A long bridge across the lake opened in 1962.
+
+CITY VE Valencia
+names: Valencia
+about: Founded in 1555, it is the third city of Venezuela and a center of industry. The battle of Carabobo, which won independence, was fought nearby in 1821.
+
+CITY VE Barquisimeto
+names: Barquisimeto
+about: It is known as the musical capital of Venezuela. A large procession for the Divina Pastora takes place here every January.
+
+CITY VN Hanoi
+names: Hanoi
+about: It became the capital in 1010, when King Lý Thái Tổ named it Thăng Long, "ascending dragon". Its old quarter has streets named after the goods once sold in them.
+
+CITY VN Ho Chi Minh City
+names: Ho Chi Minh City; Saigon
+about: As Saigon it was the capital of French Cochinchina and then of South Vietnam. It was renamed after the war ended in 1975.
+
+CITY VN Haiphong
+names: Haiphong
+about: It is the main port of northern Vietnam, on the delta of the Red River. The French developed it in the late 19th century.
+
+CITY VN Da Nang
+names: Da Nang
+about: American combat troops first landed here in 1965. The old trading town of Hội An and the ruins of My Son lie nearby.
+
+CITY YE Sana'a
+names: Sana'a
+about: It is one of the oldest inhabited cities in the world, and its Great Mosque dates from the early days of Islam. The Houthis have held it since 2014.
+
+CITY YE Aden
+names: Aden
+about: Its harbor in an old volcanic crater made it a British coaling station from 1839. It was the capital of South Yemen until 1990.
+
+CITY YE Taiz
+names: Taiz; Taizz
+about: It lies at the foot of Mount Sabir and was a capital of the Rasulid dynasty in the Middle Ages. It has been besieged during the civil war.
+
+CITY ZM Lusaka
+names: Lusaka
+about: It is named after a village headman, Lusaaka. It has grown from a planned garden city into one of the fastest-growing cities in southern Africa.
+
+CITY ZM Kitwe
+names: Kitwe
+about: It grew around the copper mine of Nkana in the 1930s and is the center of the Copperbelt.
+
+CITY ZW Harare
+names: Harare
+about: It was the capital of Southern Rhodesia and of the Federation of Rhodesia and Nyasaland. It is named after a local chief, Neharawa.
+
+CITY ZW Bulawayo
+names: Bulawayo
+about: It was the royal town of the Ndebele king Lobengula, and its name means "place of slaughter". It became the industrial center of Rhodesia.

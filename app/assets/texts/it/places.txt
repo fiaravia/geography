@@ -1,0 +1,3799 @@
+# All places in Italian. An entry starts with the sort of the place and its name in the list, with the code of the country before that of a city.
+# names: the first one is shown, the others are right answers too.
+# about: a few sentences.
+# ignored: words that only say what kind of place it is. They do not count when answers are compared.
+
+WORDS
+ignored: il lo la i gli le l e ed di del dello della dei degli delle d fiume lago mare mar deserto monte monti montagne catena isola isole
+
+RIVER Nile
+names: Nilo
+about: Secondo la maggior parte delle misure è il fiume più lungo del mondo. Dai laghi dell'Africa orientale scorre verso nord attraverso il deserto fino al Mediterraneo, e l'Egitto vive delle sue piene fin dall'antichità.
+
+RIVER Amazon
+names: Rio delle Amazzoni; Amazzoni
+about: Porta più acqua di qualsiasi altro fiume della Terra, circa un quinto di tutta l'acqua che i fiumi portano al mare. Nasce nelle Ande del Perù e attraversa la foresta pluviale più grande del mondo.
+
+RIVER Yangtze
+names: Fiume Azzurro; Azzurro; Yangtze; Yangzi
+about: È il fiume più lungo dell'Asia e scorre dall'altopiano del Tibet al mare, a Shanghai. La diga delle Tre Gole, sul suo corso, è la centrale elettrica più grande del mondo.
+
+RIVER Mississippi
+names: Mississippi
+about: Raccoglie le acque di gran parte degli Stati Uniti, tra le Montagne Rocciose e gli Appalachi, e sfocia nel Golfo del Messico a valle di New Orleans. Mark Twain vi lavorò come pilota di battelli a vapore.
+
+RIVER Missouri
+names: Missouri
+about: È il fiume più lungo dell'America del Nord: nasce nelle Montagne Rocciose e si getta nel Mississippi vicino a St. Louis. Nel 1804 Lewis e Clark lo risalirono nel loro viaggio verso il Pacifico.
+
+RIVER Yenisei
+names: Enisej; Jenisej
+about: Scorre verso nord attraverso la Siberia fino al Mar Glaciale Artico. Insieme all'Angara, che esce dal Lago Bajkal, forma uno dei sistemi fluviali più grandi della Terra.
+
+RIVER Yellow River
+names: Fiume Giallo; Giallo; Huang He
+about: Prende il nome dal limo giallo che porta con sé dall'altopiano del Loess. Lungo le sue rive nacque la civiltà cinese, ma le sue piene hanno ucciso milioni di persone, e per questo è chiamato "il dolore della Cina".
+
+RIVER Ob
+names: Ob
+about: Dai Monti Altai attraversa la Siberia occidentale fino all'Artico. Il suo estuario, il golfo dell'Ob, è uno dei più lunghi del mondo.
+
+RIVER Irtysh
+names: Irtyš; Irtysh
+about: Nasce nei Monti Altai, in Cina, attraversa il Kazakistan e si unisce all'Ob in Siberia. Sulle sue rive sorge la città di Omsk.
+
+RIVER Lena
+names: Lena
+about: Scorre verso nord attraverso la Siberia orientale e forma un largo delta sul Mare di Laptev. D'inverno gela tanto che ci viaggiano sopra i camion.
+
+RIVER Amur
+names: Amur
+about: Per gran parte del suo corso segna il confine tra la Russia e la Cina. Sfocia in mare di fronte all'isola di Sachalin.
+
+RIVER Volga
+names: Volga
+about: È il fiume più lungo d'Europa e attraversa il cuore della Russia fino al Mar Caspio. I russi lo chiamano Madre Volga.
+
+RIVER Ural
+names: Ural
+about: Scorre dagli Urali al Mar Caspio ed è spesso considerato parte del confine tra l'Europa e l'Asia.
+
+RIVER Don
+names: Don
+about: Scorre verso sud fino al Mar d'Azov, e un canale lo collega al Volga. Gli antichi greci lo chiamavano Tanai, e per loro era il confine dell'Europa.
+
+RIVER Dnieper
+names: Dnepr
+about: Dalla Russia attraversa la Bielorussia e l'Ucraina, passa per Kiev e arriva al Mar Nero. I vichinghi lo discendevano nel loro viaggio dal Baltico a Costantinopoli.
+
+RIVER Dniester
+names: Dnestr
+about: Scorre dai Carpazi al Mar Nero, e per una parte del suo corso segna il confine tra la Moldavia e l'Ucraina.
+
+RIVER Danube
+names: Danubio
+about: È il secondo fiume più lungo d'Europa: dalla Foresta Nera al Mar Nero attraversa più paesi di qualsiasi altro fiume. Sulle sue rive sorgono Vienna, Bratislava, Budapest e Belgrado.
+
+RIVER Rhine
+names: Reno
+about: Dalle Alpi svizzere attraversa il Lago di Costanza, passa per Basilea e arriva al Mare del Nord a Rotterdam. I castelli costeggiano la ripida valle del suo tratto centrale, ed è una delle vie d'acqua più trafficate del mondo.
+
+RIVER Elbe
+names: Elba
+about: Nasce sui monti della Cechia, passa per Dresda e Amburgo e arriva al Mare del Nord. Nel 1945 i soldati americani e sovietici si incontrarono sulle sue rive, a Torgau.
+
+RIVER Oder
+names: Oder
+about: Nasce in Cechia e segna gran parte del confine tra la Germania e la Polonia, prima di arrivare al Mar Baltico vicino a Stettino.
+
+RIVER Vistula
+names: Vistola
+about: È il fiume più lungo della Polonia: dai Carpazi passa per Cracovia e Varsavia e arriva al Mar Baltico vicino a Danzica.
+
+RIVER Seine
+names: Senna
+about: Attraversa Parigi, dove le sue rive sono patrimonio dell'umanità, e sfocia nella Manica a Le Havre.
+
+RIVER Loire
+names: Loira
+about: È il fiume più lungo della Francia e scorre dal Massiccio Centrale all'Atlantico. La sua valle è famosa per i castelli.
+
+RIVER Rhône
+names: Rodano
+about: Nasce da un ghiacciaio delle Alpi svizzere, attraversa il Lago di Ginevra, passa per Lione e finisce nel Mediterraneo con un delta, la Camargue.
+
+RIVER Garonne
+names: Garonna
+about: Nasce nei Pirenei, in Spagna, e passa per Tolosa e Bordeaux fino all'Atlantico. A valle di Bordeaux si allarga nell'estuario della Gironda.
+
+RIVER Ebro
+names: Ebro
+about: Attraversa il nord-est della Spagna fino a un delta sul Mediterraneo. I romani lo chiamavano Iberus, e forse l'Iberia prende il nome da lui.
+
+RIVER Tagus
+names: Tago
+about: È il fiume più lungo della penisola iberica: passa per Toledo e arriva a Lisbona, dove si allarga in un grande estuario.
+
+RIVER Douro
+names: Duero; Douro
+about: Attraversa il nord della Spagna e del Portogallo fino a Porto. Nella sua ripida valle, coltivata a vigneti su terrazze, nasce il vino di Porto.
+
+RIVER Guadalquivir
+names: Guadalquivir
+about: Passa per Cordova e Siviglia e arriva all'Atlantico. Le navi potevano risalirlo fino a Siviglia, che divenne così il porto dei commerci con le Americhe.
+
+RIVER Po
+names: Po
+about: È il fiume più lungo d'Italia. Scorre dalle Alpi attraverso la pianura del nord fino al Mar Adriatico.
+
+RIVER Tiber
+names: Tevere
+about: Sulle sue rive fu costruita Roma. Scorre dagli Appennini al Mar Tirreno.
+
+RIVER Thames
+names: Tamigi
+about: Passa per Oxford e Windsor, attraversa Londra e arriva al Mare del Nord. Per secoli fu la strada principale di Londra.
+
+RIVER Shannon
+names: Shannon
+about: È il fiume più lungo dell'Irlanda e della Gran Bretagna: scorre verso sud attraverso una catena di laghi nel centro dell'Irlanda e arriva all'Atlantico vicino a Limerick.
+
+RIVER Tigris
+names: Tigri
+about: Insieme all'Eufrate racchiudeva la Mesopotamia, dove sorsero le prime città. Sulle sue rive si trovano Baghdad e Mosul.
+
+RIVER Euphrates
+names: Eufrate
+about: È il fiume più lungo dell'Asia occidentale e scorre dalla Turchia attraverso la Siria e l'Iraq. Sulle sue rive sorgeva Babilonia.
+
+RIVER Jordan
+names: Giordano
+about: Dalle pendici del monte Hermon attraversa il Mare di Galilea e arriva al Mar Morto. La Bibbia dice che Gesù fu battezzato nelle sue acque.
+
+RIVER Amu Darya
+names: Amu Darya
+about: Nell'antichità si chiamava Oxus, e scorre dal Pamir verso il Lago d'Aral. Per i campi di cotone se ne prende tanta acqua che oggi raramente arriva al lago.
+
+RIVER Syr Darya
+names: Syr Darya
+about: Scorre dal Tien Shan attraverso la valle di Fergana verso il Lago d'Aral. Gli antichi greci lo chiamavano Iassarte.
+
+RIVER Indus
+names: Indo
+about: Ha dato il nome all'India, e lungo le sue rive crebbe la civiltà della valle dell'Indo. Scorre dal Tibet attraverso il Pakistan fino al Mar Arabico.
+
+RIVER Ganges
+names: Gange
+about: Dall'Himalaya attraversa il nord dell'India fino al Golfo del Bengala, dove insieme al Brahmaputra forma il delta più grande del mondo. È il fiume più sacro dell'induismo.
+
+RIVER Brahmaputra
+names: Brahmaputra
+about: Nasce in Tibet, taglia l'Himalaya in uno dei canyon più profondi della Terra e si unisce al Gange in Bangladesh.
+
+RIVER Godavari
+names: Godavari
+about: È il secondo fiume più lungo dell'India e attraversa l'altopiano del Deccan fino al Golfo del Bengala. A volte è chiamato il Gange del sud.
+
+RIVER Krishna
+names: Krishna
+about: Nasce nei Ghati Occidentali e attraversa il sud dell'India fino al Golfo del Bengala. Nella sua valle c'erano alcune delle più antiche miniere di diamanti del mondo.
+
+RIVER Mekong
+names: Mekong
+about: Dal Tibet attraversa sei paesi e arriva a un grande delta in Vietnam. Vi si pesca più pesce che in qualsiasi altro fiume.
+
+RIVER Salween
+names: Saluen; Salween
+about: Dal Tibet scorre attraverso gole profonde e per un tratto segna il confine tra il Myanmar e la Thailandia, prima di arrivare al Mare delle Andamane.
+
+RIVER Irrawaddy
+names: Irrawaddy
+about: È il fiume principale del Myanmar: scorre da nord a sud, passa per Mandalay e arriva a un delta vicino a Yangon.
+
+RIVER Chao Phraya
+names: Chao Phraya
+about: Attraversa la pianura centrale della Thailandia, la grande risaia del paese, passa per Bangkok e arriva al Golfo di Thailandia.
+
+RIVER Congo
+names: Congo
+about: È il fiume più profondo del mondo, attraversa due volte l'equatore e porta più acqua di qualsiasi altro fiume, a parte il Rio delle Amazzoni.
+
+RIVER Niger
+names: Niger
+about: Nasce in Guinea, vicino all'Atlantico, ma si allontana dal mare e scorre verso nord-est fino al Sahara, prima di girare a sud verso la Nigeria. La sua grande ansa passa vicino a Timbuctù.
+
+RIVER Blue Nile
+names: Nilo Azzurro
+about: Esce dal Lago Tana, in Etiopia, e si unisce al Nilo Bianco a Khartum. Porta la maggior parte dell'acqua e del limo del Nilo.
+
+RIVER Zambezi
+names: Zambesi; Zambezi
+about: Precipita nelle Cascate Vittoria, tra le più grandi del mondo. Sul suo corso le dighe di Kariba e di Cahora Bassa trattengono laghi enormi.
+
+RIVER Orange
+names: Orange
+about: È il fiume più lungo del Sudafrica e scorre verso ovest, dalle montagne del Lesotho all'Atlantico. Nel 1867 vicino alle sue rive furono trovati i diamanti.
+
+RIVER Limpopo
+names: Limpopo
+about: Gira intorno al nord del Sudafrica e arriva all'Oceano Indiano in Mozambico. Rudyard Kipling lo descrisse grande, grigioverde e limaccioso in una delle sue Storie proprio così.
+
+RIVER Okavango
+names: Okavango
+about: Non arriva mai al mare. Finisce nel Kalahari, dove si allarga nel delta dell'Okavango, una grande zona umida piena di animali selvatici.
+
+RIVER Senegal
+names: Senegal
+about: Scorre dagli altopiani della Guinea all'Atlantico, a Saint-Louis, e per gran parte del suo corso segna il confine tra il Senegal e la Mauritania.
+
+RIVER Volta
+names: Volta
+about: La diga di Akosombo, sul suo corso, ha creato il Lago Volta, uno dei laghi artificiali più grandi del mondo. I suoi rami, il Volta Nero, il Volta Bianco e il Volta Rosso, nascono in Burkina Faso.
+
+RIVER Orinoco
+names: Orinoco
+about: Scorre in un grande arco attraverso il Venezuela fino a un largo delta sull'Atlantico. Un canale naturale, il Casiquiare, lo collega al Rio delle Amazzoni.
+
+RIVER Paraná
+names: Paraná
+about: È il secondo fiume più lungo dell'America del Sud: passa per la diga di Itaipú e si unisce all'Uruguay per formare il Río de la Plata.
+
+RIVER Paraguay
+names: Paraguay
+about: Scorre verso sud attraverso il Pantanal, la zona umida tropicale più grande del mondo, e passa per Asunción prima di unirsi al Paraná.
+
+RIVER Uruguay
+names: Uruguay
+about: Segna il confine tra l'Argentina e il Brasile e poi tra l'Argentina e l'Uruguay, prima di arrivare al Río de la Plata.
+
+RIVER Madeira
+names: Madeira
+about: È il più grande affluente del Rio delle Amazzoni. I portoghesi lo chiamarono "fiume del legno" per i tronchi che vi galleggiavano.
+
+RIVER São Francisco
+names: São Francisco
+about: È il fiume più lungo che scorre tutto in Brasile: va verso nord attraverso l'interno arido, prima di girare a est verso l'Atlantico. È detto il fiume dell'unità nazionale.
+
+RIVER Magdalena
+names: Magdalena
+about: È il fiume principale della Colombia e scorre verso nord tra le catene delle Ande fino al Mar dei Caraibi, a Barranquilla. Un tempo i battelli a vapore lo risalivano con merci e passeggeri verso l'interno.
+
+RIVER Rio Grande
+names: Rio Grande
+about: Segna il confine tra gli Stati Uniti e il Messico da El Paso al Golfo del Messico. In Messico si chiama Río Bravo.
+
+RIVER Colorado
+names: Colorado
+about: In milioni di anni ha scavato il Grand Canyon. Dighe come quella di Hoover gli tolgono tanta acqua che raramente arriva al mare.
+
+RIVER Columbia
+names: Columbia
+about: Scorre dalle Montagne Rocciose canadesi al Pacifico. Le sue dighe, come quella di Grand Coulee, producono gran parte dell'elettricità della regione.
+
+RIVER Ohio
+names: Ohio
+about: Comincia a Pittsburgh e si unisce al Mississippi a Cairo, nell'Illinois. Un tempo segnava il confine tra gli Stati liberi e quelli schiavisti.
+
+RIVER Yukon
+names: Yukon
+about: Dalla Columbia Britannica attraversa lo Yukon e l'Alaska fino al Mare di Bering. La corsa all'oro del Klondike, negli anni Novanta dell'Ottocento, si svolse su uno dei suoi affluenti.
+
+RIVER Mackenzie
+names: Mackenzie
+about: È il fiume più lungo del Canada e scorre verso nord dal Grande Lago degli Schiavi al Mar Glaciale Artico. Prende il nome dall'esploratore Alexander Mackenzie, che lo discese nel 1789.
+
+RIVER Murray
+names: Murray
+about: È il fiume più lungo dell'Australia e scorre dalle Alpi australiane al mare, vicino ad Adelaide. Nel XIX secolo i battelli a ruota vi trasportavano la lana.
+
+RIVER Darling
+names: Darling
+about: Attraversa l'arido interno del Nuovo Galles del Sud e si unisce al Murray. Durante le siccità può smettere di scorrere per mesi.
+
+RIVER Gambia
+names: Gambia
+about: Dagli altopiani della Guinea attraversa il Senegal e arriva all'Atlantico a Banjul. Il paese che porta il suo nome è poco più di una striscia di terra lungo il suo basso corso.
+
+RIVER Geba
+names: Geba
+about: In Senegal si chiama Kayanga, e sull'Atlantico si allarga in un grande estuario, con Bissau sulla riva.
+
+RIVER Cacheu
+names: Cacheu
+about: Foreste di mangrovie costeggiano la sua lunga foce, dove entrano le maree. La cittadina di Cacheu, sul fiume, fu uno dei primi insediamenti portoghesi in Africa occidentale e un centro della tratta degli schiavi.
+
+RIVER Moa
+names: Moa
+about: Nasce negli altopiani della Guinea, dove si chiama Makona, e segna alcuni tratti dei confini con la Liberia e la Sierra Leone. Tiwai, un'isola nel fiume, è un rifugio per gli ippopotami pigmei e per molte specie di scimmie.
+
+RIVER Rokel
+names: Rokel
+about: È il fiume più grande della Sierra Leone. La sua foce, a Freetown, è uno dei porti naturali più grandi del mondo, e sull'isola di Bunce i prigionieri venivano venduti alle navi degli schiavi.
+
+RIVER Cavalla
+names: Cavalla
+about: È il fiume più lungo della Liberia e segna gran parte del confine con la Costa d'Avorio. Prende il nome da un tipo di sgombro che si trova alla sua foce.
+
+RIVER Comoé
+names: Comoé
+about: Dal Burkina Faso scorre verso sud attraverso tutta la Costa d'Avorio fino al Golfo di Guinea. Il parco nazionale intorno al fiume è una delle aree protette più grandi dell'Africa occidentale.
+
+RIVER Oti
+names: Oti
+about: Nasce in Benin, dove si chiama Pendjari, e si getta nel Lago Volta. Nel parco lungo il suo alto corso vivono elefanti e alcuni degli ultimi leoni dell'Africa occidentale.
+
+RIVER Mono
+names: Mono
+about: Scorre verso sud attraverso il Togo e poi lungo il confine con il Benin. I due paesi vi hanno costruito insieme una diga, che dà elettricità a entrambi.
+
+RIVER Chari
+names: Chari; Sciari
+about: Porta la maggior parte dell'acqua che arriva ancora al Lago Ciad. Sulla sua riva si trova N'Djamena, la capitale del Ciad.
+
+RIVER Ubangi
+names: Ubangi
+about: È il fiume più grande che si unisce al Congo da nord. Passa per Bangui e segna il confine della RD del Congo con i due paesi sull'altra riva.
+
+RIVER Sangha
+names: Sangha
+about: Scorre attraverso la foresta pluviale fino al Congo. Nei parchi lungo il fiume, che insieme sono patrimonio dell'umanità, vivono elefanti di foresta, gorilla e scimpanzé.
+
+RIVER Ogooué
+names: Ogooué
+about: È il fiume principale del Gabon e raccoglie le acque di quasi tutto il paese. Nel 1913 Albert Schweitzer costruì il suo ospedale sulla riva, a Lambaréné.
+
+RIVER Benito
+names: Benito
+about: Nasce in Gabon e attraversa la terraferma della Guinea Equatoriale da est a ovest. La gente del posto lo chiama Mbini.
+
+RIVER Kagera
+names: Kagera
+about: Si getta nel Lago Vittoria e porta l'acqua della sorgente più lontana del Nilo. Per gran parte del suo corso segna il confine tra il Ruanda e la Tanzania.
+
+RIVER Rusizi
+names: Rusizi
+about: Porta l'acqua dal Lago Kivu giù al Lago Tanganica, lungo il confine della RD del Congo con il Ruanda e il Burundi. Le dighe sul suo ripido alto corso danno elettricità a tutti e tre.
+
+RIVER Sobat
+names: Sobat
+about: Comincia al confine con l'Etiopia, dove il Baro scende dagli altopiani. Quando è in piena porta il fango chiaro che ha dato il nome al Nilo Bianco.
+
+RIVER Bahr el Ghazal
+names: Bahr el Ghazal
+about: Il suo nome arabo significa "mare delle gazzelle". Attraversa il Sudd, una delle paludi più grandi del mondo, e si getta nel Nilo Bianco.
+
+RIVER Jubba
+names: Giuba; Jubba
+about: Scorre dagli altopiani dell'Etiopia all'Oceano Indiano, vicino a Chisimaio. Le terre più fertili della Somalia si trovano tra questo fiume e lo Uebi Scebeli.
+
+RIVER Shire
+names: Shire
+about: Porta l'acqua del Lago Malawi allo Zambesi. David Livingstone lo risalì nel 1859, e lungo le sue rive, nel parco nazionale di Liwonde, vivono molti ippopotami.
+
+RIVER Caledon
+names: Caledon
+about: Segna gran parte del confine tra il Lesotho e il Sudafrica e si unisce all'Orange. Sulla sua riva si trova Maseru, la capitale del Lesotho.
+
+RIVER Komati
+names: Komati
+about: Attraversa l'Eswatini e arriva all'Oceano Indiano a nord di Maputo. Il suo nome viene dalla parola swazi per "mucca", perché ha sempre acqua come una mucca ha sempre latte.
+
+RIVER Mangoky
+names: Mangoky
+about: Scorre dagli altopiani centrali del Madagascar verso ovest, fino a un largo delta sul Canale del Mozambico. Da quando le foreste intorno sono state tagliate, porta tanta terra che il suo letto si è riempito di banchi di sabbia.
+
+RIVER Moselle
+names: Mosella
+about: Dai Vosgi passa per Metz e Treviri e si getta nel Reno a Coblenza, tra ripidi pendii coperti di vigneti. Nel 1985, a bordo di una nave sul fiume, fu firmato l'Accordo di Schengen, che ha aperto molti confini in Europa.
+
+RIVER Meuse
+names: Mosa
+about: Dalla Francia passa per Liegi e Maastricht e arriva al delta che ha in comune con il Reno. Sulle sue rive si trova Verdun, dove si combatté una delle battaglie più lunghe della prima guerra mondiale.
+
+RIVER Daugava
+names: Daugava; Dvina Occidentale
+about: Dalla Russia attraversa la Bielorussia e la Lettonia e arriva al Mar Baltico a Riga. I vichinghi lo risalivano a remi nel loro viaggio verso il Mar Nero.
+
+RIVER Neman
+names: Neman; Nemunas; Niemen
+about: È il fiume più grande della Lituania: passa per Kaunas e arriva alla Laguna dei Curi. Nel giugno del 1812 Napoleone lo attraversò con il suo esercito per invadere la Russia.
+
+RIVER Prut
+names: Prut
+about: Scorre dai Carpazi, in Ucraina, al Danubio. Lungo il suo corso passa il confine tra la Romania e la Moldavia.
+
+RIVER Vardar
+names: Vardar
+about: È il fiume più lungo della Macedonia del Nord e passa per Skopje, dove lo attraversa un antico ponte di pietra. In Grecia si chiama Axios e arriva al Mar Egeo vicino a Salonicco.
+
+RIVER Drin
+names: Drin
+about: I suoi due rami si incontrano in Albania: il Drin Bianco, che viene dal Kosovo, e il Drin Nero, che esce dal Lago di Ocrida. Le sue dighe producono la maggior parte dell'elettricità dell'Albania.
+
+RIVER Aras
+names: Aras
+about: Nasce in Turchia, e per gran parte del suo corso è il confine della Turchia e dell'Iran con l'Armenia e l'Azerbaigian. Nell'antichità si chiamava Arasse.
+
+RIVER Selenga
+names: Selenga
+about: Scorre dalla Mongolia al Lago Bajkal, dove forma un largo delta. Porta al lago circa metà di tutta l'acqua che gli arriva dai fiumi.
+
+RIVER Kolyma
+names: Kolyma
+about: Attraversa l'estremo nord-est della Siberia ed è gelato per circa otto mesi all'anno. Sotto Stalin centinaia di migliaia di prigionieri furono mandati nei campi e nelle miniere d'oro della sua regione.
+
+RIVER Yalu
+names: Yalu
+about: Segna il confine tra la Cina e la Corea del Nord. Quando nel 1950 i soldati americani gli si avvicinarono, la Cina entrò nella guerra di Corea.
+
+RIVER Ghaghara
+names: Ghaghara
+about: Dal Tibet attraversa l'Himalaya e porta al Gange più acqua di qualsiasi altro fiume. In Nepal si chiama Karnali ed è il fiume più lungo del paese.
+
+RIVER Gandaki
+names: Gandaki
+about: Taglia l'Himalaya tra il Dhaulagiri e l'Annapurna in una delle gole più profonde del mondo. Gli indù venerano i fossili neri del suo letto come segni del dio Visnù.
+
+RIVER Manas
+names: Manas
+about: È il fiume più grande del Bhutan e scorre dall'Himalaya al Brahmaputra. Nei parchi nazionali ai due lati del confine vivono tigri, elefanti e rinoceronti.
+
+RIVER Sankosh
+names: Sankosh
+about: I suoi due rami superiori, il Fiume Madre e il Fiume Padre, si incontrano sotto la grande fortezza-monastero di Punakha, l'antica capitale del Bhutan. Da lì scorre fino al Brahmaputra.
+
+RIVER Nelson
+names: Nelson
+about: Porta l'acqua del Lago Winnipeg alla Baia di Hudson. Le sue dighe producono la maggior parte dell'elettricità del Manitoba.
+
+RIVER Lempa
+names: Lempa
+about: Il fiume più lungo di El Salvador nasce in Guatemala e attraversa un angolo dell'Honduras. Le sue dighe producono gran parte dell'elettricità di El Salvador.
+
+RIVER Napo
+names: Napo
+about: Scorre dai vulcani dell'Ecuador al Rio delle Amazzoni. Francisco de Orellana lo discese tra il 1541 e il 1542, nel primo viaggio di europei lungo tutto il Rio delle Amazzoni.
+
+RIVER Essequibo
+names: Essequibo
+about: È il fiume più lungo della Guyana, con molte rapide e cascate. Il Venezuela rivendica tutta la terra a ovest del fiume, circa due terzi del paese.
+
+RIVER Courantyne
+names: Corentyne; Courantyne
+about: Segna il confine tra la Guyana e il Suriname. I due paesi non sono d'accordo su quale dei suoi rami superiori sia il confine, e così entrambi rivendicano la terra che sta in mezzo.
+
+RIVER Maroni
+names: Maroni
+about: Segna il confine tra il Suriname e la Guyana francese. Lungo le sue rive ci sono i villaggi dei maroon, i discendenti di persone fuggite dalla schiavitù.
+
+RIVER Tocantins
+names: Tocantins
+about: Scorre verso nord attraverso il Brasile fino al mare, accanto alla foce del Rio delle Amazzoni. Il suo nome significa "becco di tucano", e la sua diga di Tucuruí è una delle centrali elettriche più grandi del mondo.
+
+RIVER Pilcomayo
+names: Pilcomayo
+about: Scorre dalle Ande all'arida pianura del Chaco. Lì porta tanto fango che ostruisce il proprio letto e si perde in paludi lungo il confine tra l'Argentina e il Paraguay.
+
+LAKE Lake Victoria
+names: Lago Vittoria
+about: È il lago più grande dell'Africa e il lago tropicale più grande del mondo. Da qui, a Jinja, esce il Nilo Bianco.
+
+LAKE Lake Tanganyika
+names: Lago Tanganica
+about: È il lago d'acqua dolce più lungo del mondo e il secondo più profondo, e riempie una parte della Rift Valley. Centinaia di specie di pesci vivono solo qui.
+
+LAKE Lake Malawi
+names: Lago Malawi; Lago Niassa
+about: Vi vivono più specie di pesci che in qualsiasi altro lago del mondo, quasi tutte ciclidi dai colori vivaci. Livingstone lo chiamò il lago delle stelle.
+
+LAKE Lake Chad
+names: Lago Ciad
+about: La mappa lo mostra com'era negli anni Sessanta. Da allora le siccità e l'acqua presa dai suoi fiumi ne hanno trasformato gran parte in palude.
+
+LAKE Lake Turkana
+names: Lago Turkana; Lago Rodolfo
+about: È il lago in un deserto più grande del mondo, detto il Mare di Giada per il suo colore. Sulle sue rive sono stati trovati fossili dei primi uomini.
+
+LAKE Lake Albert
+names: Lago Alberto
+about: Si trova nel ramo occidentale della Rift Valley, e il Nilo ne attraversa l'estremità settentrionale.
+
+LAKE Lake Tana
+names: Lago Tana
+about: È il lago più grande dell'Etiopia e la sorgente del Nilo Azzurro. Sulle sue isole ci sono antichi monasteri.
+
+LAKE Lake Kivu
+names: Lago Kivu
+about: Si trova nella Rift Valley, tra i vulcani, e nelle sue acque profonde sono disciolte enormi quantità di metano.
+
+LAKE Lake Volta
+names: Lago Volta
+about: Per superficie è uno dei laghi artificiali più grandi del mondo. Si è formato negli anni Sessanta dietro la diga di Akosombo.
+
+LAKE Lake Kariba
+names: Lago Kariba
+about: Si è formato alla fine degli anni Cinquanta dietro una diga sullo Zambesi e contiene più acqua di qualsiasi altro lago artificiale.
+
+LAKE Lake Nasser
+names: Lago Nasser
+about: Si è formato negli anni Sessanta dietro la diga di Assuan, e i templi di Abu Simbel furono spostati più in alto per salvarli dalle sue acque.
+
+LAKE Lake Baikal
+names: Lago Bajkal; Lago Baikal
+about: È il lago più profondo e più antico del mondo e contiene circa un quinto di tutta l'acqua dolce sulla superficie della Terra. La foca del Bajkal vive solo qui.
+
+LAKE Lake Ladoga
+names: Lago Ladoga
+about: È il lago più grande d'Europa. Durante l'assedio di Leningrado, una strada sul suo ghiaccio portava i viveri in città.
+
+LAKE Lake Onega
+names: Lago Onega
+about: È il secondo lago più grande d'Europa, e su una delle sue isole ci sono le chiese di legno di Kizhi.
+
+LAKE Lake Balkhash
+names: Lago Balkhash
+about: Uno stretto lo divide in due: la metà occidentale ha acqua dolce, quella orientale è salata.
+
+LAKE Issyk-Kul
+names: Issyk-Kul
+about: Lago grande e profondo del Tien Shan, non gela mai nonostante gli inverni freddi, perché la sua acqua è leggermente salata.
+
+LAKE Aral Sea
+names: Lago d'Aral; Mare d'Aral
+about: Un tempo era il quarto lago più grande del mondo, ma si è in gran parte prosciugato da quando i fiumi che lo alimentavano sono stati deviati verso i campi di cotone.
+
+LAKE Lake Van
+names: Lago di Van
+about: È il lago più grande della Turchia, tanto salato che ci vive una sola specie di pesce. Sulla sua isola di Akdamar c'è una chiesa armena del X secolo.
+
+LAKE Lake Urmia
+names: Lago di Urmia
+about: Un tempo era uno dei laghi salati più grandi del mondo, ma le siccità e le dighe lo hanno ridotto di molto.
+
+LAKE Dead Sea
+names: Mar Morto
+about: Le sue rive sono la terra più bassa del pianeta, e la sua acqua è tanto salata che si galleggia senza fatica. Il suo livello scende ogni anno.
+
+LAKE Lake Superior
+names: Lago Superiore
+about: È il più grande dei Grandi Laghi e, per superficie, il lago d'acqua dolce più grande del mondo.
+
+LAKE Lake Michigan
+names: Lago Michigan
+about: È l'unico dei Grandi Laghi che si trova tutto negli Stati Uniti, con Chicago sulla riva.
+
+LAKE Lake Huron
+names: Lago Huron
+about: È il Grande Lago con le rive più lunghe, e ha migliaia di isole, tra cui Manitoulin, la più grande isola in un lago del mondo.
+
+LAKE Lake Erie
+names: Lago Erie
+about: È il meno profondo dei Grandi Laghi, e le sue acque precipitano dalle Cascate del Niagara nel Lago Ontario.
+
+LAKE Lake Ontario
+names: Lago Ontario
+about: È il più piccolo dei Grandi Laghi, e ne esce il fiume San Lorenzo. Sulla sua riva si trova Toronto.
+
+LAKE Lake Winnipeg
+names: Lago Winnipeg
+about: Grande lago delle praterie, scarica le sue acque verso nord, lungo il fiume Nelson, nella Baia di Hudson.
+
+LAKE Great Bear Lake
+names: Grande Lago degli Orsi; Gran Lago degli Orsi; Lago dell'Orso
+about: È il lago più grande che si trova tutto in Canada. Sta sul Circolo polare artico ed è gelato per la maggior parte dell'anno.
+
+LAKE Great Slave Lake
+names: Grande Lago degli Schiavi; Gran Lago degli Schiavi
+about: È il lago più profondo dell'America del Nord, e da qui nasce il fiume Mackenzie. Sulla sua riva si trova Yellowknife.
+
+LAKE Great Salt Lake
+names: Gran Lago Salato; Grande Lago Salato
+about: È il lago salato più grande dell'emisfero occidentale, quel che resta di un lago molto più grande dell'era glaciale. Lì vicino si trova Salt Lake City.
+
+LAKE Lake Nicaragua
+names: Lago Nicaragua
+about: È il lago più grande dell'America centrale. Ha isole con vulcani, e gli squali vi arrivano dal Mar dei Caraibi risalendo un fiume.
+
+LAKE Lake Titicaca
+names: Lago Titicaca
+about: È il lago più grande dell'America del Sud e uno dei laghi navigabili più alti del mondo. Il popolo degli uros vive su isole galleggianti fatte di canne.
+
+LAKE Lake Geneva
+names: Lago di Ginevra; Lago Lemano
+about: Lago a forma di mezzaluna sul Rodano, tra le Alpi e il Giura. Sulle sue rive si trovano Ginevra e Losanna, e su una roccia nell'acqua sorge il Castello di Chillon.
+
+LAKE Lake Constance
+names: Lago di Costanza
+about: Lo attraversa il Reno, e i tre paesi sulle sue rive non si sono mai messi d'accordo su un confine nelle sue acque.
+
+LAKE Lake Garda
+names: Lago di Garda; Benaco
+about: È il lago più grande d'Italia, tra le Alpi e la Pianura Padana.
+
+LAKE Lake Balaton
+names: Lago Balaton
+about: È il lago più grande dell'Europa centrale, poco profondo e caldo d'estate, e gli ungheresi lo chiamano il loro mare.
+
+LAKE Lake Skadar
+names: Lago di Scutari
+about: È il lago più grande dei Balcani, ed è una riserva per i pellicani e altri uccelli.
+
+LAKE Vänern
+names: Vänern
+about: È il lago più grande della Svezia e il terzo d'Europa. Il Canale di Göta lo collega al Mar Baltico.
+
+LAKE Vättern
+names: Vättern
+about: È il secondo lago più grande della Svezia, noto per le sue acque limpide e fredde. Lo attraversa il Canale di Göta.
+
+LAKE Saimaa
+names: Saimaa
+about: È il lago più grande della Finlandia, un labirinto di isole e canali. La foca dagli anelli del Saimaa vive solo qui.
+
+LAKE Lake Peipus
+names: Lago Peipus; Lago dei Ciudi
+about: Nel 1242, in una battaglia sul suo ghiaccio, Aleksandr Nevskij sconfisse i cavalieri teutonici. Oggi lo attraversa il confine tra l'Estonia e la Russia.
+
+LAKE Lake Eyre
+names: Lago Eyre
+about: È il punto più basso dell'Australia. Di solito è una distesa di sale asciutta, e si riempie d'acqua solo dopo rare e forti piogge.
+
+LAKE Lake Taupo
+names: Lago Taupo
+about: È il lago più grande della Nuova Zelanda e riempie il cratere di un vulcano la cui eruzione, circa 1.800 anni fa, fu una delle più violente degli ultimi cinquemila anni.
+
+LAKE Lake Toba
+names: Lago Toba
+about: Riempie il cratere di un supervulcano che eruttò circa 74.000 anni fa, una delle eruzioni più grandi degli ultimi milioni di anni. Samosir, un'isola nel lago, è grande quasi come Singapore.
+
+LAKE Tonlé Sap
+names: Tonlé Sap
+about: Nella stagione delle piogge il Mekong si alza e respinge l'acqua su per il suo fiume, e il lago diventa molte volte più grande. Lungo le rive ci sono villaggi di palafitte e di barche.
+
+LAKE Qinghai Lake
+names: Lago Qinghai
+about: È il lago più grande della Cina, si trova in alto sull'altopiano del Tibet ed è leggermente salato.
+
+LAKE Lake Khanka
+names: Lago Khanka; Lago Chanka
+about: Grande lago poco profondo dell'Estremo Oriente, lo attraversa il confine tra la Russia e la Cina. Le sue paludi sono un rifugio per le gru e altri uccelli.
+
+LAKE Lake Sevan
+names: Lago Sevan
+about: È il lago più grande del Caucaso, a circa 1.900 metri sul mare. L'antico monastero di Sevanavank stava su un'isola, finché in epoca sovietica fu presa tanta acqua che il lago si abbassò di circa 20 metri.
+
+LAKE Lake Chilwa
+names: Lago Chilwa
+about: Il secondo lago più grande del Malawi è poco profondo e non ha sbocchi. In anni molto secchi, come il 1968, si è prosciugato del tutto.
+
+LAKE Curonian Lagoon
+names: Laguna dei Curi
+about: La separa dal Mar Baltico una lingua di dune di sabbia lunga quasi 100 chilometri. Il confine tra la Lituania e la Russia attraversa tutte e due.
+
+LAKE Gatun Lake
+names: Lago Gatún
+about: Si formò quando un fiume fu sbarrato per il Canale di Panama, e le navi lo attraversano per 33 chilometri del loro viaggio tra gli oceani. Quando fu creato, era il lago artificiale più grande del mondo.
+
+LAKE Lake Ilopango
+names: Lago Ilopango
+about: Riempie il cratere di un vulcano accanto a San Salvador. Nel V secolo un'enorme eruzione distrusse le città maya nei dintorni.
+
+LAKE Lagoon Mirim
+names: Laguna Mirim; Laguna Merín
+about: Grande laguna dietro la costa sabbiosa dell'Atlantico, la attraversa il confine tra il Brasile e l'Uruguay. A nord un canale la unisce alla Lagoa dos Patos, ancora più grande.
+
+SEA Mediterranean Sea
+names: Mar Mediterraneo; Mediterraneo
+about: Il suo nome significa "mare in mezzo alle terre". Comunica con l'Atlantico solo attraverso lo stretto di Gibilterra, e intorno alle sue rive crebbero le civiltà dell'Egitto, della Grecia e di Roma.
+
+SEA Black Sea
+names: Mar Nero
+about: Sotto i 150 metri circa la sua acqua non contiene ossigeno, e così conserva gli antichi relitti. Il Bosforo lo collega al Mediterraneo.
+
+SEA Caspian Sea
+names: Mar Caspio
+about: È il lago più grande del mondo, ma si chiama mare perché la sua acqua è salata. Se ne ricavano petrolio e il caviale degli storioni.
+
+SEA Red Sea
+names: Mar Rosso
+about: È uno dei mari più salati del mondo, un oceano giovane che cresce mentre l'Africa e l'Arabia si allontanano. Il Canale di Suez lo collega al Mediterraneo.
+
+SEA Baltic Sea
+names: Mar Baltico
+about: Mare giovane, nato dopo l'era glaciale, ha l'acqua appena salata. Lungo le sue coste commerciava la Lega anseatica.
+
+SEA North Sea
+names: Mare del Nord
+about: Poco profondo e tempestoso, si trova tra la Gran Bretagna e il continente europeo. I giacimenti di petrolio e di gas sotto il suo fondale hanno arricchito la Norvegia.
+
+SEA Norwegian Sea
+names: Mare di Norvegia; Mar di Norvegia; Mare Norvegese
+about: Lo attraversa l'acqua calda della Corrente del Golfo, che tiene libera dai ghiacci la costa della Norvegia. Dalle sue acque si alzano le isole Lofoten.
+
+SEA Barents Sea
+names: Mare di Barents
+about: Fa parte del Mar Glaciale Artico e prende il nome dall'esploratore olandese Willem Barentsz. Grazie alle correnti calde il suo porto di Murmansk resta libero dai ghiacci tutto l'anno.
+
+SEA Adriatic Sea
+names: Mar Adriatico; Mare Adriatico
+about: È il lungo braccio del Mediterraneo tra l'Italia e i Balcani. Alla sua estremità settentrionale, sulle isole di una laguna, fu costruita Venezia.
+
+SEA Aegean Sea
+names: Mar Egeo
+about: È punteggiato di isole greche, dove crebbero la civiltà minoica e quella greca. Il suo nome viene forse da Egeo, un leggendario re di Atene.
+
+SEA Ionian Sea
+names: Mar Ionio
+about: Si trova tra la Grecia e l'Italia meridionale, e nel suo punto più profondo è il più profondo di tutto il Mediterraneo.
+
+SEA Tyrrhenian Sea
+names: Mar Tirreno
+about: Si trova tra la costa occidentale dell'Italia e le isole di Corsica, Sardegna e Sicilia. Tra le sue isole vulcaniche c'è Stromboli, che erutta quasi senza sosta.
+
+SEA Irish Sea
+names: Mare d'Irlanda
+about: Si trova tra l'Irlanda e la Gran Bretagna, con l'Isola di Man nel mezzo. Lo attraversano i traghetti tra Dublino e Holyhead.
+
+SEA Bay of Biscay
+names: Golfo di Biscaglia; Baia di Biscaglia; Golfo di Guascogna
+about: Noto per le sue tempeste e le sue onde alte, si trova tra la costa occidentale della Francia e quella settentrionale della Spagna.
+
+SEA English Channel
+names: Canale della Manica; La Manica
+about: È una delle rotte marittime più trafficate del mondo e separa l'Inghilterra dalla Francia. Dal 1994 un tunnel sotto il fondale unisce i due paesi.
+
+SEA Gulf of Bothnia
+names: Golfo di Botnia
+about: È il braccio settentrionale del Mar Baltico, tra la Svezia e la Finlandia. La sua acqua è quasi dolce, e la parte più a nord gela ogni inverno.
+
+SEA Sea of Azov
+names: Mar d'Azov
+about: È il mare meno profondo del mondo, collegato al Mar Nero dallo stretto di Kerch.
+
+SEA Persian Gulf
+names: Golfo Persico; Golfo Arabico
+about: Intorno alle sue acque si trovano alcuni dei giacimenti di petrolio e di gas più grandi del mondo. Lo stretto di Hormuz lo unisce all'oceano.
+
+SEA Gulf of Oman
+names: Golfo di Oman; Golfo dell'Oman
+about: Collega lo stretto di Hormuz al Mar Arabico, e di qui passa sulle petroliere gran parte del petrolio del mondo.
+
+SEA Gulf of Aden
+names: Golfo di Aden
+about: Collega il Mar Rosso al Mar Arabico ed è una delle rotte più trafficate del mondo. Negli anni Duemila lo infestavano i pirati.
+
+SEA Arabian Sea
+names: Mar Arabico; Mare Arabico
+about: È la parte dell'Oceano Indiano tra l'Arabia e l'India. Per secoli i venti dei monsoni vi spinsero le navi dei mercanti.
+
+SEA Bay of Bengal
+names: Golfo del Bengala; Baia del Bengala
+about: È la baia più grande del mondo e riceve le acque del Gange e del Brahmaputra. Qui si formano potenti cicloni.
+
+SEA Andaman Sea
+names: Mare delle Andamane
+about: Si trova a est delle isole Andamane e Nicobare, e nel 2004 lo tsunami ne colpì le coste.
+
+SEA Gulf of Thailand
+names: Golfo di Thailandia; Golfo del Siam
+about: È un braccio caldo e poco profondo del Mar Cinese Meridionale, ricco di pesce e di gas naturale.
+
+SEA South China Sea
+names: Mar Cinese Meridionale
+about: È una delle rotte più trafficate del mondo, e molte delle sue piccole isole e barriere sono rivendicate da diversi paesi.
+
+SEA East China Sea
+names: Mar Cinese Orientale
+about: Il Fiume Azzurro vi sfocia vicino a Shanghai, e alcune delle sue piccole isole sono rivendicate da più di un paese.
+
+SEA Yellow Sea
+names: Mar Giallo
+about: Prende il nome dal limo giallo che vi portano i fiumi. Le sue maree scoprono vaste distese di fango, dove gli uccelli migratori si fermano a mangiare.
+
+SEA Sea of Japan
+names: Mar del Giappone
+about: Si trova tra il Giappone e il continente asiatico. La Corea lo chiama Mare dell'Est.
+
+SEA Sea of Okhotsk
+names: Mare di Ochotsk; Mare di Okhotsk
+about: Per gran parte dell'inverno lo copre il ghiaccio, ed è il mare più a sud dell'emisfero settentrionale che gela.
+
+SEA Philippine Sea
+names: Mar delle Filippine
+about: Ha alcune delle fosse più profonde dell'oceano. Nel 1944 vi si combatté una grande battaglia navale.
+
+SEA Java Sea
+names: Mar di Giava
+about: Mare poco profondo tra Giava e il Borneo, fu una delle rotte principali del commercio delle spezie.
+
+SEA Celebes Sea
+names: Mar di Celebes
+about: Mare profondo tra Mindanao, il Borneo e Sulawesi, è ricco di barriere coralline.
+
+SEA Banda Sea
+names: Mar di Banda
+about: Un tempo la noce moscata cresceva solo sulle piccole isole Banda, in questo mare, e gli olandesi combatterono per controllarle.
+
+SEA Arafura Sea
+names: Mar degli Arafura
+about: È un mare poco profondo tra l'Australia e la Nuova Guinea. Durante l'era glaciale era terra asciutta, che le univa.
+
+SEA Coral Sea
+names: Mar dei Coralli
+about: Lungo il suo margine occidentale si trova la Grande Barriera Corallina, la più grande del mondo. Nel 1942 vi si combatté la prima battaglia tra portaerei.
+
+SEA Tasman Sea
+names: Mar di Tasman; Mare di Tasmania
+about: Si trova tra l'Australia e la Nuova Zelanda e prende il nome dall'esploratore olandese Abel Tasman.
+
+SEA Gulf of Carpentaria
+names: Golfo di Carpentaria
+about: Golfo grande e poco profondo nel nord dell'Australia, è noto per le sue lunghe nuvole a rullo, chiamate morning glory.
+
+SEA Caribbean Sea
+names: Mar dei Caraibi; Mar Caraibico; Mare dei Caraibi; Caraibi
+about: Prende il nome dal popolo dei caribi. Qui passavano le flotte spagnole cariche di tesori e i pirati che davano loro la caccia. Quasi ogni estate lo attraversano gli uragani.
+
+SEA Gulf of Mexico
+names: Golfo del Messico
+about: Vi sfocia il Mississippi, e da sotto il suo fondale viene gran parte del petrolio degli Stati Uniti. Gli uragani colpiscono spesso le sue coste.
+
+SEA Gulf of California
+names: Golfo di California; Mare di Cortés
+about: È un mare lungo e stretto tra la Bassa California e il resto del Messico. Jacques Cousteau lo chiamò l'acquario del mondo.
+
+SEA Hudson Bay
+names: Baia di Hudson
+about: Baia enorme e poco profonda nel nord del Canada, è gelata per metà dell'anno. Intorno alle sue coste commerciava in pellicce la Compagnia della Baia di Hudson, fondata nel 1670.
+
+SEA Labrador Sea
+names: Mare del Labrador
+about: Si trova tra il Labrador e la Groenlandia, e gli iceberg lo attraversano alla deriva verso sud.
+
+SEA Baffin Bay
+names: Baia di Baffin
+about: Si trova tra la Groenlandia e l'Isola di Baffin ed è coperta di ghiaccio per la maggior parte dell'anno. Gli esploratori vi cercarono il Passaggio a nord-ovest.
+
+SEA Gulf of Alaska
+names: Golfo dell'Alaska; Golfo di Alaska
+about: Vi scendono i ghiacciai dalle alte montagne lungo la costa, e le sue acque sono ricche di salmoni e di balene.
+
+SEA Gulf of Guinea
+names: Golfo di Guinea
+about: Qui si incrociano l'equatore e il meridiano zero. Da sotto le sue acque viene gran parte del petrolio dell'Africa.
+
+SEA Mozambique Channel
+names: Canale del Mozambico
+about: Separa il Madagascar dal continente africano, e alla sua estremità settentrionale si trovano le Comore.
+
+SEA Levantine Sea
+names: Mare di Levante
+about: È la parte più orientale del Mediterraneo, intorno a Cipro. Dalle sue coste salpavano i mercanti fenici, e dal 2009 sotto il suo fondale sono stati trovati grandi giacimenti di gas.
+
+SEA Gulf of Riga
+names: Golfo di Riga
+about: È un braccio del Mar Baltico tra la Lettonia e l'Estonia, quasi chiuso dall'isola di Saaremaa. Negli inverni freddi lo copre il ghiaccio.
+
+SEA Greenland Sea
+names: Mare di Groenlandia
+about: Qui l'acqua fredda e pesante scende sul fondo dell'oceano, e questo aiuta a muovere le correnti di tutto l'Atlantico. Il ghiaccio dell'Artico lo attraversa alla deriva verso sud, lungo la costa della Groenlandia.
+
+SEA Gulf of Bahrain
+names: Golfo del Bahrein
+about: È un braccio del Golfo Persico tra l'Arabia Saudita e il Qatar, e nelle sue acque si trovano le isole del Bahrein. Dal 1986 una strada sul mare unisce il Bahrein alla terraferma.
+
+SEA Laccadive Sea
+names: Mare delle Laccadive
+about: Mare caldo tra l'India, lo Sri Lanka e le Maldive, è ricco di pesci e di coralli. Prende il nome dalle isole Laccadive, che appartengono all'India.
+
+SEA Palk Strait
+names: Stretto di Palk
+about: Separa l'India dallo Sri Lanka ed è troppo poco profondo per le grandi navi. Nel Ramayana un esercito di scimmie costruì la catena di banchi di sabbia alla sua estremità meridionale, perché Rama potesse passare.
+
+SEA Singapore Strait
+names: Stretto di Singapore
+about: È una delle vie d'acqua più trafficate del mondo. Vi passa la maggior parte delle navi tra l'Oceano Indiano e l'Asia orientale, e così Singapore è diventata uno dei porti più grandi della Terra.
+
+SEA Taiwan Strait
+names: Stretto di Taiwan; Stretto di Formosa
+about: Separa Taiwan dal continente cinese, e nel punto più stretto è largo circa 130 chilometri. Nell'era glaciale era terra asciutta.
+
+SEA Timor Sea
+names: Mar di Timor
+about: È un mare poco profondo tra Timor e l'Australia, con giacimenti di petrolio e di gas sotto il fondale. Forse i primi abitanti dell'Australia lo attraversarono in barca più di 50.000 anni fa.
+
+SEA Great Australian Bight
+names: Grande Baia Australiana
+about: Qui l'arida pianura di Nullarbor finisce in una lunga linea di scogliere a picco. D'inverno le balene franche australi vengono nella baia a partorire.
+
+SEA Shark Bay
+names: Baia degli Squali
+about: Le sue stromatoliti, cumuli di roccia costruiti da microbi, somigliano alle tracce di vita più antiche della Terra. Migliaia di dugonghi brucano le sue praterie di piante marine, e i delfini selvatici vengono fino alla spiaggia di Monkey Mia.
+
+SEA Bering Sea
+names: Mare di Bering
+about: Si trova tra la Siberia e l'Alaska, e nell'era glaciale l'uomo arrivò a piedi in America su terre che oggi stanno sotto la sua parte settentrionale. Prende il nome da Vitus Bering, che lo esplorò per la Russia nel 1728.
+
+SEA Laptev Sea
+names: Mare di Laptev
+about: Fa parte del Mar Glaciale Artico, a nord della Siberia, ed è gelato per la maggior parte dell'anno. Qui si forma gran parte del ghiaccio che va alla deriva nell'Artico.
+
+SEA Straits of Florida
+names: Stretto di Florida; Stretto della Florida
+about: Qui, tra la Florida, Cuba e le Bahamas, comincia la Corrente del Golfo. Molti cubani lo hanno attraversato su piccole barche e zattere per raggiungere gli Stati Uniti.
+
+SEA Gulf of Honduras
+names: Golfo dell'Honduras
+about: È un braccio del Mar dei Caraibi. Lungo la costa del Belize si trova una parte della seconda barriera corallina più grande del mondo.
+
+SEA Gulf of Fonseca
+names: Golfo di Fonseca
+about: Le sue acque sono divise tra El Salvador, Honduras e Nicaragua, e per l'Honduras sono l'unica via per il Pacifico. Nel 1835 il vulcano Cosigüina, lì accanto, ebbe una delle eruzioni più grandi dell'America centrale.
+
+SEA Río de la Plata
+names: Río de la Plata
+about: È la larga foce del Paraná e dell'Uruguay, con Buenos Aires e Montevideo sulle sue rive. Il suo nome significa "fiume d'argento", per le ricchezze che gli spagnoli speravano di trovare più a monte.
+
+MOUNTAINS Alps
+names: Alpi
+about: Sono le montagne più alte dell'Europa occidentale, con il Monte Bianco in cima. Annibale le attraversò con gli elefanti nel 218 a.C.
+
+MOUNTAINS Andes
+names: Ande
+about: Sono la catena montuosa più lunga del mondo e corrono lungo tutto l'ovest dell'America del Sud. La loro cima più alta, l'Aconcagua, è la montagna più alta fuori dall'Asia.
+
+MOUNTAINS Rocky Mountains
+names: Montagne Rocciose
+about: Si estendono dal nord del Canada al Nuovo Messico e formano lo spartiacque del continente, da cui i fiumi vanno verso il Pacifico oppure verso l'Atlantico.
+
+MOUNTAINS Himalayas
+names: Himalaya
+about: È la catena di montagne più alta del mondo, con l'Everest in cima. Cresce ancora, mentre l'India spinge contro l'Asia.
+
+MOUNTAINS Karakoram
+names: Karakorum
+about: Qui si trovano il K2, la seconda montagna più alta del mondo, e alcuni dei ghiacciai più lunghi fuori dalle regioni polari.
+
+MOUNTAINS Hindu Kush
+names: Hindu Kush
+about: Alessandro Magno lo attraversò nel suo viaggio verso l'India. La sua cima più alta, il Tirich Mir, si trova in Pakistan.
+
+MOUNTAINS Tian Shan
+names: Tien Shan
+about: Il suo nome significa "Monti Celesti". Attraversa l'Asia centrale, e ai suoi piedi passava la Via della Seta.
+
+MOUNTAINS Kunlun Mountains
+names: Monti Kunlun
+about: Sono una delle catene più lunghe dell'Asia e formano il margine settentrionale dell'altopiano del Tibet.
+
+MOUNTAINS Altai Mountains
+names: Monti Altai; Altaj
+about: Vi si incontrano quattro paesi, e molti studiosi li considerano la terra d'origine dei popoli turchi.
+
+MOUNTAINS Pamir Mountains
+names: Pamir
+about: Detto il Tetto del Mondo, si alza dove si incontrano l'Himalaya, il Tien Shan e l'Hindu Kush.
+
+MOUNTAINS Caucasus Mountains
+names: Caucaso
+about: Si estende tra il Mar Nero e il Mar Caspio, e la sua cima, l'Elbrus, è spesso considerata la montagna più alta d'Europa.
+
+MOUNTAINS Ural Mountains
+names: Urali
+about: Corrono dall'Artico al Kazakistan e sono considerati il confine tra l'Europa e l'Asia. Sono ricchi di metalli e di pietre preziose.
+
+MOUNTAINS Carpathian Mountains
+names: Carpazi
+about: Attraversano con un grande arco l'Europa centrale e orientale e hanno alcune delle foreste antiche più grandi del continente, con orsi, lupi e linci.
+
+MOUNTAINS Pyrenees
+names: Pirenei
+about: Separano la penisola iberica dalla Francia, e tra le loro cime si trova il piccolo paese di Andorra.
+
+MOUNTAINS Apennines
+names: Appennini; Appennino
+about: Percorrono la penisola in tutta la sua lunghezza, e vi si trova San Marino.
+
+MOUNTAINS Dinaric Alps
+names: Alpi Dinariche
+about: Corrono lungo la costa adriatica e sono di roccia calcarea, piene di grotte, doline e fiumi sotterranei.
+
+MOUNTAINS Balkan Mountains
+names: Monti Balcani
+about: Hanno dato il nome a tutta la penisola balcanica e attraversano la Bulgaria fino in Serbia.
+
+MOUNTAINS Scandinavian Mountains
+names: Alpi Scandinave; Monti Scandinavi
+about: Percorrono la Norvegia in tutta la sua lunghezza, e i loro ghiacciai ne hanno scavato i fiordi.
+
+MOUNTAINS Atlas Mountains
+names: Atlante; Alto Atlante
+about: Separa la costa mediterranea dal Sahara, e i villaggi berberi si aggrappano ai suoi pendii.
+
+MOUNTAINS Ethiopian Highlands
+names: Acrocoro Etiopico; Altopiano Etiopico
+about: È la più grande regione di terre alte dell'Africa, detta il Tetto dell'Africa. Qui nasce il Nilo Azzurro.
+
+MOUNTAINS Drakensberg
+names: Monti dei Draghi
+about: Sono le montagne più alte dell'Africa australe e conservano migliaia di pitture rupestri dei san.
+
+MOUNTAINS Tibesti Mountains
+names: Tibesti
+about: Sono montagne vulcaniche nel mezzo del Sahara, con la cima più alta del deserto, l'Emi Koussi.
+
+MOUNTAINS Hoggar Mountains
+names: Hoggar; Ahaggar
+about: È un altopiano di roccia vulcanica nel Sahara, la terra dei tuareg. Tra loro visse l'eremita francese Charles de Foucauld.
+
+MOUNTAINS Great Dividing Range
+names: Grande Catena Divisoria; Gran Catena Divisoria
+about: Percorre tutto l'est dell'Australia e divide i fiumi che scendono verso la costa da quelli che scorrono verso l'interno.
+
+MOUNTAINS Southern Alps
+names: Alpi Neozelandesi; Alpi Meridionali; Alpi del Sud
+about: Percorrono l'Isola del Sud della Nuova Zelanda, con in cima l'Aoraki, o monte Cook. I loro ghiacciai scendono quasi fino alla foresta pluviale.
+
+MOUNTAINS Appalachian Mountains
+names: Monti Appalachi
+about: Sono tra le montagne più antiche della Terra, e un tempo erano alti come le Alpi. Un sentiero li percorre dalla Georgia al Maine.
+
+MOUNTAINS Cascade Range
+names: Catena delle Cascate
+about: È una catena di vulcani, tra cui il monte Rainier e il monte St. Helens, che eruttò nel 1980.
+
+MOUNTAINS Brooks Range
+names: Monti Brooks
+about: Le montagne più a nord dell'America del Nord vanno dall'Alaska al Canada, ben oltre il Circolo polare artico. Le attraversa una sola strada.
+
+MOUNTAINS Sierra Madre Occidental
+names: Sierra Madre Occidentale
+about: Corre lungo il Messico occidentale, tagliata da canyon profondi come il Canyon del Rame, più grande del Grand Canyon.
+
+MOUNTAINS Sierra Madre Oriental
+names: Sierra Madre Orientale
+about: Corre lungo il Messico orientale, e ai suoi piedi si trova la città di Monterrey.
+
+MOUNTAINS Zagros Mountains
+names: Monti Zagros
+about: Vanno dalla Turchia al Golfo Persico, e nelle loro valli nacquero alcuni dei primi villaggi di agricoltori.
+
+MOUNTAINS Elburz Mountains
+names: Monti Elburz
+about: Separano il Mar Caspio dall'altopiano dell'Iran, e vi si trova il Damavand, il vulcano più alto dell'Asia.
+
+MOUNTAINS Taurus Mountains
+names: Monti Tauro
+about: Corrono lungo la costa sud della Turchia, e vicino alla loro estremità orientale nascono il Tigri e l'Eufrate.
+
+MOUNTAINS Western Ghats
+names: Ghati Occidentali
+about: Corrono lungo la costa occidentale dell'India e fermano le piogge dei monsoni. Le loro foreste sono tra le più ricche di piante e di animali del mondo.
+
+MOUNTAINS Annamite Range
+names: Catena Annamita
+about: Corre lungo il confine tra il Vietnam e il Laos. Solo nel 1992 nelle sue foreste fu scoperta la saola, un raro bue selvatico.
+
+MOUNTAINS Jura Mountains
+names: Giura
+about: Ha dato il nome al periodo giurassico, dalle rocce studiate qui. Le sue valli sono note per gli orologi.
+
+MOUNTAINS Vosges
+names: Vosgi
+about: Sono montagne basse e boscose nell'est della Francia, con i vigneti dell'Alsazia sui pendii orientali.
+
+MOUNTAINS Tatra Mountains
+names: Monti Tatra
+about: Sono la parte più alta dei Carpazi e si alzano come piccole Alpi sul confine tra la Polonia e la Slovacchia.
+
+MOUNTAINS Verkhoyansk Range
+names: Monti di Verchojansk; Monti di Verkhoyansk
+about: Si trovano nella Siberia orientale, vicino a Verchojansk e a Ojmjakon, le cittadine più fredde dell'emisfero settentrionale.
+
+MOUNTAINS Guinea Highlands
+names: Altopiano della Guinea
+about: Tra queste montagne boscose, non lontano dall'Atlantico, nasce il Niger. Sul monte Nimba, dove si incontrano tre paesi, vive un rospo che partorisce piccoli già vivi.
+
+MOUNTAINS Mount Kenya
+names: Monte Kenya
+about: La seconda montagna più alta dell'Africa è un antico vulcano con piccoli ghiacciai, quasi sull'equatore. Ha dato il nome al Kenya.
+
+MOUNTAINS Lebombo Mountains
+names: Monti Lebombo
+about: Sono una cresta lunga e stretta lungo i confini del Sudafrica, dell'Eswatini e del Mozambico. In una loro grotta fu trovato un osso con delle tacche che ha più di 40.000 anni, forse uno dei più antichi strumenti per contare.
+
+MOUNTAINS Ardennes
+names: Ardenne
+about: Sono montagne antiche e basse, coperte di foreste. Gli eserciti tedeschi le attraversarono in entrambe le guerre mondiali, e nell'inverno del 1944 vi si combatté la battaglia delle Ardenne.
+
+MOUNTAINS Šar Mountains
+names: Monti Šar
+about: Sono tra le montagne più alte dei Balcani, con ampi prati dove d'estate pascolano le pecore. Hanno dato il nome a una razza di cani pastore, lo Šarplaninac.
+
+MOUNTAINS Lesser Caucasus
+names: Piccolo Caucaso; Caucaso Minore
+about: Montagne e altopiani a sud della catena principale del Caucaso, molti dei quali sono antichi vulcani. In mezzo si trova il Lago Sevan.
+
+MOUNTAINS Troodos Mountains
+names: Monti Troodos
+about: Un tempo erano il fondo di un oceano, e il loro rame si commerciava in tutto il Mediterraneo antico. Nelle loro valli ci sono piccole chiese dipinte in epoca bizantina.
+
+MOUNTAINS Blue Mountains
+names: Montagne Blu
+about: Sono le montagne più alte della Giamaica, spesso coperte da una nebbia azzurra. Sui loro pendii cresce uno dei caffè più cari del mondo.
+
+MOUNTAINS Maya Mountains
+names: Monti Maya
+about: Negli anni Ottanta nelle loro foreste fu creata la prima riserva del mondo per i giaguari. Sul loro margine occidentale si trovano le rovine di Caracol, una grande città dei maya.
+
+MOUNTAINS Talamanca Mountains
+names: Cordigliera di Talamanca
+about: Ha le montagne più alte della Costa Rica e di Panama. Il parco che ne protegge le foreste ai due lati del confine si chiama La Amistad, "l'amicizia".
+
+MOUNTAINS Guiana Highlands
+names: Massiccio della Guiana; Altopiano della Guiana
+about: Qui si alzano dalla foresta montagne piatte come tavole, i tepui. Da una di queste precipita il Salto Angel, la cascata più alta del mondo.
+
+DESERT Sahara
+names: Sahara
+about: È il deserto caldo più grande del mondo, grande quasi come gli Stati Uniti. Migliaia di anni fa era verde, con laghi e branchi di animali.
+
+DESERT Gobi
+names: Gobi
+about: È un deserto freddo, più di roccia e di ghiaia che di sabbia. Negli anni Venti qui furono trovate le prime uova di dinosauro note alla scienza.
+
+DESERT Kalahari
+names: Kalahari
+about: Semideserto di sabbia rossa e di erba, è la terra dei san, che vivono qui di caccia da migliaia di anni.
+
+DESERT Namib
+names: Namib
+about: È spesso detto il deserto più antico del mondo, e ha alcune delle dune di sabbia più alte, che scendono fino all'Atlantico.
+
+DESERT Atacama
+names: Atacama
+about: È il deserto più arido fuori dalle regioni polari, e in alcuni punti non è mai stata registrata pioggia. I suoi cieli limpidi ne hanno fatto il posto ideale per i grandi telescopi.
+
+DESERT Rub' al Khali
+names: Rub' al-Khali; Quarto Vuoto
+about: Il Quarto Vuoto, il più grande deserto di sabbia ininterrotto del mondo, copre gran parte del sud della penisola arabica.
+
+DESERT Syrian Desert
+names: Deserto Siriano
+about: È un deserto di roccia e di ghiaia tra l'Eufrate e il Levante. In una delle sue oasi sorgeva l'antica città di Palmira.
+
+DESERT An Nafud
+names: Nefud
+about: È un deserto di dune di sabbia rossa nel nord dell'Arabia, che T. E. Lawrence e i suoi alleati attraversarono nel 1917.
+
+DESERT Karakum
+names: Karakum
+about: Il suo nome significa "sabbia nera". Dal 1971 qui brucia il cratere di gas di Darvaza, detto la Porta dell'Inferno.
+
+DESERT Kyzylkum
+names: Kyzylkum; Kizilkum
+about: Il suo nome significa "sabbia rossa". Si trova tra l'Amu Darya e il Syr Darya e ha grandi giacimenti d'oro e di uranio.
+
+DESERT Taklamakan
+names: Taklamakan
+about: È un mare di dune di sabbia nella Cina occidentale, circondato dalle oasi della Via della Seta. Si dice spesso che il suo nome significhi "chi entra non esce".
+
+DESERT Thar Desert
+names: Deserto del Thar
+about: Il Grande Deserto Indiano è uno dei deserti più densamente popolati del mondo. Qui fu costruita, in arenaria gialla, la città di Jaisalmer.
+
+DESERT Great Sandy Desert
+names: Gran Deserto Sabbioso
+about: È un deserto di dune di sabbia rossa nel nord-ovest dell'Australia, attraversato dalla Canning Stock Route, un'antica pista per il bestiame.
+
+DESERT Great Victoria Desert
+names: Gran Deserto Vittoria
+about: È il deserto più grande dell'Australia, con colline di sabbia e laghi salati. Al suo margine, a Maralinga, i britannici fecero esperimenti nucleari.
+
+DESERT Gibson Desert
+names: Deserto di Gibson
+about: Prende il nome da Alfred Gibson, un esploratore che vi scomparve nel 1874.
+
+DESERT Simpson Desert
+names: Deserto di Simpson
+about: Ha le dune di sabbia parallele più lunghe del mondo, che si estendono per centinaia di chilometri.
+
+DESERT Sonoran Desert
+names: Deserto di Sonora
+about: È la terra del saguaro, un cactus gigante che può vivere duecento anni. Vi si trovano Phoenix e Tucson.
+
+DESERT Chihuahuan Desert
+names: Deserto di Chihuahua
+about: È il deserto più grande dell'America del Nord, ricco di specie di cactus. Alla sua estremità settentrionale si trovano le White Sands, dune di gesso.
+
+DESERT Negev
+names: Negev
+about: Copre più di metà di Israele. I nabatei vi costruirono città lungo la via dell'incenso.
+
+DESERT Dasht-e Kavir
+names: Dasht-e Kavir
+about: È il Grande Deserto Salato dell'Iran centrale, con croste di sale sopra un fango che può intrappolare i viaggiatori.
+
+DESERT Dasht-e Lut
+names: Dasht-e Lut
+about: Qui i satelliti hanno misurato alcune delle temperature del suolo più alte della Terra, e i venti hanno scavato enormi creste nella roccia.
+
+DESERT Danakil Desert
+names: Deserto della Dancalia; Deserto dei Dancali
+about: È uno dei luoghi più caldi della Terra. Sta sotto il livello del mare e ha distese di sale, sorgenti di zolfo e il lago di lava dell'Erta Ale.
+
+DESERT Ténéré
+names: Ténéré
+about: Il suo nome significa "deserto" nella lingua dei tuareg. Una sua acacia solitaria era detta l'albero più isolato del mondo, finché nel 1973 la abbatté un camion.
+
+DESERT Patagonian Desert
+names: Deserto della Patagonia; Steppa Patagonica
+about: È un deserto freddo e ventoso dietro le Ande, che fermano la pioggia. Qui sono stati scoperti alcuni dei dinosauri più grandi mai trovati, e guanachi e pecore brucano la sua erba secca.
+
+ISLAND Sicily
+names: Sicilia
+about: È l'isola più grande del Mediterraneo, con l'Etna, uno dei vulcani più attivi della Terra.
+
+ISLAND Sardinia
+names: Sardegna
+about: È la seconda isola più grande del Mediterraneo, nota per i nuraghi, le sue migliaia di antiche torri di pietra.
+
+ISLAND Crete
+names: Creta
+about: È l'isola greca più grande e fu la patria dei minoici, la prima grande civiltà d'Europa, che costruirono il palazzo di Cnosso.
+
+ISLAND Rhodes
+names: Rodi
+about: La sua statua gigante del dio del sole Elio, il Colosso, era una delle Sette meraviglie del mondo. I Cavalieri di San Giovanni tennero l'isola fino al 1522.
+
+ISLAND Corfu
+names: Corfù
+about: Venezia la tenne per quattro secoli, e gli ottomani non la presero mai. La sua città vecchia, con due fortezze, è patrimonio dell'umanità.
+
+ISLAND Lesbos
+names: Lesbo
+about: Fu la patria della poetessa Saffo, nel VII secolo a.C. Si trova vicino alla costa della Turchia.
+
+ISLAND Mallorca
+names: Maiorca
+about: È la più grande delle Baleari, con la cattedrale gotica di Palma che domina il mare. Il compositore Chopin vi passò un inverno.
+
+ISLAND Ibiza
+names: Ibiza
+about: I fenici vi fondarono una città, e il suo centro storico cinto da mura è patrimonio dell'umanità. È famosa per la vita notturna.
+
+ISLAND Tenerife
+names: Tenerife
+about: È la più grande delle Canarie. Il suo vulcano, il Teide, è la montagna più alta della Spagna.
+
+ISLAND Corsica
+names: Corsica
+about: Qui nacque Napoleone nel 1769, un anno dopo che la Francia aveva comprato l'isola da Genova. Le sue montagne si alzano a picco dal mare.
+
+ISLAND Réunion
+names: Riunione; La Réunion
+about: Isola francese nell'Oceano Indiano, ha uno dei vulcani più attivi del mondo, il Piton de la Fournaise.
+
+ISLAND Martinique
+names: Martinica
+about: Nel 1902 l'eruzione del monte Pelée distrusse la sua città più grande, Saint-Pierre, e uccise quasi tutti gli abitanti.
+
+ISLAND Madeira
+names: Madera; Madeira
+about: I marinai portoghesi la trovarono disabitata nel 1419 e la coprirono di canna da zucchero e più tardi di vigneti. Da qui vengono il vino di Madera e il calciatore Cristiano Ronaldo.
+
+ISLAND Azores
+names: Azzorre
+about: Sono nove isole vulcaniche in mezzo all'Atlantico, dove si incontrano le placche dell'America, dell'Europa e dell'Africa. Da secoli vi fanno scalo le navi che attraversano l'oceano.
+
+ISLAND Isle of Skye
+names: Skye
+about: È l'isola più grande delle Ebridi Interne, in Scozia, nota per i monti frastagliati dei Cuillin. Nel 1746 Flora MacDonald aiutò qui il principe Carlo Edoardo Stuart a fuggire.
+
+ISLAND Isle of Wight
+names: Isola di Wight
+about: Si trova al largo della costa sud dell'Inghilterra, e qui, nella sua casa di Osborne, morì nel 1901 la regina Vittoria.
+
+ISLAND Shetland Islands
+names: Isole Shetland
+about: Sono la parte più a nord del Regno Unito e appartennero alla Norvegia fino al 1469. Da qui vengono i pony Shetland.
+
+ISLAND Zealand
+names: Selandia; Sjælland
+about: È l'isola più grande della Danimarca, con Copenaghen sulla costa orientale. Dei ponti la uniscono alla Fionia e alla Svezia.
+
+ISLAND Bornholm
+names: Bornholm
+about: Isola danese nel Mar Baltico, più vicina alla Svezia che al resto della Danimarca, è nota per le sue chiese rotonde.
+
+ISLAND Greenland
+names: Groenlandia
+about: È l'isola più grande del mondo, coperta quasi tutta da una calotta di ghiaccio spessa fino a tre chilometri. I coloni scandinavi vi vissero dal 985 circa fino al XV secolo.
+
+ISLAND Gotland
+names: Gotland
+about: È l'isola più grande del Mar Baltico. La sua città di Visby fu un ricco porto anseatico e ha ancora le mura medievali.
+
+ISLAND Öland
+names: Öland
+about: Isola lunga e stretta al largo della Svezia, è unita alla terraferma da un ponte. La sua pianura calcarea del sud è patrimonio dell'umanità.
+
+ISLAND Spitsbergen
+names: Spitsbergen
+about: È l'isola più grande delle Svalbard, molto a nord della Norvegia. Un deposito dentro una delle sue montagne conserva i semi delle piante coltivate in tutto il mondo.
+
+ISLAND Åland
+names: Isole Åland
+about: I loro abitanti parlano svedese, e le isole si governano da sole come parte smilitarizzata della Finlandia.
+
+ISLAND Saaremaa
+names: Saaremaa
+about: È l'isola più grande dell'Estonia, con un castello medievale a Kuressaare e un cratere lasciato da un meteorite.
+
+ISLAND Rügen
+names: Rügen
+about: È l'isola più grande della Germania, famosa per le bianche scogliere di gesso dipinte da Caspar David Friedrich.
+
+ISLAND Krk
+names: Veglia; Krk
+about: È una delle due isole più grandi dell'Adriatico, unita alla terraferma da un ponte. Qui fu trovata la tavola di Baška, uno dei testi più antichi in croato.
+
+ISLAND Gozo
+names: Gozo
+about: È la seconda isola di Malta e ha i templi di Ġgantija, più antichi delle piramidi d'Egitto.
+
+ISLAND Djerba
+names: Djerba; Gerba
+about: L'isola più grande della Tunisia ha una delle sinagoghe più antiche del mondo, El Ghriba. La leggenda dice che era l'isola dei lotofagi dell'Odissea.
+
+ISLAND Zanzibar
+names: Zanzibar
+about: Fu il centro del commercio di spezie e di schiavi dei sultani dell'Oman, e la sua Stone Town è patrimonio dell'umanità. Qui nacque Freddie Mercury.
+
+ISLAND Pemba Island
+names: Pemba
+about: Si trova a nord di Zanzibar e produce la maggior parte dei chiodi di garofano della Tanzania.
+
+ISLAND Socotra
+names: Socotra
+about: Circa un terzo delle sue piante non cresce in nessun altro posto, come l'albero del sangue di drago, con la sua chioma a forma di ombrello.
+
+ISLAND Bioko
+names: Bioko
+about: Le sue cime vulcaniche si alzano dal Golfo di Guinea, e nelle sue foreste vivono scimmie rare. Sulla costa nord si trova la vecchia capitale, Malabo.
+
+ISLAND Nosy Be
+names: Nosy Be
+about: Isola tropicale al largo del Madagascar nord-occidentale, è nota come l'isola dei profumi per i suoi fiori di ylang-ylang.
+
+ISLAND Grande Comore
+names: Grande Comore
+about: È l'isola più grande delle Comore, dove si trova la capitale. Nelle sue acque vive il celacanto, un pesce che si credeva estinto insieme ai dinosauri.
+
+ISLAND Mahé
+names: Mahé
+about: È l'isola più grande delle Seychelles, con la capitale, Victoria, e montagne di granito coperte di foresta.
+
+ISLAND Rodrigues
+names: Rodrigues
+about: Piccola isola di Mauritius, fu la patria del solitario di Rodrigues, un parente del dodo, estinto anche lui.
+
+ISLAND Boa Vista
+names: Boa Vista
+about: È un'isola di Capo Verde con dune di sabbia portate dal vento del Sahara, dove le tartarughe caretta depongono le uova.
+
+ISLAND Robben Island
+names: Robben Island
+about: Qui Nelson Mandela fu tenuto prigioniero per diciotto anni. La prigione è oggi un museo e patrimonio dell'umanità.
+
+ISLAND Qeshm
+names: Qeshm
+about: È l'isola più grande del Golfo Persico, sullo stretto di Hormuz. La sua grotta di sale e le sue valli di pietra erosa formano un geoparco.
+
+ISLAND Masirah
+names: Masirah
+about: È un'isola desertica al largo della costa orientale dell'Oman, dove nidificano molte tartarughe marine.
+
+ISLAND Andaman Islands
+names: Isole Andamane
+about: I sentinelesi, che vivono su una di queste isole, hanno rifiutato ogni contatto con il mondo esterno. I britannici tenevano i prigionieri nel carcere cellulare di Port Blair.
+
+ISLAND Java
+names: Giava
+about: È l'isola più popolosa del mondo, dove vive più di metà degli indonesiani. Qui si trovano il vulcano Merapi e il tempio di Borobudur.
+
+ISLAND Sumatra
+names: Sumatra
+about: È l'isola più grande che appartiene tutta all'Indonesia, con foreste dove vivono oranghi e tigri. Nel 2004 lo tsunami ne colpì la punta settentrionale.
+
+ISLAND Sulawesi
+names: Sulawesi
+about: La sua forma ricorda un'orchidea gigante, con quattro lunghe braccia. Qui ci sono alcune delle pitture rupestri più antiche del mondo.
+
+ISLAND Bali
+names: Bali
+about: A differenza del resto dell'Indonesia, la maggior parte dei suoi abitanti è induista. Le sue terrazze di riso e i suoi templi attirano visitatori da tutto il mondo.
+
+ISLAND Lombok
+names: Lombok
+about: La domina il grande vulcano Rinjani. Tra quest'isola e Bali passa la linea di Wallace, che divide gli animali dell'Asia da quelli dell'Australia.
+
+ISLAND Flores
+names: Flores
+about: In una sua grotta furono trovati i resti di una piccola specie umana, l'Homo floresiensis. Il suo vulcano Kelimutu ha nei crateri tre laghi di colori diversi.
+
+ISLAND Langkawi
+names: Langkawi
+about: È un gruppo di isole al largo della costa occidentale della Malaysia, noto per le sue foreste, le sue spiagge e una funivia che sale in cima a un monte.
+
+ISLAND Penang
+names: Penang
+about: La sua città di George Town fu il primo insediamento britannico in Malaya. Un lungo ponte la unisce alla terraferma.
+
+ISLAND Luzon
+names: Luzon
+about: È l'isola più grande delle Filippine, con Manila e le terrazze di riso della Cordillera, scavate nelle montagne secoli fa.
+
+ISLAND Mindanao
+names: Mindanao
+about: La seconda isola più grande delle Filippine ha una numerosa popolazione musulmana e il monte Apo, la cima più alta del paese.
+
+ISLAND Palawan
+names: Palawan
+about: È un'isola lunga e stretta nell'ovest delle Filippine, con un fiume sotterraneo che scorre in una grotta fino al mare.
+
+ISLAND Phuket
+names: Phuket
+about: L'isola più grande della Thailandia si arricchì con le miniere di stagno prima che arrivasse il turismo. Nel 2004 lo tsunami colpì le sue spiagge.
+
+ISLAND Koh Samui
+names: Koh Samui
+about: È un'isola nel Golfo di Thailandia, nota per le sue palme da cocco e le sue spiagge.
+
+ISLAND Phú Quốc
+names: Phú Quốc
+about: L'isola più grande del Vietnam, vicina alla Cambogia, è nota per la sua salsa di pesce e le sue perle.
+
+ISLAND Hainan
+names: Hainan
+about: Isola tropicale nel Mar Cinese Meridionale, è la provincia più a sud della Cina.
+
+ISLAND Jeju
+names: Jeju
+about: Isola vulcanica a sud della Corea, ha l'Hallasan, la montagna più alta della Corea del Sud. Le sue pescatrici subacquee, le haenyeo, raccolgono frutti di mare senza bombole.
+
+ISLAND Honshu
+names: Honshu
+about: È l'isola più grande del Giappone, con Tokyo, Kyoto, Osaka e il monte Fuji.
+
+ISLAND Hokkaido
+names: Hokkaido
+about: È la più a nord delle isole principali del Giappone, con inverni freddi e nevosi. Il suo popolo originario è quello degli ainu.
+
+ISLAND Kyushu
+names: Kyushu
+about: È la più a sud delle isole principali del Giappone, con vulcani attivi come il Sakurajima. Qui si trova Nagasaki, dove gli europei commerciavano durante gli anni dell'isolamento.
+
+ISLAND Shikoku
+names: Shikoku
+about: È la più piccola delle isole principali del Giappone, nota per un pellegrinaggio a 88 templi buddhisti.
+
+ISLAND Okinawa
+names: Okinawa
+about: La più grande delle isole Ryukyu fu il centro di un regno indipendente, finché nel 1879 la prese il Giappone. Nel 1945 vi si combatté una battaglia feroce.
+
+ISLAND Sakhalin
+names: Sachalin; Sakhalin
+about: Lunga isola a nord del Giappone, fu divisa tra il Giappone e la Russia dal 1905 al 1945. Ha grandi giacimenti di petrolio e di gas.
+
+ISLAND Novaya Zemlya
+names: Novaja Zemlja; Nuova Zemlja
+about: Sono due isole artiche dove l'Unione Sovietica provò le sue armi nucleari, tra cui, nel 1961, la bomba più grande mai fatta esplodere.
+
+ISLAND Tasmania
+names: Tasmania
+about: Stato insulare a sud del continente australiano, è la patria del diavolo della Tasmania. Gran parte dell'isola è protetta da parchi nazionali.
+
+ISLAND Kangaroo Island
+names: Isola dei Canguri
+about: È la terza isola più grande dell'Australia, ricca di animali selvatici. Nel 2020 gli incendi ne bruciarono circa metà.
+
+ISLAND South Island
+names: Isola del Sud
+about: È la più grande delle isole principali della Nuova Zelanda, con le Alpi Neozelandesi, ghiacciai e fiordi.
+
+ISLAND Stewart Island
+names: Isola Stewart
+about: La terza isola della Nuova Zelanda, quasi tutta parco nazionale, è la casa del kiwi.
+
+ISLAND New Britain
+names: Nuova Britannia
+about: È l'isola più grande dell'arcipelago di Bismarck, con vulcani attivi intorno alla città di Rabaul.
+
+ISLAND Bougainville
+names: Bougainville
+about: Nel 2019 ha votato per l'indipendenza dalla Papua Nuova Guinea, dopo un lungo conflitto nato per una miniera di rame.
+
+ISLAND Guadalcanal
+names: Guadalcanal
+about: È l'isola più grande delle Salomone, dove americani e giapponesi combatterono per mesi tra il 1942 e il 1943.
+
+ISLAND Malaita
+names: Malaita
+about: È l'isola più popolosa delle Salomone, dove si usa ancora la moneta di conchiglie e c'è chi vive su isole costruite nelle lagune.
+
+ISLAND Espiritu Santo
+names: Espiritu Santo
+about: L'isola più grande di Vanuatu fu una grande base americana nella seconda guerra mondiale, e James Michener vi ambientò i suoi racconti del Pacifico.
+
+ISLAND Tanna
+names: Tanna
+about: Il suo vulcano, lo Yasur, erutta quasi senza sosta da secoli. In alcuni villaggi si venera una figura di nome John Frum.
+
+ISLAND Viti Levu
+names: Viti Levu
+about: È l'isola più grande delle Figi, con la capitale, Suva, e la maggior parte degli abitanti.
+
+ISLAND Vanua Levu
+names: Vanua Levu
+about: È la seconda isola più grande delle Figi, nota per la canna da zucchero e le barriere coralline.
+
+ISLAND Upolu
+names: Upolu
+about: È l'isola principale di Samoa, con la capitale, Apia.
+
+ISLAND Savai'i
+names: Savai'i
+about: È l'isola più grande di Samoa, fatta di vulcani, dove le colate di lava dell'inizio del XX secolo coprono ancora antichi villaggi.
+
+ISLAND Tongatapu
+names: Tongatapu
+about: È l'isola principale di Tonga, con la capitale e un antico portale di pietra, lo Haʻamonga ʻa Maui.
+
+ISLAND Kiritimati
+names: Kiritimati; Isola Christmas; Isola di Natale
+about: Tra gli atolli corallini del mondo è quello con più terra emersa. È uno dei primi luoghi della Terra a vedere ogni nuovo anno.
+
+ISLAND Bikini Atoll
+names: Bikini; Atollo di Bikini
+about: Dal 1946 gli Stati Uniti provarono qui bombe nucleari, dopo aver portato via gli abitanti. Il costume da bagno prende il nome da questo atollo.
+
+ISLAND Pohnpei
+names: Pohnpei
+about: È uno dei luoghi più piovosi della Terra, e la foresta pluviale copre le sue montagne. Qui si trova la capitale della Micronesia.
+
+ISLAND Babeldaob
+names: Babeldaob
+about: È l'isola più grande di Palau, con la capitale. A Badrulchau, sulla punta settentrionale, ci sono antichi monoliti di pietra.
+
+ISLAND Oahu
+names: Oahu
+about: Qui si trovano Honolulu e Pearl Harbor, dove l'attacco giapponese del 1941 portò gli Stati Uniti nella seconda guerra mondiale.
+
+ISLAND Maui
+names: Maui
+about: È la seconda isola più grande delle Hawaii, con il vulcano Haleakalā. Nel 2023 un incendio distrusse la città di Lahaina.
+
+ISLAND Long Island
+names: Long Island
+about: Si allunga verso est dalla città di New York, con Brooklyn e Queens alla sua estremità occidentale.
+
+ISLAND Kodiak Island
+names: Isola Kodiak
+about: L'isola più grande dell'Alaska è la casa dell'orso kodiak, uno degli orsi più grandi del mondo.
+
+ISLAND Newfoundland
+names: Terranova
+about: Intorno all'anno 1000 i vichinghi sbarcarono qui, a L'Anse aux Meadows. Fu un dominion britannico a sé, finché nel 1949 si unì al Canada.
+
+ISLAND Vancouver Island
+names: Isola di Vancouver
+about: È l'isola più grande sulla costa pacifica dell'America del Nord, con Victoria, la capitale della Columbia Britannica.
+
+ISLAND Baffin Island
+names: Isola di Baffin
+about: È l'isola più grande del Canada e la quinta del mondo. La maggior parte dei suoi abitanti è inuit.
+
+ISLAND Prince Edward Island
+names: Isola del Principe Edoardo
+about: È la provincia più piccola del Canada, dove è ambientato il romanzo Anna dai capelli rossi.
+
+ISLAND Cozumel
+names: Cozumel
+about: I maya venivano qui in pellegrinaggio dalla dea Ixchel. Le sue barriere coralline sono tra le migliori del mondo per le immersioni.
+
+ISLAND Roatán
+names: Roatán
+about: È la più grande delle Isole della Baia dell'Honduras, dove i britannici lasciarono i garifuna che avevano deportato nel 1797. La circondano le barriere coralline.
+
+ISLAND Eleuthera
+names: Eleuthera
+about: Isola lunga e sottile delle Bahamas, la colonizzarono nel 1648 puritani inglesi venuti dalle Bermuda.
+
+ISLAND Margarita Island
+names: Isola Margarita
+about: Nel XVI secolo i suoi banchi di perle la resero ricca. Si trova al largo della costa del Venezuela.
+
+ISLAND Galápagos Islands
+names: Isole Galápagos
+about: Le loro tartarughe giganti e i loro fringuelli aiutarono Charles Darwin a formare la sua teoria dell'evoluzione, dopo la visita del 1835.
+
+ISLAND Easter Island
+names: Isola di Pasqua
+about: È una delle isole abitate più remote del mondo, famosa per i moai, gigantesche figure di pietra scolpite dai rapanui.
+
+ISLAND Chiloé
+names: Chiloé
+about: Le sue chiese di legno sono patrimonio dell'umanità, e molte delle sue case stanno su palafitte sopra l'acqua.
+
+ISLAND Marajó
+names: Marajó
+about: È l'isola più grande del mondo circondata sia da acqua dolce sia da acqua salata, alla foce del Rio delle Amazzoni. Qui i bufali d'acqua sono più degli abitanti.
+
+ISLAND Fernando de Noronha
+names: Fernando de Noronha
+about: È un'isola vulcanica nell'Atlantico, protetta come parco marino, con delfini e tartarughe che vi depongono le uova.
+
+ISLAND Surtsey
+names: Surtsey
+about: Emerse dal mare in un'eruzione tra il 1963 e il 1967, e gli scienziati studiano come la vita la conquista.
+
+ISLAND Ireland
+names: Irlanda
+about: È la terza isola più grande d'Europa. La maggior parte divenne indipendente nel 1922, mentre l'Irlanda del Nord rimase con il Regno Unito. Negli anni Quaranta dell'Ottocento andò perso il raccolto delle patate, e circa un milione di persone morì di fame.
+
+ISLAND Borneo
+names: Borneo
+about: È la terza isola più grande del mondo, divisa tra tre paesi. Nella sua foresta pluviale, una delle più antiche della Terra, vivono gli oranghi.
+
+ISLAND New Guinea
+names: Nuova Guinea
+about: È la seconda isola più grande del mondo. Vi si parlano circa mille lingue, più che in qualsiasi altro luogo, e nelle sue foreste vivono gli uccelli del paradiso.
+
+ISLAND Timor
+names: Timor
+about: I portoghesi e gli olandesi se la divisero. Nel 2002, dopo una lunga lotta, la metà orientale divenne indipendente dall'Indonesia.
+
+ISLAND Tierra del Fuego
+names: Terra del Fuoco
+about: Deve il suo nome ai fuochi dei suoi abitanti, che Magellano vide dalla nave nel 1520. Un confine dritto la divide tra il Cile e l'Argentina.
+
+ISLAND Hispaniola
+names: Hispaniola
+about: Qui Colombo fondò i primi insediamenti spagnoli nelle Americhe. La parte occidentale divenne una colonia francese, l'odierna Haiti, e quella orientale la Repubblica Dominicana.
+
+ISLAND Greater Antilles
+names: Grandi Antille
+about: Sono le grandi isole dei Caraibi: Cuba, Hispaniola, Giamaica e Porto Rico. Quando arrivò Colombo ci vivevano i taino, e da loro vengono le parole amaca, uragano e canoa.
+
+ISLAND Lesser Antilles
+names: Piccole Antille
+about: Sono un lungo arco di piccole isole tra Porto Rico e il Venezuela. Molte sono vulcani, e quelli di Martinica, Saint Vincent e Montserrat hanno fatto molti morti.
+
+ISLAND Grenadines
+names: Grenadine
+about: Sono una catena di piccole isole tra Saint Vincent e Grenada, amata dai velisti. La più grande, Carriacou, appartiene a Grenada, e la maggior parte delle altre a Saint Vincent.
+
+ISLAND Trinidad
+names: Trinidad
+about: L'isola più a sud dei Caraibi è vicina al Venezuela ed è ricca di petrolio e di gas. Qui è stato inventato lo steelpan, il tamburo d'acciaio.
+
+ISLAND Barbuda
+names: Barbuda
+about: È un'isola piatta di corallo, con una delle colonie di fregate più grandi del mondo. Nel 2017, dopo l'uragano Irma, tutti gli abitanti dovettero lasciarla per qualche tempo.
+
+ISLAND Nevis
+names: Nevis
+about: Nel mezzo di questa piccola isola rotonda si alza un vulcano. Qui nacque Alexander Hamilton, uno dei fondatori degli Stati Uniti.
+
+ISLAND San Salvador Island
+names: San Salvador
+about: Fu probabilmente qui che Colombo mise piede per la prima volta nelle Americhe, il 12 ottobre 1492. I suoi abitanti chiamavano l'isola Guanahani.
+
+ISLAND Cocos Island
+names: Isola del Cocco; Isola del Coco
+about: È un'isola di foresta pluviale lontana nel Pacifico, dove vivono solo i guardaparco. Molti vi hanno cercato il tesoro dei pirati, e i subacquei vengono a vedere i suoi squali martello.
+
+ISLAND Victoria Island
+names: Isola Vittoria
+about: È una delle dieci isole più grandi del mondo, ma ha solo circa 2.000 abitanti. Si trova nell'Artico, e una parte appartiene al Nunavut, l'altra ai Territori del Nord-Ovest.
+
+ISLAND Bermuda
+names: Bermuda
+about: È il più antico territorio britannico d'oltremare, colonizzato dopo che nel 1609 vi naufragò una nave diretta in Virginia. Forse questa storia diede a Shakespeare l'idea per La tempesta.
+
+ISLAND Santiago
+names: Santiago
+about: È l'isola più grande di Capo Verde, con la capitale, Praia. Cidade Velha, fondata nel 1462, fu la prima città europea ai tropici.
+
+ISLAND Fogo
+names: Fogo
+about: Il suo nome significa "fuoco": tutta l'isola è un vulcano attivo. Nel suo enorme cratere la gente vive e coltiva la vite, e nel 2014 la lava vi seppellì due villaggi.
+
+ISLAND Bijagós Islands
+names: Isole Bijagos
+about: Sono circa 88 isole al largo della costa della Guinea-Bissau, alcune delle quali sacre. A Orango gli ippopotami nuotano nel mare.
+
+ISLAND São Tomé
+names: São Tomé
+about: È la più grande delle isole del suo paese, appena a nord dell'equatore. All'inizio del XX secolo produceva più cacao di qualsiasi altro luogo del mondo.
+
+ISLAND Príncipe
+names: Príncipe
+about: Qui nel 1919 Arthur Eddington osservò un'eclissi di sole che confermò la teoria della relatività di Einstein. La foresta pluviale copre la maggior parte dell'isola.
+
+ISLAND Saint Helena
+names: Sant'Elena
+about: Napoleone fu mandato qui in esilio nel 1815 e vi morì nel 1821. Fino al 2017, quando cominciarono i voli, l'isola si raggiungeva solo in nave.
+
+ISLAND Tristan da Cunha
+names: Tristan da Cunha
+about: È l'isola abitata più remota del mondo, a circa una settimana di nave da Città del Capo. Nel 1961, quando il vulcano eruttò, le sue poche centinaia di abitanti dovettero partire, ma quasi tutti tornarono.
+
+ISLAND Falkland Islands
+names: Isole Falkland; Isole Malvine; Falkland; Malvine
+about: L'Argentina, che le chiama Malvinas, le occupò nell'aprile del 1982, e la Gran Bretagna le riprese dopo dieci settimane di guerra. Le pecore e i pinguini sono molti di più degli abitanti.
+
+ISLAND Comino
+names: Comino
+about: È un'isola minuscola tra Malta e Gozo, nota per l'acqua limpida della sua Laguna Blu. Ci vivono solo poche persone.
+
+ISLAND Bubiyan
+names: Bubiyan
+about: L'isola più grande del Kuwait è piatta e paludosa, e non ci vive quasi nessuno. Un ponte la unisce alla terraferma.
+
+ISLAND Failaka
+names: Failaka
+about: Qui si stabilirono i greci venuti con Alessandro Magno, che la chiamarono Ikaros. Nel 1990, quando l'Iraq invase il Kuwait, gli abitanti furono cacciati, e la maggior parte non è mai tornata.
+
+ISLAND Hawar Islands
+names: Isole Hawar
+about: Si trovano appena al largo della costa del Qatar, ma nel 2001 un tribunale internazionale decise che appartengono al Bahrein. Vi nidifica un'enorme colonia di cormorani.
+
+ISLAND Anjouan
+names: Anjouan
+about: Nel 1997 si staccò dalle Comore, finché nel 2008 i soldati dell'Unione Africana misero fine alla ribellione. Sui suoi ripidi pendii cresce l'ylang-ylang per i profumi.
+
+ISLAND Mascarene Islands
+names: Isole Mascarene
+about: Mauritius, Riunione e Rodrigues sono tre isole vulcaniche a est del Madagascar. Il dodo e molti altri uccelli che vivevano solo qui si estinsero dopo l'arrivo dell'uomo.
+
+ISLAND Agaléga
+names: Agaléga
+about: Sono due piccole isole coperte di palme da cocco, circa 1.000 chilometri a nord di Mauritius. Ci vivono circa 300 persone, e l'India vi ha costruito una lunga pista per aerei, aperta nel 2024.
+
+ISLAND Praslin
+names: Praslin
+about: Nella sua foresta, la Vallée de Mai, cresce il coco de mer, la palma con il seme più grande del mondo. Il generale britannico Charles Gordon credeva che questo fosse il giardino dell'Eden.
+
+ISLAND Aldabra
+names: Aldabra
+about: È uno degli atolli corallini più grandi del mondo, la casa di circa 100.000 tartarughe giganti. È così difficile da raggiungere che l'uomo non l'ha quasi cambiato.
+
+ISLAND Kerguelen
+names: Isole Kerguelen
+about: Dette anche Isole della Desolazione, si trovano nel tempestoso sud dell'Oceano Indiano. Ci vivono solo gli scienziati e chi li aiuta, e una nave arriva poche volte all'anno.
+
+ISLAND Cocos (Keeling) Islands
+names: Isole Cocos e Keeling; Isole Cocos; Isole Keeling
+about: Charles Darwin venne qui nel 1836 e trovò conferma alla sua idea di come si formano gli atolli. La maggior parte degli abitanti sono malesi, i cui antenati furono portati qui a lavorare nelle piantagioni di cocco.
+
+ISLAND Sentosa
+names: Sentosa
+about: È un'isola per le vacanze accanto a Singapore, con spiagge, una funivia e un parco divertimenti. Un tempo era una fortezza britannica, e il suo nuovo nome significa "pace".
+
+ISLAND Caroline Islands
+names: Isole Caroline
+about: Sono centinaia di piccole isole sparse su più di 3.000 chilometri di Pacifico. Qui i marinai trovavano la rotta senza strumenti, con le stelle e le onde.
+
+ISLAND Guam
+names: Guam
+about: È l'isola più grande della Micronesia, ed è un territorio americano dal 1898. Un serpente arrivato con le navi dopo la seconda guerra mondiale ha sterminato la maggior parte degli uccelli delle sue foreste.
+
+ISLAND Kwajalein
+names: Kwajalein
+about: È un centinaio di isolette intorno a una delle lagune più grandi del mondo. I soldati americani lo presero al Giappone nel 1944, e dalla guerra fredda in poi vi si provano missili.
+
+ISLAND Gilbert Islands
+names: Isole Gilbert
+about: Sono sedici atolli e isole coralline lungo l'equatore, il cuore di Kiribati, il cui nome è il modo locale di dire "Gilbert". Nel 1943 a Tarawa si combatté una battaglia sanguinosa.
+
+ISLAND Funafuti
+names: Funafuti
+about: Su questo atollo vive più di metà degli abitanti di Tuvalu, su strisce di terra spesso larghe meno di 100 metri. Quando non sono attesi aerei, sulla pista si gioca a calcio.
+
+ISLAND Nanumea
+names: Nanumea
+about: È l'atollo all'estremo nord-ovest di Tuvalu. Nel 1943 i soldati americani vi costruirono una pista per aerei, e sulla barriera c'è ancora il relitto di una nave da sbarco.
+
+ISLAND Vavaʻu
+names: Vavaʻu
+about: È un'isola con un porto profondo e riparato, amato dai velisti. Da luglio a ottobre le megattere vengono qui a partorire.
+
+ISLAND Taveuni
+names: Taveuni
+about: Detta l'Isola Giardino delle Figi, è un lungo vulcano coperto di foresta pluviale. La attraversa il 180° meridiano, a metà del giro del mondo da Greenwich.
+
+ISLAND New Caledonia
+names: Nuova Caledonia
+about: È ricca di nichel e circondata da una delle lagune più grandi del mondo. In tre votazioni tra il 2018 e il 2021 i suoi abitanti hanno scelto di restare con la Francia.
+
+ISLAND Tahiti
+names: Tahiti
+about: È l'isola più grande della Polinesia francese. L'equipaggio del Bounty vi passò cinque mesi prima di ammutinarsi nel 1789, e nel 1891 arrivò Paul Gauguin per dipingere.
+
+ISLAND Midway
+names: Isole Midway
+about: Nel giugno del 1942 vicino a questo atollo la marina americana affondò quattro portaerei giapponesi, la svolta della guerra nel Pacifico. Ha la colonia di albatri più grande del mondo.
+
+CITY AF Kabul
+names: Kabul
+about: Antica città in un'alta valle dell'Hindu Kush, si trovava sulle vie tra l'India e l'Asia centrale. Nel 1776 Timur Shah Durrani ne fece la capitale dell'Afghanistan.
+
+CITY AF Kandahar
+names: Kandahar
+about: Forse la fondò Alessandro Magno, come una delle sue tante Alessandrie. Fu la prima capitale dell'Impero Durrani, e qui è sepolto il suo fondatore, Ahmad Shah.
+
+CITY AF Herat
+names: Herat
+about: Città-oasi vicino al confine con l'Iran, nel XV secolo fu una capitale dei timuridi e un centro dell'arte e della poesia persiana. La sua Grande Moschea e la sua cittadella sono ancora in piedi.
+
+CITY AL Tirana
+names: Tirana
+about: La fondò un generale ottomano nel 1614. Era ancora una cittadina quando nel 1920 divenne la capitale dell'Albania.
+
+CITY AL Durrës
+names: Durazzo
+about: I coloni greci la fondarono con il nome di Epidamno nel VII secolo a.C., e sotto Roma era Dyrrachium, dove cominciava la strada per Costantinopoli. Nel centro c'è un grande anfiteatro romano, ed è il porto principale dell'Albania.
+
+CITY AL Shkodër
+names: Scutari
+about: È una delle città più antiche dei Balcani e fu la capitale del re illirico Genzio. Il castello di Rozafa sorge su una collina sopra il lago e i fiumi.
+
+CITY DZ Algiers
+names: Algeri
+about: Fu fondata nel X secolo sul luogo del porto romano di Icosium, e sotto gli ottomani fu una base di corsari. La Francia la conquistò nel 1830.
+
+CITY DZ Oran
+names: Orano
+about: La fondarono mercanti andalusi nel X secolo, e tra il XVI e il XVIII secolo la tenne quasi sempre la Spagna. Qui prese forma la musica raï, e Albert Camus vi ambientò il romanzo La peste.
+
+CITY DZ Constantine
+names: Costantina
+about: Costruita su una roccia sopra una gola profonda, era la città numida di Cirta. L'imperatore romano Costantino la ricostruì e le diede il suo nome, e oggi dei ponti attraversano la gola.
+
+CITY AD Andorra la Vella
+names: Andorra la Vella
+about: La sua Casa de la Vall, una casa di pietra del 1580, fu per secoli la sede del parlamento di Andorra. Il vecchio villaggio è diventato una vivace città di negozi, dove i visitatori vengono a comprare senza tasse.
+
+CITY AO Luanda
+names: Luanda
+about: La sua fortezza di São Miguel, costruita nel XVI secolo, domina la baia. Durante la guerra civile la gente fuggì dalle campagne in città, che è diventata una delle più grandi dell'Africa.
+
+CITY AO Huambo
+names: Huambo
+about: I portoghesi la fondarono nel 1912 sull'altopiano centrale, lungo la ferrovia di Benguela, e più tardi la chiamarono Nova Lisboa. La guerra civile la danneggiò gravemente.
+
+CITY AO Lobito
+names: Lobito
+about: Dal suo porto, alla fine della ferrovia di Benguela, il rame dello Zambia e del Congo parte attraverso l'Atlantico. Una parte della città sta su una lunga lingua di sabbia che ripara la baia.
+
+CITY AG St. John's
+names: Saint John's
+about: Gli inglesi la colonizzarono nel XVII secolo, e più tardi divenne la capitale delle Isole Sottovento britanniche. Fort James sorveglia l'entrata del suo porto.
+
+CITY AR Buenos Aires
+names: Buenos Aires
+about: Pedro de Mendoza la fondò nel 1536, ma fu abbandonata e fondata di nuovo nel 1580. Nel 1810 i suoi abitanti cominciarono la lotta per l'indipendenza dell'Argentina, ed è diventata una delle città più grandi delle Americhe.
+
+CITY AR Córdoba
+names: Córdoba
+about: Fondata nel 1573, ha l'università più antica dell'Argentina, aperta dai gesuiti nel 1613. I suoi edifici gesuiti sono patrimonio dell'umanità.
+
+CITY AR Rosario
+names: Rosario
+about: Qui, sulla riva del Paraná, il generale Belgrano alzò per la prima volta la bandiera argentina nel 1812. Divenne un grande porto del grano, e vi sono nati Che Guevara e Lionel Messi.
+
+CITY AR Mendoza
+names: Mendoza
+about: Fondata nel 1561 ai piedi delle Ande, fu ricostruita dopo che un terremoto l'aveva distrutta nel 1861. Dei canali portano l'acqua ai suoi alberi e ai suoi vigneti, ed è il centro del vino argentino.
+
+CITY AM Yerevan
+names: Erevan; Yerevan
+about: Divenne la capitale dell'Armenia nel 1918, e l'architetto Alexander Tamanian la ridisegnò in pietra vulcanica rosa. Il suo Matenadaran conserva una delle più ricche raccolte di antichi manoscritti del mondo.
+
+CITY AM Gyumri
+names: Gyumri
+about: La seconda città dell'Armenia fu la città-fortezza russa di Alexandropol e più tardi Leninakan. Nel 1988 un terremoto ne distrusse gran parte.
+
+CITY AU Canberra
+names: Canberra
+about: Il luogo fu scelto nel 1908, e il Parlamento vi si riunì per la prima volta nel 1927. Il suo centro è disposto intorno a un lago artificiale.
+
+CITY AU Sydney
+names: Sydney
+about: Qui la Gran Bretagna fondò nel 1788 la sua prima colonia in Australia, come prigione per i condannati. È diventata la città più grande dell'Australia, nota per la sua baia, il suo ponte e il suo teatro dell'opera.
+
+CITY AU Melbourne
+names: Melbourne
+about: Fondata nel 1835, si arricchì con la corsa all'oro degli anni Cinquanta dell'Ottocento. Fu la sede del governo australiano dal 1901 al 1927, mentre si costruiva Canberra.
+
+CITY AU Perth
+names: Perth
+about: Fondata nel 1829 sul fiume Swan, è una delle grandi città più isolate del mondo. Crebbe in fretta dopo che negli anni Novanta dell'Ottocento fu trovato l'oro nell'Australia Occidentale.
+
+CITY AT Vienna
+names: Vienna
+about: Roma aveva qui un accampamento chiamato Vindobona. Gli ottomani assediarono la città due volte, nel 1529 e nel 1683, e nel XIX secolo divennero famosi i suoi caffè e i suoi valzer.
+
+CITY AT Graz
+names: Graz
+about: Il suo centro storico crebbe ai piedi di una collina con un castello, e per un periodo fu una residenza degli Asburgo. È uno dei centri storici meglio conservati dell'Europa centrale.
+
+CITY AT Linz
+names: Linz
+about: Fu un forte romano sul Danubio, e qui l'astronomo Giovanni Keplero lavorò per molti anni. Oggi è nota per le sue acciaierie e per il suo festival di arte elettronica.
+
+CITY AT Salzburg
+names: Salisburgo
+about: I suoi principi-arcivescovi si arricchirono con il sale delle miniere vicine e riempirono la città di chiese barocche. Qui nacque Mozart nel 1756.
+
+CITY AZ Baku
+names: Baku
+about: La sua città vecchia, cinta da mura, ha la Torre della Vergine e il palazzo degli Shirvanshah. Alla fine del XIX secolo i pozzi ne fecero una delle prime città del petrolio del mondo.
+
+CITY AZ Ganja
+names: Ganja
+about: È una delle città più antiche del Caucaso e fu la patria di Nizami, un poeta del XII secolo. Sotto il dominio russo si chiamava Elizavetpol.
+
+CITY BS Nassau
+names: Nassau
+about: Gli inglesi la fondarono come Charles Town nel XVII secolo, e nel 1695 prese il nome attuale da Guglielmo III, del casato di Orange-Nassau. Più tardi fu una base per chi forzava il blocco navale nella guerra civile americana e per i contrabbandieri di rum durante il proibizionismo.
+
+CITY BS Freeport
+names: Freeport
+about: Fu costruita negli anni Cinquanta come zona franca sull'isola di Grand Bahama. Nel 2019 l'uragano Dorian la colpì duramente.
+
+CITY BH Manama
+names: Manama
+about: La tennero i portoghesi e poi i persiani, prima della dinastia Al Khalifa. La sua porta, Bab al-Bahrain, un tempo stava in riva al mare, che da allora lì è stato interrato.
+
+CITY BD Dhaka
+names: Dacca
+about: Il suo forte di Lalbagh fu cominciato da un principe moghul nel 1678 e mai finito. La città divenne la capitale del Pakistan orientale nel 1947 e del Bangladesh nel 1971.
+
+CITY BD Chittagong
+names: Chittagong
+about: Antico porto sul Golfo del Bengala, noto ai mercanti arabi, è il porto principale del Bangladesh. Sulle spiagge a nord della città si demoliscono le vecchie navi per ricavarne il metallo.
+
+CITY BD Khulna
+names: Khulna
+about: Si trova vicino ai Sundarbans, la foresta di mangrovie più grande del mondo, dove vive la tigre del Bengala. Crebbe come porto fluviale per la iuta e i gamberi.
+
+CITY BB Bridgetown
+names: Bridgetown
+about: La fondarono gli inglesi nel 1628. Il suo centro storico e il suo forte sono patrimonio dell'umanità, e il parlamento dell'isola è uno dei più antichi del Commonwealth.
+
+CITY BY Minsk
+names: Minsk
+about: Nominata per la prima volta nel 1067, appartenne per secoli al Granducato di Lituania. Lì vicino nel 1991 fu fondata la Comunità degli Stati Indipendenti, che prese il posto dell'Unione Sovietica.
+
+CITY BY Gomel
+names: Gomel
+about: Qui, sul fiume Sož, ci sono ancora il palazzo e il parco delle famiglie Rumjancev e Paskevič. La città è vicina alla zona contaminata dal disastro di Chernobyl del 1986.
+
+CITY BY Brest
+names: Brest
+about: Quando nel 1941 la Germania invase l'Unione Sovietica, la sua fortezza resistette per settimane. Qui nel 1918 fu firmato il trattato di Brest-Litovsk, che fece uscire la Russia dalla prima guerra mondiale.
+
+CITY BE Brussels
+names: Bruxelles
+about: Crebbe intorno a una cappella su un'isola del fiume Senne, e la sua Grand-Place è circondata dalle case delle corporazioni. È la sede principale dell'Unione europea.
+
+CITY BE Antwerp
+names: Anversa
+about: Nel XVI secolo era il porto più ricco d'Europa, e qui dipinse Rubens. È ancora uno dei porti più grandi d'Europa e un centro mondiale del commercio di diamanti.
+
+CITY BE Ghent
+names: Gand
+about: Nel Medioevo era una delle città più grandi a nord delle Alpi, ricca grazie ai tessuti. Nella sua cattedrale si trova il Polittico dell'Agnello Mistico dei fratelli Van Eyck.
+
+CITY BE Liège
+names: Liegi
+about: Per otto secoli fu la capitale di un principato vescovile. Con la rivoluzione industriale divenne un centro del carbone e dell'acciaio.
+
+CITY BZ Belmopan
+names: Belmopan
+about: Fu progettata come una piccola città giardino sulle colline, e il governo vi si trasferì nel 1970. È una delle capitali più piccole delle Americhe.
+
+CITY BZ Belize City
+names: Belize City
+about: Nacque da un insediamento di taglialegna britannici, che tagliavano mogano e legno per tingere i tessuti. Fu la capitale fino al 1970 ed è ancora la città più grande e il porto principale del Belize.
+
+CITY BJ Porto-Novo
+names: Porto-Novo
+about: Fu la capitale del piccolo regno di Hogbonou, prima che la Francia ne facesse la capitale della sua colonia del Dahomey. L'antico palazzo reale è oggi un museo.
+
+CITY BJ Cotonou
+names: Cotonou
+about: Era un villaggio di pescatori, ed è diventata la città più grande e il porto principale del Benin. Qui lavorano il presidente e la maggior parte dei ministeri, e il suo mercato Dantokpa è uno dei più grandi dell'Africa occidentale.
+
+CITY BJ Parakou
+names: Parakou
+about: Città di mercato nel nord, crebbe come capolinea della ferrovia da Cotonou. È un crocevia dei commerci con il Niger e la Nigeria.
+
+CITY BT Thimphu
+names: Thimphu
+about: Divenne la capitale nel 1961, intorno al Tashichho Dzong, una fortezza che ospita sia il governo sia i monaci. Un gigantesco Buddha di bronzo guarda la valle dall'alto.
+
+CITY BO Sucre
+names: Sucre
+about: Gli spagnoli la fondarono nel 1538 con il nome di La Plata, e divenne la sede di un tribunale reale e di un'università. Prende il nome da Antonio José de Sucre, un eroe dell'indipendenza.
+
+CITY BO La Paz
+names: La Paz
+about: Fondata nel 1548, si trova in un profondo canyon sotto l'altopiano, dominata dalla cima innevata dell'Illimani. È la sede di governo più alta del mondo, e delle funivie la collegano a El Alto.
+
+CITY BO Santa Cruz
+names: Santa Cruz
+about: Fondata nel XVI secolo, fu una cittadina isolata finché negli anni Cinquanta la raggiunsero le strade e una ferrovia. Oggi è la città più grande della Bolivia e il centro della sua agricoltura e del suo gas.
+
+CITY BO Cochabamba
+names: Cochabamba
+about: Si trova in una valle fertile e fu a lungo detta il granaio della Bolivia. Un'enorme statua di Cristo si alza su una collina sopra la città.
+
+CITY BA Sarajevo
+names: Sarajevo
+about: La fondarono gli ottomani nel XV secolo, e di quel tempo è il suo vecchio bazar, la Baščaršija. Nel 1984 ospitò le Olimpiadi invernali, e durante la guerra degli anni Novanta fu assediata per quasi quattro anni.
+
+CITY BA Banja Luka
+names: Banja Luka
+about: Città ottomana sul fiume Vrbas, è la più grande della Republika Srpska. La sua moschea Ferhadija, distrutta nel 1993, è stata ricostruita e riaperta nel 2016.
+
+CITY BA Mostar
+names: Mostar
+about: Il suo nome viene dai guardiani del suo ponte. Il Ponte Vecchio, costruito dagli ottomani nel 1566, fu distrutto nel 1993 e ricostruito nel 2004.
+
+CITY BW Gaborone
+names: Gaborone
+about: Prende il nome dal capo Gaborone del popolo tlokwa. Da piccolo villaggio è diventata una delle città dell'Africa che crescono più in fretta.
+
+CITY BW Francistown
+names: Francistown
+about: Crebbe negli anni Novanta dell'Ottocento con una corsa all'oro e prende il nome da Daniel Francis, un cercatore britannico. È la seconda città più grande del Botswana.
+
+CITY BR Brasília
+names: Brasilia
+about: Il presidente Juscelino Kubitschek la fece costruire in meno di quattro anni lontano dalla costa, per sviluppare l'interno del paese. Nel 1960 prese il posto di Rio de Janeiro come capitale.
+
+CITY BR São Paulo
+names: San Paolo
+about: I gesuiti la fondarono come missione nel 1554. Il caffè e poi l'industria ne fecero la città più grande del Brasile e una delle più grandi del mondo.
+
+CITY BR Rio de Janeiro
+names: Rio de Janeiro
+about: I marinai portoghesi arrivarono nel gennaio del 1502 e presero la baia per la foce di un fiume: da qui il nome della città, "fiume di gennaio". Fu la capitale del Brasile fino al 1960, e la domina la statua del Cristo Redentore.
+
+CITY BR Belo Horizonte
+names: Belo Horizonte
+about: Fu una delle prime città del Brasile costruite secondo un piano, negli anni Novanta dell'Ottocento, come nuova capitale dello Stato di Minas Gerais. Nel suo quartiere di Pampulha si trovano i primi edifici famosi di Oscar Niemeyer.
+
+CITY BN Bandar Seri Begawan
+names: Bandar Seri Begawan
+about: Si chiamò Brunei Town fino al 1970, quando prese il nome attuale in onore del padre del sultano. La sua moschea dalla cupola d'oro si alza sopra una laguna artificiale.
+
+CITY BG Sofia
+names: Sofia
+about: Divenne la capitale della Bulgaria nel 1879, poco dopo la fine del dominio ottomano. La cattedrale di Aleksandr Nevskij, con le sue cupole d'oro, ricorda i soldati russi morti in quella guerra.
+
+CITY BG Plovdiv
+names: Plovdiv
+about: È una delle città d'Europa abitate da più tempo senza interruzione. La conquistò Filippo II di Macedonia, che la chiamò Filippopoli, e nella città vecchia è stato riportato alla luce un teatro romano.
+
+CITY BG Varna
+names: Varna
+about: Qui, sul Mar Nero, sorgeva la colonia greca di Odessos. Una necropoli vicino alla città conteneva alcuni degli oggetti d'oro più antichi del mondo, vecchi di più di seimila anni.
+
+CITY BF Ouagadougou
+names: Ouagadougou
+about: Dal XV secolo fu la sede del Mogho Naba, il re dei mossi. La Francia ne fece la capitale della sua colonia dell'Alto Volta.
+
+CITY BF Bobo-Dioulasso
+names: Bobo-Dioulasso
+about: Il suo nome significa "casa dei bobo e dei dioula", i mercanti che commerciavano qui. La sua Grande Moschea, costruita in terra nel 1880, è un bell'esempio dello stile del Sahel.
+
+CITY BI Gitega
+names: Gitega
+about: I tedeschi vi trasferirono la loro amministrazione nel 1912 e tracciarono la città, vicino alla corte reale. Il suo Museo Nazionale conserva oggetti dell'antico regno, famoso per i suoi tamburi sacri.
+
+CITY BI Bujumbura
+names: Bujumbura
+about: La fondarono i tedeschi come posto militare sul Lago Tanganica alla fine del XIX secolo. Fu la capitale fino al 2019 ed è ancora la città più grande e il porto principale.
+
+CITY KH Phnom Penh
+names: Phnom Penh
+about: La leggenda dice che una donna di nome Penh trovò nel fiume delle statue del Buddha e costruì per loro un santuario su una collina, che diede il nome alla città. Divenne la capitale nel XV secolo e poi di nuovo sotto il dominio francese, negli anni Sessanta dell'Ottocento.
+
+CITY KH Siem Reap
+names: Siem Reap
+about: È la città più vicina ai templi di Angkor, tra cui Angkor Wat, il monumento religioso più grande del mondo. Il suo nome significa "sconfitta del Siam".
+
+CITY CM Yaoundé
+names: Yaoundé
+about: Divenne la capitale del Camerun francese dopo la prima guerra mondiale. È costruita su sette colline, tra cui il monte Fébé.
+
+CITY CM Douala
+names: Douala
+about: Fu la prima capitale della colonia tedesca del Kamerun. Oggi è la città più grande e il porto principale del Camerun, sull'estuario del fiume Wouri.
+
+CITY CM Garoua
+names: Garoua
+about: La fondarono coloni fulani nel XIX secolo sul fiume Benue. Un tempo, nella stagione delle piogge, le barche portavano da qui il cotone lungo il fiume fino in Nigeria.
+
+CITY CA Ottawa
+names: Ottawa
+about: Cominciò come Bytown, un campo per i costruttori del canale Rideau negli anni Venti dell'Ottocento. Gli edifici del Parlamento sorgono su una collina sopra il fiume Ottawa.
+
+CITY CA Toronto
+names: Toronto
+about: Cominciò nel 1793 come la città britannica di York e prese il nome attuale nel 1834. È la città più grande del Canada e una delle più multiculturali del mondo.
+
+CITY CA Montreal
+names: Montréal
+about: Fu fondata nel 1642 su un'isola del fiume San Lorenzo, ai piedi della collina del Mont Royal. È una delle più grandi città di lingua francese del mondo.
+
+CITY CA Vancouver
+names: Vancouver
+about: Prende il nome dal navigatore George Vancouver e crebbe quando nel 1887 la raggiunse la ferrovia che attraversa il Canada. È il porto più grande del Canada, tra le montagne e il Pacifico.
+
+CITY CV Praia
+names: Praia
+about: Divenne la capitale nel 1770 al posto di Ribeira Grande, la prima città delle isole, dopo che i pirati l'avevano attaccata.
+
+CITY CV Mindelo
+names: Mindelo
+about: Nel XIX secolo il suo porto profondo ne fece una stazione di carbone per le navi che attraversavano l'Atlantico. È nota per la sua musica e il suo carnevale, e qui visse la cantante Cesária Évora.
+
+CITY CF Bangui
+names: Bangui
+about: Prende il nome dalle rapide del fiume Ubangi, sulla cui riva si trova. È la città più grande e il principale porto fluviale di un paese senza coste.
+
+CITY TD N'Djamena
+names: N'Djamena
+about: La fondarono i francesi nel 1900, dopo aver sconfitto lì vicino il signore della guerra Rabih az-Zubayr. Di fronte, sull'altra riva del fiume, c'è il Camerun.
+
+CITY TD Moundou
+names: Moundou
+about: La seconda città del Ciad si trova sul fiume Logone, nel verde sud. È nota per la sua fabbrica di birra e la sua industria del cotone.
+
+CITY CL Santiago
+names: Santiago; Santiago del Cile
+about: Crebbe intorno alla collina di Santa Lucía, dove Valdivia costruì un forte. Più di un terzo dei cileni vive oggi nella città e nella sua regione.
+
+CITY CL Concepción
+names: Concepción
+about: Fondata nel 1550, fu spostata dove si trova oggi dopo un terremoto e uno tsunami nel 1751. Nel 2010 la scosse di nuovo un forte terremoto.
+
+CITY CL Antofagasta
+names: Antofagasta
+about: Appartenne alla Bolivia finché il Cile la prese nella guerra del Pacifico. Crebbe come porto per il salnitro e il rame del deserto di Atacama.
+
+CITY CN Beijing
+names: Pechino
+about: Fu la capitale di Kublai Khan, che la chiamò Khanbaliq, e degli imperatori Ming e Qing. Nel suo centro si trovano il Tempio del Cielo e piazza Tienanmen.
+
+CITY CN Shanghai
+names: Shanghai
+about: Cittadina di pescatori e di mercanti, fu aperta al commercio straniero nel 1842 ed è diventata la città più grande della Cina. Lungo il fiume, sul Bund, si allineano gli edifici di quel tempo.
+
+CITY CN Guangzhou
+names: Canton; Guangzhou
+about: In cinese si chiama Guangzhou, e per molto tempo fu l'unico porto della Cina aperto ai mercanti europei. La sua fiera commerciale si tiene dal 1957.
+
+CITY CN Wuhan
+names: Wuhan
+about: Nacque dall'unione di tre città, dove il fiume Han incontra il Fiume Azzurro. Qui nel 1911 cominciò la rivolta che mise fine alla dinastia Qing.
+
+CITY CO Bogotá
+names: Bogotà
+about: Gonzalo Jiménez de Quesada la fondò nel 1538 nella terra dei muisca. Fu la capitale del vicereame della Nuova Granada e più tardi della Grande Colombia.
+
+CITY CO Medellín
+names: Medellín
+about: Da città coloniale divenne il centro industriale della Colombia, noto per i suoi tessuti. Un tempo temuta per il suo cartello della droga, è stata rinnovata con funivie che collegano i quartieri sulle colline.
+
+CITY CO Cali
+names: Cali
+about: Fondata nel 1536, si arricchì con la canna da zucchero della valle del Cauca. Si definisce la capitale mondiale della salsa.
+
+CITY CO Barranquilla
+names: Barranquilla
+about: Crebbe nel XIX secolo come porto vicino alla foce del fiume Magdalena. Il suo carnevale è uno dei più grandi del mondo.
+
+CITY KM Moroni
+names: Moroni
+about: Antica città di mercanti arabi sull'isola di Grande Comore, ha una Moschea del Venerdì del XV secolo. Prese il posto di Dzaoudzi, a Mayotte, come capitale delle isole, secondo una decisione del 1958.
+
+CITY CR San José
+names: San José
+about: Divenne la capitale nel 1823, dopo una breve guerra civile con la capitale precedente, Cartago. Nel 1884 fu una delle prime città del mondo con l'illuminazione elettrica nelle strade.
+
+CITY CR Limón
+names: Limón
+about: Qui Colombo gettò l'ancora nel 1502, durante il suo ultimo viaggio. Crebbe come porto delle banane, e molti dei suoi abitanti discendono dai lavoratori giamaicani che costruirono la ferrovia.
+
+CITY HR Zagreb
+names: Zagabria
+about: Divenne la capitale della Croazia indipendente nel 1991. La sua cattedrale domina l'antica città alta, che si raggiunge con una delle funicolari più corte del mondo.
+
+CITY HR Split
+names: Spalato
+about: Crebbe dentro il palazzo che l'imperatore romano Diocleziano si fece costruire intorno al 300 per la vecchiaia. Ancora oggi c'è chi vive e lavora tra le sue mura.
+
+CITY HR Rijeka
+names: Fiume; Rijeka
+about: Il porto principale della Croazia, in croato Rijeka, appartenne a lungo all'Ungheria e dopo la prima guerra mondiale fu per breve tempo lo Stato libero di Fiume. Qui negli anni Sessanta dell'Ottocento fu sviluppato il siluro.
+
+CITY CU Havana
+names: L'Avana
+about: Gli spagnoli la fondarono dove si trova oggi nel 1519 e la difesero con grandi fortezze come il Morro. La sua città vecchia è famosa per le strade coloniali e le vecchie auto americane.
+
+CITY CU Santiago de Cuba
+names: Santiago di Cuba
+about: Fu la capitale di Cuba nel XVI secolo, prima dell'Avana, e qui nel 1953 Fidel Castro cominciò la sua rivoluzione con un assalto alla caserma Moncada. È nota come una delle culle della musica cubana.
+
+CITY CU Camagüey
+names: Camagüey
+about: Si dice che le sue strade tortuose siano state tracciate così per confondere i pirati. È nota per le sue grandi giare di terracotta, i tinajones.
+
+CITY CY Nicosia
+names: Nicosia
+about: È la capitale di Cipro dal X secolo. Nel XVI secolo i veneziani la circondarono di mura a forma di stella.
+
+CITY CY Limassol
+names: Limassol
+about: Nel suo castello Riccardo Cuor di Leone sposò Berengaria di Navarra nel 1191. Oggi è la seconda città di Cipro e il suo porto principale.
+
+CITY CZ Prague
+names: Praga
+about: Crebbe sotto il suo castello, uno dei più grandi del mondo, in un'ansa della Moldava. Qui ebbero luogo sia la Primavera di Praga del 1968 sia la Rivoluzione di velluto del 1989.
+
+CITY CZ Brno
+names: Brno
+about: È il capoluogo della Moravia, e qui Gregor Mendel scoprì le leggi dell'ereditarietà coltivando piselli nel giardino di un monastero. La sua Villa Tugendhat, di Mies van der Rohe, è patrimonio dell'umanità.
+
+CITY CZ Ostrava
+names: Ostrava
+about: Divenne il centro del carbone e dell'acciaio della Cecoslovacchia. Le sue vecchie ferriere di Dolní Vítkovice sono oggi un centro culturale.
+
+CITY DK Copenhagen
+names: Copenaghen
+about: Nel 1167 il vescovo Absalon costruì qui un castello, dove oggi si trova il parlamento. Il suo nome significa "porto dei mercanti", e nel XV secolo divenne la capitale della Danimarca.
+
+CITY DK Aarhus
+names: Aarhus
+about: La fondarono i vichinghi nell'VIII secolo alla foce di un fiume. È la seconda città della Danimarca, e il suo museo all'aperto mostra com'erano un tempo le città danesi.
+
+CITY DK Odense
+names: Odense
+about: È una delle città più antiche della Danimarca e prende il nome dal dio Odino. Qui nacque Hans Christian Andersen nel 1805.
+
+CITY DK Aalborg
+names: Aalborg
+about: Nel Medioevo crebbe sul Limfjord come città del commercio delle aringhe. Per più di un secolo e mezzo qui si è distillata la sua acquavite.
+
+CITY DJ Djibouti
+names: Gibuti; Djibouti
+about: La fondarono i francesi nel 1888 su una penisola di corallo, e presto divenne la capitale della loro colonia. Il suo porto è il principale sbocco al mare dell'Etiopia.
+
+CITY DM Roseau
+names: Roseau
+about: Si trova alla foce del fiume Roseau, ai piedi di verdi montagne vulcaniche. Nel 2017 l'uragano Maria danneggiò la maggior parte dei suoi edifici.
+
+CITY DO Santo Domingo
+names: Santo Domingo
+about: La fondò nel 1496 Bartolomeo Colombo, fratello di Cristoforo. Sotto il dittatore Trujillo, dal 1936 al 1961, si chiamò Ciudad Trujillo.
+
+CITY DO Santiago
+names: Santiago de los Caballeros
+about: Fondata nel 1495, è la seconda città della Repubblica Dominicana e il centro delle sue terre del tabacco. La domina un monumento agli eroi della guerra contro la Spagna.
+
+CITY CD Kinshasa
+names: Kinshasa
+about: Negli anni Venti divenne la capitale del Congo belga. Oggi è una delle città più grandi dell'Africa e la più grande città di lingua francese del mondo.
+
+CITY CD Lubumbashi
+names: Lubumbashi
+about: La fondarono i belgi nel 1910 come Élisabethville, il centro delle miniere di rame del Katanga. Nel 1960, quando la provincia cercò di staccarsi, fu la capitale del Katanga.
+
+CITY CD Mbuji-Mayi
+names: Mbuji-Mayi
+about: Crebbe intorno alle miniere di diamanti della regione del Kasai, tra le più grandi fonti di diamanti industriali del mondo.
+
+CITY CD Kisangani
+names: Kisangani
+about: Henry Morton Stanley raggiunse quest'ansa del fiume Congo nel 1877, e la città si chiamò Stanleyville. Le barche da Kinshasa possono risalire il fiume fin qui.
+
+CITY TL Dili
+names: Dili
+about: I portoghesi ne fecero la capitale della loro colonia nel 1769. Nel 1999 gran parte della città fu bruciata nelle violenze dopo il voto per l'indipendenza.
+
+CITY EC Quito
+names: Quito
+about: Fu una capitale settentrionale dell'Impero inca, prima che gli spagnoli vi fondassero la loro città nel 1534. Nel 1978 il suo centro storico fu tra i primi due dichiarati patrimonio dell'umanità.
+
+CITY EC Guayaquil
+names: Guayaquil
+about: Gli spagnoli la fondarono negli anni Trenta del Cinquecento sul fiume Guayas, e divenne il porto principale e la città più grande dell'Ecuador. Qui nel 1822 si incontrarono Simón Bolívar e José de San Martín.
+
+CITY EC Cuenca
+names: Cuenca
+about: Gli spagnoli la costruirono sulle rovine di Tomebamba, una città inca, e il suo centro coloniale è patrimonio dell'umanità. In questa zona si intrecciano i cappelli di Panama.
+
+CITY EG Cairo
+names: Il Cairo
+about: Saladino ne costruì la cittadella nel XII secolo, e al suo margine si trovano le piramidi di Giza. È la città più grande dell'Africa e del mondo arabo.
+
+CITY EG Alexandria
+names: Alessandria d'Egitto; Alessandria
+about: Alessandro Magno la fondò nel 331 a.C., e il suo faro e la sua biblioteca erano famosi in tutto il mondo antico. Da qui Cleopatra governò l'Egitto.
+
+CITY EG Luxor
+names: Luxor
+about: Sorge dove un tempo c'era Tebe, la capitale dei faraoni del Nuovo Regno. Qui si trovano i templi di Karnak e di Luxor, e sull'altra riva del Nilo c'è la Valle dei Re.
+
+CITY SV San Salvador
+names: San Salvador
+about: Gli spagnoli la fondarono nel 1525, e dopo i terremoti è stata ricostruita molte volte. Qui nel 1980 l'arcivescovo Óscar Romero fu ucciso mentre diceva messa.
+
+CITY SV Santa Ana
+names: Santa Ana
+about: La seconda città di El Salvador si arricchì con il caffè, che pagò la sua cattedrale gotica e il suo teatro. Lì vicino si trovano le rovine maya di Tazumal.
+
+CITY SV San Miguel
+names: San Miguel
+about: Fondata nel 1530 vicino al vulcano che porta lo stesso nome, è la città principale dell'est del paese. Il suo carnevale, ogni novembre, è uno dei più grandi dell'America centrale.
+
+CITY GQ Ciudad de la Paz
+names: Ciudad de la Paz
+about: Fu cominciata negli anni Duemila sulla terraferma, con il nome di Oyala. I nuovi edifici del governo si alzano tra le foreste dell'interno.
+
+CITY GQ Malabo
+names: Malabo
+about: Negli anni Venti dell'Ottocento i britannici la usarono come base contro la tratta degli schiavi e la chiamarono Port Clarence. Sotto la Spagna era Santa Isabel, e fu la capitale fino al 2026.
+
+CITY GQ Bata
+names: Bata
+about: La città più grande della terraferma è un porto sul Golfo di Guinea. È cresciuta in fretta da quando è stato trovato il petrolio.
+
+CITY ER Asmara
+names: Asmara
+about: L'Italia ne fece la capitale della sua colonia nel 1897 e la trasformò in una città moderna. Nel 2017 è diventata patrimonio dell'umanità.
+
+CITY ER Massawa
+names: Massaua
+about: Antico porto sul Mar Rosso, fu governata dagli ottomani e dall'Egitto, prima che l'Italia ne facesse la prima capitale della sua colonia. La guerra d'indipendenza la danneggiò gravemente.
+
+CITY EE Tallinn
+names: Tallinn
+about: La conquistarono i crociati danesi nel 1219, e il suo nome forse significa "città danese". Il suo centro storico è uno dei borghi medievali meglio conservati dell'Europa settentrionale.
+
+CITY EE Tartu
+names: Tartu
+about: Qui si trova l'università più antica dell'Estonia, fondata nel 1632 dal re svedese Gustavo Adolfo. È considerata il centro intellettuale del paese.
+
+CITY EE Narva
+names: Narva
+about: Si trova sul confine con la Russia, di fronte alla fortezza russa di Ivangorod, sull'altra riva del fiume. Qui nel 1700 gli svedesi sconfissero l'esercito di Pietro il Grande.
+
+CITY SZ Mbabane
+names: Mbabane
+about: Si trova sulle colline vicino al confine con il Sudafrica e crebbe dagli anni Ottanta dell'Ottocento intorno a un emporio. Si dice che prenda il nome da un capo locale, Mbabane Kunene.
+
+CITY SZ Manzini
+names: Manzini
+about: La città più grande dell'Eswatini fu il centro amministrativo, con il nome di Bremersdorp, fino al 1902. È il centro dell'industria e del commercio del paese.
+
+CITY ET Addis Ababa
+names: Addis Abeba
+about: L'imperatore Menelik II la fondò nel 1886, in un luogo con sorgenti calde. Il suo Museo Nazionale conserva le ossa di Lucy, un'antenata dell'uomo che visse più di tre milioni di anni fa.
+
+CITY ET Dire Dawa
+names: Dire Daua
+about: Fu fondata nel 1902, quando la ferrovia da Gibuti raggiunse la zona. È una delle città più grandi dell'Etiopia.
+
+CITY ET Gondar
+names: Gondar
+about: L'imperatore Fasilides ne fece la sua capitale nel 1636, e i castelli del suo recinto reale sono ancora in piedi. Rimase la capitale dell'Etiopia per circa due secoli.
+
+CITY FJ Suva
+names: Suva
+about: Divenne la capitale delle Figi nel 1882. Qui ha la sua sede principale l'Università del Sud Pacifico, che appartiene a una dozzina di paesi insulari.
+
+CITY FJ Lautoka
+names: Lautoka
+about: È detta la Città dello Zucchero per il suo grande zuccherificio. Si trova sull'arida costa occidentale di Viti Levu.
+
+CITY FI Helsinki
+names: Helsinki
+about: Lo zar di Russia ne fece la capitale del Granducato di Finlandia nel 1812, e il suo centro fu ricostruito in stile neoclassico. La fortezza marittima di Suomenlinna sorveglia il suo porto.
+
+CITY FI Tampere
+names: Tampere
+about: Costruita tra due laghi, divenne la principale città industriale della Finlandia: le rapide che li uniscono muovevano le sue fabbriche. È detta la Manchester della Finlandia.
+
+CITY FI Turku
+names: Turku
+about: La città più antica della Finlandia ne fu la capitale fino al 1812. Il suo castello e la sua cattedrale sono del Medioevo.
+
+CITY FI Oulu
+names: Oulu
+about: Fondata nel 1605 alla foce del fiume Oulu, si arricchì con il commercio del catrame. Oggi è un centro della tecnologia.
+
+CITY FR Paris
+names: Parigi
+about: Nacque su un'isola della Senna, dove si trova Notre-Dame, e i romani la chiamavano Lutezia. È stata la capitale della Francia per la maggior parte degli ultimi mille anni.
+
+CITY FR Marseille
+names: Marsiglia
+about: La fondarono i greci di Focea intorno al 600 a.C., ed è così la città più antica della Francia. L'inno nazionale francese prende il nome dai volontari che nel 1792 marciarono da qui a Parigi.
+
+CITY FR Lyon
+names: Lione
+about: I romani la fondarono come Lugdunum nel 43 a.C., e divenne la capitale della Gallia. Erano famosi i suoi tessitori di seta, e qui i fratelli Lumière girarono alcuni dei primi film.
+
+CITY FR Toulouse
+names: Tolosa
+about: Per i suoi edifici di mattoni rossi è detta "la città rosa". È il centro dell'industria aeronautica europea, dove si montano gli aerei Airbus.
+
+CITY GA Libreville
+names: Libreville
+about: Nel 1839 la Francia firmò un trattato con i capi locali per costruire una base sull'estuario. La città divenne la capitale del Gabon con l'indipendenza, nel 1960.
+
+CITY GA Port-Gentil
+names: Port-Gentil
+about: Costruita su un'isola alla foce del fiume Ogooué, è il centro dell'industria petrolifera del Gabon. Prende il nome da Émile Gentil, un governatore coloniale francese.
+
+CITY GM Banjul
+names: Banjul
+about: La fondarono i britannici nel 1816 sull'isola di St Mary come base contro la tratta degli schiavi. È una delle capitali più piccole dell'Africa.
+
+CITY GE Tbilisi
+names: Tbilisi
+about: È la capitale della Georgia dal VI secolo, e molte volte l'hanno distrutta gli invasori, tra cui i mongoli e i persiani. La sua città vecchia si trova ai piedi della fortezza di Narikala.
+
+CITY GE Batumi
+names: Batumi
+about: Il principale porto georgiano sul Mar Nero appartenne agli ottomani fino al 1878. Un tempo da qui partiva per l'estero il petrolio di Baku.
+
+CITY GE Kutaisi
+names: Kutaisi
+about: Fu la capitale dell'antica Colchide, dove si svolge la leggenda greca del vello d'oro. Nel 1106 il re Davide il Costruttore fondò lì vicino il monastero di Gelati.
+
+CITY DE Berlin
+names: Berlino
+about: Nacque da due città di mercanti sulla Sprea e divenne la capitale della Prussia e poi dell'Impero tedesco. Dal 1990 è la capitale della Germania riunificata.
+
+CITY DE Hamburg
+names: Amburgo
+about: Fece parte della Lega anseatica ed è diventata il porto più grande della Germania, sull'Elba. Ha più ponti di Venezia.
+
+CITY DE Munich
+names: Monaco di Baviera; Monaco
+about: La fondarono dei monaci, e il suo nome significa "presso i monaci". Da qui la famiglia Wittelsbach governò la Baviera, e l'Oktoberfest nacque da un matrimonio reale nel 1810.
+
+CITY DE Frankfurt
+names: Francoforte; Francoforte sul Meno
+about: Qui i re tedeschi venivano eletti e più tardi incoronati, e nella sua chiesa di San Paolo si riunì nel 1848 il primo parlamento tedesco. È la sede della Banca centrale europea.
+
+CITY GH Accra
+names: Accra
+about: La fondò il popolo dei ga, e divenne la capitale della Costa d'Oro nel 1877. Qui nel 1957 Kwame Nkrumah proclamò l'indipendenza del Ghana.
+
+CITY GH Kumasi
+names: Kumasi
+about: Fu la capitale dell'Impero ashanti, e qui si conserva lo Sgabello d'oro, il simbolo della nazione ashanti. Il suo mercato Kejetia è uno dei più grandi dell'Africa occidentale.
+
+CITY GH Tamale
+names: Tamale
+about: La città più grande del Ghana settentrionale è il capoluogo della Regione Settentrionale e un centro del popolo dagomba. Dal XX secolo è cresciuta in fretta.
+
+CITY GR Athens
+names: Atene
+about: Nel V secolo a.C. fu la culla della democrazia e la città di Socrate e di Platone. Divenne la capitale della Grecia moderna nel 1834.
+
+CITY GR Thessaloniki
+names: Salonicco
+about: Fondata nel 315 a.C. con il nome di una sorella di Alessandro Magno, fu la seconda città dell'Impero bizantino. Qui nacque Atatürk nel 1881.
+
+CITY GR Patras
+names: Patrasso
+about: Antico porto sul golfo di Corinto, è la città dove si dice sia morto sant'Andrea. Il suo carnevale è il più grande della Grecia.
+
+CITY GR Heraklion
+names: Heraklion; Candia
+about: La città più grande di Creta si trova vicino a Cnosso, il grande palazzo dei minoici. I veneziani la fortificarono e la chiamarono Candia.
+
+CITY GD St. George's
+names: Saint George's
+about: La fondarono i francesi nel XVII secolo, e all'inizio del XVIII costruirono sopra il porto il forte che poi si chiamò Fort George. Vecchi magazzini si allineano lungo il suo porto interno, il Carenage.
+
+CITY GT Guatemala City
+names: Città del Guatemala
+about: Fu la capitale della Capitaneria generale del Guatemala, che governava la maggior parte dell'America centrale. I terremoti la danneggiarono gravemente nel 1917 e di nuovo nel 1976.
+
+CITY GT Quetzaltenango
+names: Quetzaltenango
+about: Nota con il suo nome maya, Xela, è la seconda città del Guatemala, in alto tra le montagne. Lì vicino nel 1524 i conquistatori spagnoli sconfissero i maya quiché.
+
+CITY GN Conakry
+names: Conakry
+about: Crebbe come porto della colonia francese e divenne la capitale della Guinea con l'indipendenza, nel 1958. Da qui parte la bauxite, il minerale da cui si ricava l'alluminio.
+
+CITY GN Nzérékoré
+names: Nzérékoré
+about: È la città più grande della regione delle foreste, nel sud-est, vicino ai confini con la Liberia e la Costa d'Avorio. È un mercato per il caffè e l'olio di palma.
+
+CITY GW Bissau
+names: Bissau
+about: Divenne la capitale della Guinea portoghese nel 1941. Nel 1959 uno sciopero dei suoi portuali fu represso con la forza, e anche da lì nacque la guerra d'indipendenza.
+
+CITY GY Georgetown
+names: Georgetown
+about: I britannici la fondarono nel 1781, gli olandesi più tardi la chiamarono Stabroek, e nel 1812 prese il nome attuale dal re Giorgio III.
+
+CITY HT Port-au-Prince
+names: Port-au-Prince
+about: I francesi la fondarono nel 1749, e nel 1770 divenne la capitale della loro colonia di Saint-Domingue. Dal 1804 è la capitale di Haiti indipendente.
+
+CITY HT Cap-Haïtien
+names: Cap-Haïtien
+about: Con il nome di Cap-Français fu la città più ricca della colonia francese e la sua prima capitale. Su una montagna vicina il re Henri Christophe costruì la Citadelle Laferrière.
+
+CITY HN Tegucigalpa
+names: Tegucigalpa
+about: Divenne la capitale dell'Honduras nel 1880. Il suo aeroporto tra le colline, Toncontín, fu a lungo noto come uno dei più pericolosi del mondo.
+
+CITY HN San Pedro Sula
+names: San Pedro Sula
+about: Gli spagnoli la fondarono nel 1536, e tra le piantagioni di banane del nord divenne il centro industriale dell'Honduras.
+
+CITY HU Budapest
+names: Budapest
+about: Il suo Parlamento sul Danubio è uno dei più grandi d'Europa. Qui nel 1896 aprì la prima metropolitana del continente europeo.
+
+CITY HU Debrecen
+names: Debrecen
+about: La seconda città dell'Ungheria fu una roccaforte della Riforma, detta la Roma calvinista. Qui nel 1849 l'Ungheria dichiarò la sua indipendenza dagli Asburgo.
+
+CITY HU Szeged
+names: Seghedino; Szeged
+about: Si trova sul fiume Tibisco e fu ricostruita dopo una grande alluvione nel 1879. È famosa per la sua paprica e il suo salame.
+
+CITY IS Reykjavík
+names: Reykjavík
+about: Si dice che Ingólfur Arnarson, il primo colono scandinavo, si sia stabilito qui intorno all'874. Rimase una cittadina di mercanti fino al XIX secolo, e oggi la maggior parte degli islandesi vive qui o nei dintorni.
+
+CITY IS Akureyri
+names: Akureyri
+about: Si trova in fondo a un lungo fiordo del nord, vicino al Circolo polare artico. È la città più grande fuori dal sud-ovest del paese.
+
+CITY IN New Delhi
+names: Nuova Delhi; Delhi
+about: Fu costruita accanto all'antica città di Delhi, dopo che nel 1911 i britannici avevano deciso di trasferire qui la loro capitale da Calcutta. L'India Gate e il palazzo presidenziale si trovano ai due capi del suo grande viale.
+
+CITY IN Mumbai
+names: Mumbai
+about: Sette isole furono unite riempiendo il mare che le separava, dopo che nel 1661 il Portogallo le aveva date all'Inghilterra. È la casa del cinema indiano e della borsa più antica del paese.
+
+CITY IN Kolkata
+names: Calcutta
+about: La fondò nel 1690 la Compagnia britannica delle Indie orientali, e fu la capitale dell'India britannica fino al 1911. Qui nacque il poeta Rabindranath Tagore.
+
+CITY IN Bengaluru
+names: Bangalore
+about: La fondò nel 1537 un capo locale, Kempe Gowda, e divenne nota come una città giardino dal clima mite. Oggi è il centro dell'industria tecnologica indiana.
+
+CITY ID Jakarta
+names: Giacarta
+about: Nel 1619 la Compagnia olandese delle Indie orientali ne fece il centro dei suoi commerci in Asia. Qui l'Indonesia dichiarò la sua indipendenza nel 1945.
+
+CITY ID Surabaya
+names: Surabaya
+about: In questo porto nell'est di Giava, nel novembre del 1945, ci fu una battaglia feroce tra i combattenti indonesiani e le truppe britanniche, che il paese ricorda nel Giorno degli Eroi.
+
+CITY ID Medan
+names: Medan
+about: Crebbe alla fine del XIX secolo come centro delle piantagioni di tabacco di Sumatra. È la città più grande dell'Indonesia fuori da Giava.
+
+CITY ID Makassar
+names: Makassar
+about: Da qui il sultanato di Gowa commerciava in spezie in tutte le isole orientali, finché negli anni Sessanta del Seicento la presero gli olandesi. È la città più grande di Sulawesi.
+
+CITY IR Tehran
+names: Teheran
+about: Era un villaggio vicino all'antica città di Rey, prima di diventare la capitale dell'Iran. Nel 1971 alla sua entrata occidentale fu costruita la Torre Azadi.
+
+CITY IR Mashhad
+names: Mashhad
+about: Crebbe intorno al santuario dell'imam Reza, che morì qui nell'818, ed è una delle città più sante dell'islam sciita. Ogni anno la visitano milioni di pellegrini.
+
+CITY IR Isfahan
+names: Isfahan; Ispahan
+about: Lo scià Abbas il Grande ne fece la capitale della Persia nel 1598 e costruì la sua grande piazza e le sue moschee. Un detto persiano la chiamava "la metà del mondo".
+
+CITY IR Tabriz
+names: Tabriz
+about: Fu una capitale dell'Ilkhanato mongolo e la prima capitale dei safavidi. Il suo bazar coperto è uno dei più grandi del mondo.
+
+CITY IQ Baghdad
+names: Baghdad
+about: Sotto i califfi abbasidi fu una delle città più grandi e più colte del mondo, con la sua Casa della Sapienza. I mongoli la saccheggiarono nel 1258.
+
+CITY IQ Mosul
+names: Mosul
+about: Si trova sul Tigri, di fronte alle rovine di Ninive, la capitale dell'Assiria. Lo Stato Islamico la tenne dal 2014 al 2017, e gran parte della sua città vecchia fu distrutta.
+
+CITY IQ Basra
+names: Bassora
+about: La fondarono i conquistatori arabi nel 636, ed è il porto principale dell'Iraq, sul fiume che nasce dove si incontrano il Tigri e l'Eufrate. Nelle Mille e una notte da qui partiva Sindbad il marinaio.
+
+CITY IQ Erbil
+names: Erbil; Arbil
+about: La sua cittadella sorge su un'altura che è forse uno dei luoghi del mondo abitati da più tempo senza interruzione. È la capitale della regione del Kurdistan.
+
+CITY IE Dublin
+names: Dublino
+about: Per secoli l'Inghilterra governò l'Irlanda dal Castello di Dublino. Qui cominciò la Rivolta di Pasqua del 1916.
+
+CITY IE Cork
+names: Cork
+about: Nacque da un monastero fondato da san Finbarr nel VI secolo. Dal suo porto, dove il Titanic fece la sua ultima sosta nel 1912, partirono molti emigranti.
+
+CITY IE Galway
+names: Galway
+about: Quattordici famiglie di mercanti, le Tribù di Galway, governavano questa città cinta da mura sulla costa occidentale. È un centro della lingua e della musica irlandesi.
+
+CITY IE Limerick
+names: Limerick
+about: La fondarono i vichinghi sullo Shannon, e il Castello di Re Giovanni è del XIII secolo. Nel 1691 il trattato di Limerick mise fine a una guerra.
+
+CITY IL Jerusalem
+names: Gerusalemme
+about: Circa tremila anni fa il re Davide ne fece la sua capitale, e Salomone vi costruì il Primo Tempio. Le mura della città vecchia furono costruite dal sultano ottomano Solimano il Magnifico.
+
+CITY IL Tel Aviv
+names: Tel Aviv
+about: Fu fondata nel 1909 sulle dune di sabbia a nord dell'antico porto di Giaffa. I suoi molti edifici bianchi in stile Bauhaus sono patrimonio dell'umanità.
+
+CITY IL Haifa
+names: Haifa
+about: Si trova sulle pendici del monte Carmelo, sopra un'ampia baia, ed è il porto principale di Israele. Qui ci sono il Centro mondiale bahá'í e i suoi giardini a terrazze.
+
+CITY IT Rome
+names: Roma
+about: Da città su sette colli divenne la capitale di un impero che andava dalla Britannia all'Egitto. Più tardi fu la sede dei papi, e nel 1871 divenne la capitale d'Italia.
+
+CITY IT Milan
+names: Milano
+about: La fondarono i celti, e per circa un secolo fu la capitale dell'Impero romano d'Occidente. Per finire il suo Duomo ci vollero quasi seicento anni. Oggi è il centro italiano degli affari e della moda.
+
+CITY IT Naples
+names: Napoli
+about: I greci la fondarono e la chiamarono Neapolis, la città nuova. Per secoli fu la capitale di un regno tutto suo, ai piedi del Vesuvio.
+
+CITY IT Turin
+names: Torino
+about: I duchi di Savoia ne fecero la loro capitale, e nel 1861 divenne la prima capitale dell'Italia unita. Qui nel 1899 fu fondata la Fiat.
+
+CITY CI Yamoussoukro
+names: Yamoussoukro
+about: Divenne la capitale ufficiale nel 1983, anche se la maggior parte del governo rimase ad Abidjan. In un lago accanto al palazzo presidenziale vivono dei coccodrilli.
+
+CITY CI Abidjan
+names: Abidjan
+about: Crebbe dopo che nel 1951 un canale aprì la sua laguna al mare e ne fece un porto per grandi navi. Fu la capitale fino al 1983 ed è ancora la città più grande.
+
+CITY CI Bouaké
+names: Bouaké
+about: La seconda città della Costa d'Avorio si trova nel mezzo del paese, nella terra dei baulé. Fu la capitale dei ribelli durante la guerra civile cominciata nel 2002.
+
+CITY JM Kingston
+names: Kingston
+about: Divenne la capitale della Giamaica nel 1872. Il suo è uno dei porti naturali più grandi del mondo.
+
+CITY JM Montego Bay
+names: Montego Bay
+about: Un tempo porto dello zucchero e delle banane, oggi è il centro del turismo giamaicano. Qui vicino nel 1831 scoppiò una rivolta di schiavi guidata da Samuel Sharpe.
+
+CITY JP Tokyo
+names: Tokyo; Tokio
+about: Nel 1868 l'imperatore vi si trasferì da Kyoto. Ricostruita dopo un terremoto nel 1923 e i bombardamenti del 1945, è diventata una delle città più grandi del mondo.
+
+CITY JP Osaka
+names: Osaka
+about: Città di mercanti per secoli, era detta la cucina del Giappone per il suo commercio del riso. Negli anni Ottanta del Cinquecento Toyotomi Hideyoshi vi costruì il suo grande castello.
+
+CITY JP Nagoya
+names: Nagoya
+about: Crebbe intorno al suo castello, costruito all'inizio del XVII secolo e sormontato da due pesci d'oro. È il centro dell'industria giapponese dell'auto.
+
+CITY JP Sapporo
+names: Sapporo
+about: Fu fondata nel 1868 e tracciata a scacchiera con l'aiuto di consiglieri americani, per popolare l'isola di Hokkaido. Nel 1972 ospitò le Olimpiadi invernali.
+
+CITY JO Amman
+names: Amman
+about: Era una piccola città, finché negli anni Venti l'emiro Abdullah ne fece la sua capitale. È cresciuta in fretta con i profughi delle guerre nei paesi vicini.
+
+CITY JO Irbid
+names: Irbid
+about: Grande città universitaria del nord, si trova vicino alle rovine di diverse città della Decapoli romana.
+
+CITY JO Aqaba
+names: Aqaba
+about: L'unico porto di mare della Giordania, sul Mar Rosso, fu preso nel 1917 dalle forze arabe con T. E. Lawrence. Le sue barriere coralline attirano i subacquei.
+
+CITY KZ Astana
+names: Astana
+about: Nacque nel XIX secolo come il forte russo di Akmolinsk. Da quando è diventata la capitale si è riempita di nuovi edifici, tra cui la torre Baiterek.
+
+CITY KZ Almaty
+names: Almaty
+about: Fu la capitale del Kazakistan fino al 1997 ed è ancora la sua città più grande. Il suo nome viene dalla mela, che si pensa sia nata nelle foreste intorno alla città.
+
+CITY KZ Shymkent
+names: Shymkent
+about: Antica tappa della Via della Seta nel sud, divenne una città industriale in epoca sovietica. È la terza città del Kazakistan.
+
+CITY KZ Karaganda
+names: Karaganda
+about: Crebbe negli anni Trenta intorno a miniere di carbone, dove lavoravano anche i prigionieri dei campi di lavoro sovietici.
+
+CITY KE Nairobi
+names: Nairobi
+about: Divenne la capitale dell'Africa orientale britannica nel 1905. Oggi è un centro per tutta l'Africa orientale, e vi si trovano uffici delle Nazioni Unite.
+
+CITY KE Mombasa
+names: Mombasa
+about: Per secoli fu un porto swahili, e lo tennero i portoghesi, che nel 1593 costruirono Fort Jesus, e più tardi l'Oman. È il porto principale del Kenya.
+
+CITY KE Kisumu
+names: Kisumu
+about: Si trova sul Lago Vittoria e crebbe come capolinea della ferrovia dell'Uganda, che vi arrivò da Mombasa nel 1901.
+
+CITY KI South Tarawa
+names: Tarawa Sud; Tarawa
+about: La maggior parte degli abitanti del paese vive qui, ammassata su una sottile striscia di terra tra la laguna e l'oceano.
+
+CITY XK Pristina
+names: Pristina
+about: Era una piccola città ottomana, finché negli anni Quaranta divenne la capitale della provincia. La sua Biblioteca Nazionale, coperta di cupole e di una rete di metallo, è uno dei suoi simboli.
+
+CITY XK Prizren
+names: Prizren
+about: La sua città vecchia, ai piedi di una fortezza, ha moschee ottomane, un ponte di pietra e chiese serbe. Qui nel 1878 fu fondata la Lega di Prizren, un movimento nazionale albanese.
+
+CITY KW Kuwait City
+names: Kuwait City; Al Kuwait
+about: Nacque da una cittadina di pescatori e di cercatori di perle, cinta da mura nel XVIII secolo. Fu gravemente danneggiata durante l'occupazione irachena del 1990 e del 1991.
+
+CITY KG Bishkek
+names: Bishkek; Biškek
+about: Nacque nel 1825 come forte del khanato di Kokand, che i russi presero e distrussero nel 1862. La città moderna è cresciuta da un insediamento russo.
+
+CITY KG Osh
+names: Osh
+about: È una delle città più antiche dell'Asia centrale, ai piedi del monte Sulaiman-Too, un luogo santo per i musulmani. È la città principale del Kirghizistan meridionale.
+
+CITY LA Vientiane
+names: Vientiane
+about: Divenne la capitale del regno di Lan Xang nel XVI secolo. Gli eserciti del Siam la distrussero nel 1827, e i francesi la ricostruirono come loro capitale coloniale.
+
+CITY LA Luang Prabang
+names: Luang Prabang
+about: Fu la capitale reale del Laos, e i suoi molti templi buddhisti sono patrimonio dell'umanità. All'alba i monaci camminano per le strade a raccogliere le offerte.
+
+CITY LA Savannakhet
+names: Savannakhet
+about: Città sul Mekong con vecchi edifici coloniali francesi, sta di fronte alla Thailandia, a cui la unisce un ponte aperto nel 2006.
+
+CITY LV Riga
+names: Riga
+about: La fondò il vescovo Alberto nel 1201, e divenne un ricco porto anseatico. Il suo centro storico è patrimonio dell'umanità.
+
+CITY LV Daugavpils
+names: Daugavpils
+about: La seconda città della Lettonia si trova sul fiume Daugava, vicino ai confini con la Lituania e la Bielorussia. Qui nacque nel 1903 il pittore Mark Rothko.
+
+CITY LB Beirut
+names: Beirut
+about: Sotto i romani ebbe una famosa scuola di diritto. Divenne un centro di commerci, di banche e di cultura, spesso detto la Parigi del Medio Oriente, finché nel 1975 cominciò la guerra civile.
+
+CITY LB Tripoli
+names: Tripoli
+about: Fondata dai fenici, fu dei crociati per quasi due secoli, e la sua cittadella porta il nome di Raimondo di Saint-Gilles. La sua città vecchia ha molti edifici del periodo mamelucco.
+
+CITY LS Maseru
+names: Maseru
+about: La fondarono i britannici nel 1869 come campo di polizia. Rimase piccola fino all'indipendenza ed è diventata l'unica grande città del Lesotho.
+
+CITY LR Monrovia
+names: Monrovia
+about: I primi coloni sbarcarono sull'isola di Providence, alla foce del fiume. La città fu gravemente danneggiata durante le guerre civili dal 1989 al 2003.
+
+CITY LY Tripoli
+names: Tripoli
+about: Sotto gli ottomani fu una base dei corsari barbareschi, e all'inizio del XIX secolo i giovani Stati Uniti le fecero guerra. La sua città vecchia, cinta da mura, si trova accanto al porto.
+
+CITY LY Benghazi
+names: Bengasi
+about: Sorge sul luogo della colonia greca di Euesperides. Qui nel 2011 cominciò la rivolta contro Gheddafi.
+
+CITY LY Misrata
+names: Misurata
+about: Antica città di mercanti sulla costa, è oggi uno dei principali porti e centri industriali della Libia. Nel 2011 resistette a un lungo assedio.
+
+CITY LI Vaduz
+names: Vaduz
+about: È una cittadina con un museo d'arte e un museo dei francobolli. I principi vi si trasferirono da Vienna solo nel 1938.
+
+CITY LT Vilnius
+names: Vilnius
+about: Nel XIV secolo il granduca Gediminas ne fece la sua capitale. Il suo centro storico barocco è uno dei più grandi dell'Europa orientale, e per molto tempo fu un grande centro della cultura ebraica.
+
+CITY LT Kaunas
+names: Kaunas
+about: Fu la capitale provvisoria della Lituania tra le due guerre mondiali, mentre la Polonia teneva Vilnius. Qui nel 1940 il diplomatico giapponese Chiune Sugihara rilasciò visti che salvarono migliaia di ebrei.
+
+CITY LT Klaipėda
+names: Klaipėda
+about: La fondarono i cavalieri teutonici nel 1252 con il nome di Memel. È l'unico porto di mare della Lituania.
+
+CITY LU Luxembourg
+names: Lussemburgo
+about: I suoi vecchi quartieri e le sue fortificazioni, su rupi sopra due fiumi, sono patrimonio dell'umanità. È una delle tre sedi principali dell'Unione europea.
+
+CITY MG Antananarivo
+names: Antananarivo
+about: Il re Andrianjaka dei merina prese la collina intorno al 1610, e la città divenne la capitale del regno dei merina e più tardi di tutto il Madagascar. Sotto il dominio francese si chiamava Tananarive.
+
+CITY MG Toamasina
+names: Toamasina
+about: Il porto principale del Madagascar, sulla costa orientale, si chiamava Tamatave. Di qui passa la maggior parte dei commerci dell'isola.
+
+CITY MG Antsirabe
+names: Antsirabe
+about: La fondarono missionari norvegesi nel 1872 vicino alle sorgenti calde degli altopiani, e divenne una città termale. È nota per i suoi risciò colorati, i pousse-pousse.
+
+CITY MW Lilongwe
+names: Lilongwe
+about: Era una cittadina di mercato, prima che il presidente Banda la scegliesse come nuova capitale, più vicina al centro del paese.
+
+CITY MW Blantyre
+names: Blantyre
+about: La fondarono missionari scozzesi nel 1876 e le diedero il nome della città dove era nato David Livingstone. Costruirono senza architetto la sua chiesa di San Michele e di Tutti gli Angeli.
+
+CITY MW Mzuzu
+names: Mzuzu
+about: La città principale del Malawi settentrionale crebbe negli anni Quaranta come centro delle piantagioni di tung, alberi coltivati per il loro olio. Si trova sulle colline vicino al Lago Malawi.
+
+CITY MY Kuala Lumpur
+names: Kuala Lumpur
+about: La fondarono nel 1857 minatori di stagno cinesi, dove si incontrano due fiumi. Divenne la capitale degli Stati malesi federati nel 1896 e della Malaya indipendente nel 1957.
+
+CITY MY George Town
+names: George Town
+about: La fondò Francis Light nel 1786 sull'isola di Penang, come primo insediamento britannico in Malaya. La sua città vecchia, con le case-bottega cinesi, è patrimonio dell'umanità.
+
+CITY MY Johor Bahru
+names: Johor Bahru
+about: Si trova sulla punta meridionale della penisola malese, unita a Singapore da una strada sul mare. Il sultano di Johor ne fece la sua capitale nel 1866.
+
+CITY MY Kuching
+names: Kuching
+about: Fu la capitale dei Rajah Bianchi, la famiglia britannica Brooke che dal 1841 governò il Sarawak per un secolo. Si dice che il suo nome significhi "gatto", e ha un museo dei gatti.
+
+CITY MV Malé
+names: Malé
+about: Per secoli fu la sede dei sultani, e la sua antica Moschea del Venerdì è costruita in pietra di corallo. Lì vicino si è strappata terra al mare per fare spazio ai suoi abitanti.
+
+CITY ML Bamako
+names: Bamako
+about: Era una cittadina sul Niger, quando nel 1908 i francesi ne fecero la capitale del Sudan francese. È una delle città dell'Africa che crescono più in fretta.
+
+CITY ML Sikasso
+names: Sikasso
+about: Fu la capitale del regno di Kénédougou, i cui sovrani la circondarono di un grande muro di fango. Cadde in mano ai francesi nel 1898.
+
+CITY MT Valletta
+names: La Valletta
+about: La sua concattedrale di San Giovanni conserva dipinti di Caravaggio, che per un periodo visse a Malta. Tutta la città è patrimonio dell'umanità.
+
+CITY MH Majuro
+names: Majuro
+about: Divenne la capitale nel 1979, quando le Isole Marshall cominciarono a governarsi da sole. La maggior parte dell'atollo è solo pochi metri sopra il mare.
+
+CITY MR Nouakchott
+names: Nouakchott
+about: Progettata per circa quindicimila abitanti, crebbe in fretta negli anni Settanta, quando vi arrivarono i nomadi in fuga dalle siccità. Oggi ci vive quasi un terzo degli abitanti del paese.
+
+CITY MR Nouadhibou
+names: Nouadhibou
+about: Si trova su una penisola al confine con il Sahara Occidentale, e da qui parte il minerale di ferro portato da uno dei treni più lunghi del mondo. Nella sua baia ci sono relitti di vecchie navi.
+
+CITY MU Port Louis
+names: Port Louis
+about: La fondarono i francesi intorno al 1735, sotto il governatore Mahé de La Bourdonnais. È il porto principale e il centro degli affari di Mauritius.
+
+CITY MX Mexico City
+names: Città del Messico
+about: La Spagna ne fece la capitale della Nuova Spagna dopo la conquista del 1521. La sua cattedrale si trova sulla grande piazza, lo Zócalo. È una delle città più grandi del mondo.
+
+CITY MX Guadalajara
+names: Guadalajara
+about: Fondata nel 1542, è una delle città più grandi del Messico. Dalla sua regione vengono la musica mariachi e la tequila.
+
+CITY MX Monterrey
+names: Monterrey
+about: Fondata nel 1596, divenne il centro industriale del Messico, con acciaierie e fabbriche di birra. La domina la montagna del Cerro de la Silla.
+
+CITY MX Tijuana
+names: Tijuana
+about: Si trova sul confine con San Diego, e il passaggio tra le due città è uno dei più trafficati del mondo. Crebbe in fretta negli anni Venti, quando negli Stati Uniti l'alcol era vietato.
+
+CITY FM Palikir
+names: Palikir
+about: Nel 1989 divenne la capitale degli Stati Federati di Micronesia, al posto della vicina città di Kolonia.
+
+CITY MD Chișinău
+names: Chișinău
+about: Nominata per la prima volta nel 1436, sotto il dominio russo, dopo il 1812, divenne la capitale della Bessarabia. Di quel tempo sono il Parco della Cattedrale e l'arco di trionfo.
+
+CITY MD Bălți
+names: Bălți
+about: La seconda città della Moldavia si trova nel nord, sul fiume Răut, in una regione di barbabietole da zucchero e di girasoli.
+
+CITY MN Ulaanbaatar
+names: Ulan Bator
+about: Dopo molti spostamenti si fermò dove si trova oggi nel 1778, e si chiamava Urga. Prese il nome attuale, "eroe rosso", nel 1924.
+
+CITY MN Erdenet
+names: Erdenet
+about: Fu costruita negli anni Settanta intorno a una delle miniere di rame più grandi dell'Asia.
+
+CITY ME Podgorica
+names: Podgorica
+about: Distrutta in gran parte dai bombardamenti nella seconda guerra mondiale, fu ricostruita come capitale del Montenegro. Lì vicino si trovano le rovine della città romana di Doclea.
+
+CITY MA Rabat
+names: Rabat
+about: Gli almohadi la costruirono come accampamento fortificato, e alla foce del suo fiume c'è ancora la Casba degli Oudaia. La Francia ne fece la capitale del suo protettorato nel 1912.
+
+CITY MA Casablanca
+names: Casablanca
+about: I marinai portoghesi la chiamarono "casa bianca", e sotto il dominio francese divenne la città più grande e il porto principale del Marocco. La sua moschea di Hassan II sorge in parte sul mare.
+
+CITY MA Fez
+names: Fez
+about: Fondata nell'VIII secolo, ha una delle università più antiche del mondo, al-Qarawiyyin. La sua città vecchia, cinta da mura, ha migliaia di vicoli stretti senza auto.
+
+CITY MA Marrakesh
+names: Marrakech
+about: La fondarono gli almoravidi intorno al 1070, e ha dato il nome al Marocco. Ogni sera la sua piazza, Jemaa el-Fna, si riempie di cantastorie, musicisti e bancarelle di cibo.
+
+CITY MZ Maputo
+names: Maputo
+about: Divenne la capitale del Mozambico nel 1898, al posto dell'Isola di Mozambico. I suoi larghi viali li tracciarono i portoghesi.
+
+CITY MZ Beira
+names: Beira
+about: Fu fondata negli anni Novanta dell'Ottocento come porto della ferrovia dalla Rhodesia. Nel 2019 la devastò il ciclone Idai.
+
+CITY MZ Nampula
+names: Nampula
+about: La città più grande del Mozambico settentrionale crebbe come snodo sulla ferrovia per il porto di Nacala.
+
+CITY MM Naypyidaw
+names: Naypyidaw
+about: Fu costruita in segreto nella foresta, e il suo nome significa "dimora dei re". Ha una copia della pagoda Shwedagon.
+
+CITY MM Yangon
+names: Yangon
+about: Si dice che la sua pagoda d'oro, la Shwedagon, custodisca reliquie del Buddha. I britannici ne fecero la capitale della Birmania, con il nome di Rangoon, e rimase la capitale fino al 2005.
+
+CITY MM Mandalay
+names: Mandalay
+about: Il re Mindon la fondò nel 1857 come ultima capitale reale della Birmania. Il suo palazzo stava dietro un largo fossato, finché nel 1885 i britannici presero la città.
+
+CITY NA Windhoek
+names: Windhoek
+about: La fondò il capo nama Jonker Afrikaner intorno al 1840, vicino a sorgenti calde. Si trova su un altopiano nel mezzo del paese.
+
+CITY NA Walvis Bay
+names: Walvis Bay
+about: Il suo profondo porto naturale appartenne alla Colonia del Capo britannica e poi al Sudafrica, che lo cedette alla Namibia solo nel 1994. Nella sua laguna si radunano i fenicotteri.
+
+CITY NP Kathmandu
+names: Katmandu
+about: La sua valle fu governata dai re Malla, che la riempirono di templi e di piazze reali. Prithvi Narayan Shah la conquistò nel 1768 e ne fece la sua capitale.
+
+CITY NP Pokhara
+names: Pokhara
+about: Si trova sulla riva di un lago, ai piedi dell'Annapurna, e la domina la cima del Machapuchare. È il punto di partenza di molte escursioni in montagna.
+
+CITY NP Biratnagar
+names: Biratnagar
+about: Città industriale della pianura, vicino al confine con l'India, ebbe la prima fabbrica di iuta del Nepal.
+
+CITY NL Amsterdam
+names: Amsterdam
+about: Nacque come villaggio di pescatori presso una diga sull'Amstel. Nel XVII secolo era il porto più ricco del mondo, e qui si nascose Anna Frank durante la seconda guerra mondiale.
+
+CITY NL Rotterdam
+names: Rotterdam
+about: Il suo porto fu per decenni il più grande del mondo ed è ancora il più grande d'Europa. Il centro fu bombardato nel 1940 e ricostruito con un'audace architettura moderna.
+
+CITY NL The Hague
+names: L'Aia
+about: È la sede del governo e del parlamento dei Paesi Bassi e, nel Palazzo della Pace, della Corte internazionale di giustizia.
+
+CITY NL Eindhoven
+names: Eindhoven
+about: Era una cittadina, e crebbe da quando nel 1891 la Philips cominciò a produrvi lampadine. Oggi è un centro della tecnologia e del design.
+
+CITY NZ Wellington
+names: Wellington
+about: Nel 1865 prese il posto di Auckland come capitale, per la sua posizione centrale. L'edificio del suo parlamento è detto Beehive, "alveare".
+
+CITY NZ Auckland
+names: Auckland
+about: È costruita su decine di antichi vulcani, tra due porti naturali. Fu la capitale della Nuova Zelanda fino al 1865, e oggi è la sua città più grande.
+
+CITY NZ Christchurch
+names: Christchurch
+about: La fondarono coloni inglesi nel 1850, come città progettata intorno a una cattedrale. I terremoti del 2010 e del 2011 distrussero gran parte del centro.
+
+CITY NI Managua
+names: Managua
+about: Divenne la capitale nel 1852, come compromesso tra le città rivali di León e Granada.
+
+CITY NI León
+names: León
+about: Fu la capitale per più di due secoli e ha la cattedrale più grande dell'America centrale. Qui è sepolto il poeta Rubén Darío.
+
+CITY NE Niamey
+names: Niamey
+about: Si trova sul fiume Niger, e il suo Museo Nazionale mostra scheletri di dinosauri trovati nel Sahara.
+
+CITY NE Zinder
+names: Zinder
+about: Fu la capitale del sultanato del Damagaram e la prima capitale della colonia francese del Niger. Il palazzo del sultano e il quartiere antico sono ancora in piedi.
+
+CITY NG Abuja
+names: Abuja
+about: Fu scelta nel 1976 come capitale lontana dalle rivalità tra le regioni principali, e l'architetto giapponese Kenzo Tange aiutò a progettarne il centro.
+
+CITY NG Lagos
+names: Lagos
+about: Città yoruba su una laguna, fu un porto degli schiavi e poi la capitale della colonia e della Nigeria fino al 1991. È una delle città più grandi dell'Africa.
+
+CITY NG Kano
+names: Kano
+about: Fu una delle antiche città-stato hausa e una grande città di mercanti, alla fine delle vie carovaniere del Sahara. Le sue vasche per tingere i tessuti si usano da secoli.
+
+CITY NG Ibadan
+names: Ibadan
+about: Fondata come accampamento di guerra nel XIX secolo, è diventata una delle città più grandi dell'Africa. Qui aprì nel 1948 la prima università della Nigeria.
+
+CITY KP Pyongyang
+names: Pyongyang
+about: Dal 427 fu la capitale dell'antico regno di Goguryeo. Dopo la guerra di Corea fu ricostruita quasi per intero.
+
+CITY KP Hamhung
+names: Hamhung
+about: La seconda città della Corea del Nord è un centro dell'industria chimica. Da questa regione veniva il fondatore della dinastia Joseon.
+
+CITY KP Chongjin
+names: Chongjin
+about: Porto sul Mar del Giappone, crebbe sotto il dominio giapponese come centro dell'acciaio.
+
+CITY MK Skopje
+names: Skopje
+about: Il suo ponte di pietra e il suo vecchio bazar sono del tempo degli ottomani. Dopo il terremoto fu l'architetto giapponese Kenzo Tange a progettare la ricostruzione del centro.
+
+CITY MK Bitola
+names: Bitola
+about: Si trova vicino alle rovine di Eraclea Lincestide, fondata da Filippo II di Macedonia. Sotto gli ottomani era detta la città dei consoli, per i suoi molti consolati stranieri.
+
+CITY NO Oslo
+names: Oslo
+about: Fu fondata intorno al 1040, e dopo un incendio nel 1624 il re Cristiano IV la ricostruì ai piedi della fortezza di Akershus. I suoi musei conservano navi vichinghe e i quadri di Edvard Munch.
+
+CITY NO Bergen
+names: Bergen
+about: Fece parte della Lega anseatica e commerciava il pesce secco della Norvegia settentrionale. La sua fila di case di legno dei mercanti, Bryggen, è patrimonio dell'umanità.
+
+CITY NO Trondheim
+names: Trondheim
+about: Fondata nel 997, fu la prima capitale della Norvegia. La sua cattedrale di Nidaros fu costruita sulla tomba di sant'Olaf.
+
+CITY NO Stavanger
+names: Stavanger
+about: Antica città di pescatori e di fabbriche di conserve, divenne il centro dell'industria petrolifera norvegese dopo la scoperta del petrolio nel Mare del Nord.
+
+CITY OM Muscat
+names: Mascate
+about: La tennero i portoghesi dal 1507, finché nel 1650 li cacciarono le forze dell'Oman. La sua Grande Moschea del sultano Qabus fu completata nel 2001.
+
+CITY OM Salalah
+names: Salalah
+about: Si trova nel sud, dove d'estate il monsone fa diventare verdi le colline. Fin dall'antichità vi crescono gli alberi dell'incenso.
+
+CITY PK Islamabad
+names: Islamabad
+about: Fu costruita negli anni Sessanta accanto all'antica città di Rawalpindi, per prendere il posto di Karachi come capitale. Dietro la città si alzano le colline Margalla.
+
+CITY PK Karachi
+names: Karachi
+about: Era una cittadina di pescatori, finché nel XIX secolo i britannici ne svilupparono il porto, e fu la prima capitale del Pakistan. Oggi è la città più grande del paese.
+
+CITY PK Lahore
+names: Lahore
+about: Fu una capitale dei moghul, che costruirono la sua moschea Badshahi e i giardini di Shalimar. È il centro culturale del Pakistan.
+
+CITY PK Faisalabad
+names: Faisalabad
+about: La fondarono i britannici negli anni Novanta dell'Ottocento come Lyallpur, con le strade disposte come nella loro bandiera intorno a una torre dell'orologio. È il centro dell'industria tessile del Pakistan.
+
+CITY PW Ngerulmud
+names: Ngerulmud
+about: Si trova a Babeldaob, l'isola più grande di Palau, e ha preso il posto della città di Koror come capitale. Il suo campidoglio ha come modello quello di Washington.
+
+CITY PS Ramallah
+names: Ramallah
+about: Fino al XX secolo era un piccolo villaggio cristiano a nord di Gerusalemme. Qui, nella sede del presidente palestinese, è sepolto Yasser Arafat.
+
+CITY PS Gaza
+names: Gaza
+about: È una delle città più antiche del mondo e fu una tappa della strada costiera tra l'Egitto e la Siria. L'ha devastata la guerra cominciata nel 2023.
+
+CITY PS Hebron
+names: Hebron
+about: Si dice che Abramo sia sepolto qui, nella Grotta dei Patriarchi, sacra a ebrei e musulmani. La città è nota per il suo vetro e la sua ceramica.
+
+CITY PA Panama City
+names: Città di Panama; Panama
+about: Qui nel 1519 gli spagnoli fondarono la prima città europea sulla costa pacifica delle Americhe. Il quartiere antico, il Casco Viejo, risale alla ricostruzione dopo il 1673.
+
+CITY PA Colón
+names: Colón
+about: Fu fondata nel 1850 come capolinea atlantico della ferrovia di Panama e si trova all'entrata caraibica del canale. Ha una delle zone franche più grandi del mondo.
+
+CITY PA David
+names: David
+about: La città principale dell'ovest di Panama si trova in una regione agricola vicino al vulcano Barú, il punto più alto del paese.
+
+CITY PG Port Moresby
+names: Port Moresby
+about: Prende il nome dall'ammiraglio Fairfax Moresby, il cui figlio esplorò il porto nel 1873. Il suo parlamento è costruito nello stile delle case degli spiriti della regione del Sepik.
+
+CITY PG Lae
+names: Lae
+about: Crebbe negli anni Venti come base per gli aerei che portavano l'oro dalle montagne. Da qui partì nel 1937 Amelia Earhart per il suo ultimo volo.
+
+CITY PY Asunción
+names: Asunción
+about: La fondarono esploratori spagnoli nel 1537 sul fiume Paraguay, ed è così una delle città più antiche dell'America del Sud.
+
+CITY PY Ciudad del Este
+names: Ciudad del Este
+about: Fu fondata nel 1957 presso il Ponte dell'Amicizia, che porta in Brasile, ed è diventata un grande mercato di merci senza tasse. Lì vicino si trovano la diga di Itaipú e le cascate dell'Iguazú.
+
+CITY PY Encarnación
+names: Encarnación
+about: Si trova sul fiume Paraná, di fronte all'Argentina, vicino alle rovine delle missioni dei gesuiti. Ogni estate vi si tiene un grande carnevale.
+
+CITY PE Lima
+names: Lima
+about: Fu la capitale del vicereame del Perù, che governava la maggior parte dell'America del Sud spagnola. Il suo centro storico ha bei balconi di legno, e la sua università di San Marcos è del 1551.
+
+CITY PE Arequipa
+names: Arequipa
+about: È costruita in pietra vulcanica bianca ai piedi del vulcano El Misti, e per questo è detta la Città Bianca.
+
+CITY PE Trujillo
+names: Trujillo
+about: La fondarono gli uomini di Pizarro nel 1534 vicino a Chan Chan, la più grande città di mattoni crudi delle Americhe, costruita dai chimú.
+
+CITY PE Iquitos
+names: Iquitos
+about: È la città più grande del mondo che non si può raggiungere per strada, sulla riva del Rio delle Amazzoni. Si arricchì con la febbre della gomma, intorno al 1900.
+
+CITY PH Manila
+names: Manila
+about: Miguel López de Legazpi fondò la città spagnola nel 1571 sul luogo di un insediamento musulmano. Gran parte della città fu distrutta nella battaglia del 1945.
+
+CITY PH Davao
+names: Davao
+about: La città più grande di Mindanao si trova ai piedi del monte Apo, la montagna più alta delle Filippine. È nota per un frutto, il durian.
+
+CITY PH Cebu
+names: Cebu
+about: Qui Magellano sbarcò nel 1521 e piantò una croce, che si conserva ancora in una cappella. Nel 1565 la Spagna vi fondò il suo primo insediamento nelle Filippine.
+
+CITY PL Warsaw
+names: Varsavia
+about: Divenne la capitale nel 1596, quando il re Sigismondo III vi trasferì la sua corte da Cracovia. Qui nacque Marie Curie, e nel 1944 gli abitanti insorsero contro l'occupazione tedesca.
+
+CITY PL Kraków
+names: Cracovia
+about: Fu la capitale reale della Polonia fino al 1596, e i re venivano incoronati nella sua cattedrale del Wawel. Il suo centro storico sfuggì alla distruzione nella seconda guerra mondiale.
+
+CITY PL Wrocław
+names: Breslavia
+about: Con il nome di Breslau appartenne alla Boemia, all'Austria e alla Prussia, e nel 1945 divenne polacca. Nelle sue strade si nascondono centinaia di piccoli nani di bronzo.
+
+CITY PL Gdańsk
+names: Danzica
+about: Ricco porto anseatico, tra le due guerre mondiali fu una città libera. Qui cominciò nel 1939 la seconda guerra mondiale, e nel suo cantiere navale nacque nel 1980 il movimento Solidarność.
+
+CITY PT Lisbon
+names: Lisbona
+about: Da qui Vasco da Gama partì per l'India nel 1497, e la Torre di Belém e il Monastero dos Jerónimos ricordano quel tempo. È una delle città più antiche dell'Europa occidentale.
+
+CITY PT Porto
+names: Porto
+about: Ha dato il nome al Portogallo e al vino di Porto, che invecchia nelle cantine sull'altra riva del Douro. Il suo centro storico si arrampica sulla ripida riva del fiume.
+
+CITY PT Braga
+names: Braga
+about: La fondarono i romani come Bracara Augusta, e fin dai primi tempi del cristianesimo è la sede di un arcivescovo. Su una collina sopra la città c'è il santuario del Bom Jesus.
+
+CITY QA Doha
+names: Doha
+about: Fino agli anni Cinquanta era una cittadina di cercatori di perle e di pescatori. Il denaro del petrolio e del gas ne ha fatto una città moderna, con i grattacieli intorno alla baia.
+
+CITY CG Brazzaville
+names: Brazzaville
+about: La fondò Pietro Savorgnan di Brazzà nel 1880 sul fiume Congo. Divenne la capitale dell'Africa equatoriale francese.
+
+CITY CG Pointe-Noire
+names: Pointe-Noire
+about: È il porto principale del paese e il centro della sua industria petrolifera. Per un periodo fu la capitale della colonia francese del Medio Congo.
+
+CITY RO Bucharest
+names: Bucarest
+about: Il primo a nominarla fu Vlad l'Impalatore, nel 1459. Tra le due guerre mondiali i suoi larghi viali le valsero il nome di "piccola Parigi".
+
+CITY RO Cluj-Napoca
+names: Cluj-Napoca
+about: La città principale della Transilvania fu per secoli un centro della cultura ungherese. I romani la chiamavano Napoca.
+
+CITY RO Timișoara
+names: Timișoara
+about: Qui cominciò nel dicembre del 1989 la rivoluzione che rovesciò Ceaușescu. Nel 1884 fu una delle prime città d'Europa con l'illuminazione elettrica nelle strade.
+
+CITY RO Iași
+names: Iași
+about: Per secoli fu la capitale del principato di Moldavia. Qui aprì nel 1860 la prima università della Romania.
+
+CITY RU Moscow
+names: Mosca
+about: È nominata per la prima volta nel 1147, e nel suo centro si trovano il Cremlino e la Piazza Rossa. Pietro il Grande trasferì la capitale a San Pietroburgo, ma nel 1918 Mosca tornò a essere la capitale.
+
+CITY RU Saint Petersburg
+names: San Pietroburgo; Pietroburgo
+about: Pietro il Grande la fondò nel 1703 come finestra sull'Europa, e per due secoli fu la capitale della Russia. Nella seconda guerra mondiale, con il nome di Leningrado, fu assediata per quasi 900 giorni.
+
+CITY RU Novosibirsk
+names: Novosibirsk
+about: Fu fondata nel 1893, dove la ferrovia Transiberiana attraversava il fiume Ob. È la città più grande della Siberia.
+
+CITY RU Yekaterinburg
+names: Ekaterinburg
+about: Fondata nel 1723, prende il nome dall'imperatrice Caterina I e si trova negli Urali, sul confine tra l'Europa e l'Asia. Qui nel 1918 furono uccisi l'ultimo zar e la sua famiglia.
+
+CITY RW Kigali
+names: Kigali
+about: Divenne la capitale con l'indipendenza, nel 1962. Il suo Memoriale del genocidio ricorda le vittime del 1994, e la città è nota per le sue strade pulite.
+
+CITY KN Basseterre
+names: Basseterre
+about: La fondarono i francesi nel 1627, e nel 1727 divenne la capitale di tutta l'isola. Nel 1867 un incendio ne distrusse gran parte.
+
+CITY LC Castries
+names: Castries
+about: Il suo porto profondo e riparato ne fece una stazione di carbone per le navi. Più volte gli incendi distrussero gran parte della città, l'ultima nel 1948.
+
+CITY VC Kingstown
+names: Kingstown
+about: Si trova sulla costa sud-ovest di Saint Vincent, ai piedi di verdi colline. Quando nel 2021 eruttò il vulcano La Soufrière, nel nord dell'isola, la cenere coprì la città.
+
+CITY WS Apia
+names: Apia
+about: Nel 1889 un ciclone distrusse nel suo porto navi da guerra tedesche e americane, mentre le potenze si contendevano Samoa. Divenne la capitale di Samoa indipendente nel 1962.
+
+CITY ST São Tomé
+names: São Tomé
+about: La fondarono i portoghesi nel 1485 come porto per lo zucchero e gli schiavi. I suoi vecchi edifici coloniali si allineano lungo una baia sulla costa nord-est.
+
+CITY SA Riyadh
+names: Riad
+about: Divenne la capitale dello Stato saudita nel 1824 e del regno nel 1932. Alla sua periferia si trovano le rovine in mattoni crudi di Diriyah, la prima capitale dei sauditi.
+
+CITY SA Jeddah
+names: Gedda
+about: Per secoli i pellegrini diretti alla Mecca arrivavano nel suo porto. La sua città vecchia, Al-Balad, ha alte case di pietra di corallo con balconi di legno.
+
+CITY SA Mecca
+names: La Mecca
+about: Città natale del profeta Maometto, è la più santa dell'islam, con la Kaaba nel suo centro. Milioni di pellegrini vi arrivano per l'hajj, il grande pellegrinaggio.
+
+CITY SA Medina
+names: Medina
+about: Il profeta Maometto vi si trasferì dalla Mecca nel 622, l'inizio del calendario islamico, ed è sepolto nella sua grande moschea.
+
+CITY SN Dakar
+names: Dakar
+about: Divenne la capitale dell'Africa occidentale francese nel 1902. Per molti anni qui finiva il rally Parigi-Dakar.
+
+CITY SN Thiès
+names: Thiès
+about: Crebbe come città ferroviaria, dove la linea da Dakar a Saint-Louis incontrava quella verso est. È nota per la sua manifattura di arazzi.
+
+CITY SN Ziguinchor
+names: Ziguinchor
+about: La città principale della regione della Casamance fu fondata dai portoghesi nel 1645 e divenne francese nel 1888.
+
+CITY RS Belgrade
+names: Belgrado
+about: La sua fortezza, il Kalemegdan, è stata contesa in più di cento battaglie. Fu la capitale della Jugoslavia per la maggior parte del XX secolo.
+
+CITY RS Niš
+names: Niš
+about: Qui nacque l'imperatore romano Costantino il Grande. Nel 1809 gli ottomani costruirono con i teschi dei ribelli serbi una torre, che è ancora in piedi.
+
+CITY RS Novi Sad
+names: Novi Sad
+about: Crebbe nel XVIII secolo sul Danubio, di fronte alla fortezza di Petrovaradin. Ogni estate un grande festival di musica riempie la fortezza.
+
+CITY SC Victoria
+names: Victoria
+about: È una delle capitali più piccole del mondo e si trova sull'isola di Mahé. Nel suo piccolo centro ci sono un colorato tempio induista e un mercato.
+
+CITY SL Freetown
+names: Freetown
+about: Il suo è uno dei porti naturali più grandi del mondo, e ne fece un'importante base navale britannica. Il Fourah Bay College, fondato nel 1827, fu la prima università di tipo occidentale dell'Africa occidentale.
+
+CITY SL Bo
+names: Bo
+about: La città principale del sud della Sierra Leone crebbe come città ferroviaria e come centro del commercio di diamanti.
+
+CITY SK Bratislava
+names: Bratislava
+about: Il suo castello, su una collina sopra il Danubio, sembra un tavolo rovesciato. Per molto tempo la città si chiamò Pressburg in tedesco e Pozsony in ungherese.
+
+CITY SK Košice
+names: Košice
+about: La seconda città della Slovacchia ha la cattedrale più grande del paese e uno dei suoi centri medievali meglio conservati.
+
+CITY SI Ljubljana
+names: Lubiana
+about: Nacque come la città romana di Emona. Il suo castello sorge su una collina sopra la città vecchia e il fiume Ljubljanica.
+
+CITY SI Maribor
+names: Maribor
+about: La seconda città della Slovenia ha la vite più antica del mondo, che ha più di quattrocento anni e cresce su una casa vicino al fiume Drava.
+
+CITY SB Honiara
+names: Honiara
+about: Dopo la guerra divenne la capitale delle Isole Salomone britanniche, al posto di Tulagi. Nel suo mercato centrale si vendono pesce, frutta e monete di conchiglie.
+
+CITY SO Mogadishu
+names: Mogadiscio
+about: Mercanti arabi e persiani aiutarono a fondarla più di mille anni fa. I combattimenti dopo il 1991 distrussero gran parte della città.
+
+CITY SO Hargeisa
+names: Hargheisa
+about: È la capitale del Somaliland, che ha dichiarato l'indipendenza nel 1991 ma non è riconosciuto quasi da nessun paese. Lì vicino, le pitture rupestri di Laas Geel hanno migliaia di anni.
+
+CITY SO Kismayo
+names: Chisimaio
+about: Porto dell'estremo sud vicino alla foce del fiume Giuba, dal 1991 ha cambiato spesso padrone nei combattimenti.
+
+CITY ZA Pretoria
+names: Pretoria
+about: Fu fondata nel 1855 come capitale della Repubblica Sudafricana dei boeri e prende il nome da Andries Pretorius. Qui, agli Union Buildings, Nelson Mandela giurò come presidente nel 1994.
+
+CITY ZA Cape Town
+names: Città del Capo
+about: La fondarono gli olandesi nel 1652 ai piedi della Table Mountain, come stazione di rifornimento per le navi dirette in Oriente. Qui ha sede il Parlamento, e a Robben Island, nella sua baia, fu tenuto prigioniero Nelson Mandela.
+
+CITY ZA Bloemfontein
+names: Bloemfontein
+about: Fu la capitale dello Stato libero dell'Orange dei boeri e oggi è la sede della più alta corte d'appello del Sudafrica. Qui nacque nel 1892 J. R. R. Tolkien.
+
+CITY ZA Johannesburg
+names: Johannesburg
+about: Fu fondata nel 1886, dopo la scoperta dell'oro sul Witwatersrand, e divenne in fretta la città più grande del Sudafrica. La sua township di Soweto fu un centro della lotta contro l'apartheid.
+
+CITY KR Seoul
+names: Seul
+about: È la capitale della Corea dal 1394, e le sue antiche mura corrono ancora sulle colline. Nel 1988 ospitò le Olimpiadi estive.
+
+CITY KR Busan
+names: Busan
+about: Il porto principale della Corea del Sud fu una delle poche città che il Nord non prese nella guerra di Corea, e divenne la capitale provvisoria.
+
+CITY KR Incheon
+names: Incheon
+about: Qui sbarcarono nel 1950 le truppe americane, in un attacco a sorpresa che cambiò le sorti della guerra di Corea. Il suo aeroporto è la porta principale della Corea.
+
+CITY KR Daegu
+names: Daegu
+about: Centro dell'industria tessile, è nota per un mercato di erbe medicinali che si tiene qui dal XVII secolo.
+
+CITY SS Juba
+names: Giuba
+about: Nacque da un piccolo porto fluviale sotto il dominio britannico. In una conferenza che si tenne qui nel 1947 si decise che il sud restasse parte del Sudan.
+
+CITY SS Wau
+names: Wau
+about: La seconda città del Sud Sudan si trova sul fiume Jur e ha una grande cattedrale cattolica di mattoni rossi.
+
+CITY ES Madrid
+names: Madrid
+about: Nacque come fortezza dei mori, e forse il suo nome viene da una parola araba che indica un canale d'acqua. Il suo Palazzo Reale è uno dei più grandi d'Europa.
+
+CITY ES Barcelona
+names: Barcellona
+about: Fondata dai romani, divenne la capitale della Catalogna e una grande città di commerci sul Mediterraneo. Antoni Gaudí progettò la sua Sagrada Família, ancora incompiuta dopo più di un secolo.
+
+CITY ES Valencia
+names: Valencia
+about: I romani la fondarono nel 138 a.C., e il Cid la governò per alcuni anni nell'XI secolo. Dalle risaie intorno alla città viene la paella.
+
+CITY ES Seville
+names: Siviglia
+about: Per due secoli ebbe il monopolio dei commerci con le colonie spagnole nelle Americhe. La sua cattedrale è una delle chiese gotiche più grandi del mondo e conserva la tomba di Colombo.
+
+CITY LK Colombo
+names: Colombo
+about: Colombo, accanto alla capitale ufficiale, era un porto di mercanti arabi, prima che nel 1517 i portoghesi vi costruissero un forte. Da qui gli olandesi e poi i britannici governarono l'isola, e fu la capitale fino al 1982.
+
+CITY LK Jaffna
+names: Jaffna
+about: Capitale di un regno tamil nel Medioevo, è la città principale del nord tamil. Fu gravemente danneggiata durante la guerra civile.
+
+CITY LK Kandy
+names: Kandy
+about: Fu la capitale dell'ultimo regno singalese, che resistette agli europei fino al 1815. Il suo Tempio del Dente conserva un dente che si dice sia del Buddha.
+
+CITY SD Khartoum
+names: Khartum
+about: Nacque come campo dell'esercito egiziano nel 1821. Qui nel 1885 fu ucciso il generale Gordon, quando le forze del Mahdi presero la città, e la guerra cominciata nel 2023 l'ha danneggiata gravemente.
+
+CITY SD Port Sudan
+names: Port Sudan
+about: La costruirono i britannici all'inizio del XX secolo come porto principale del Sudan sul Mar Rosso. Durante la guerra cominciata nel 2023 vi si è trasferito il governo.
+
+CITY SD Nyala
+names: Nyala
+about: La città più grande del Darfur è una città di mercato alla fine della ferrovia che viene da est.
+
+CITY SR Paramaribo
+names: Paramaribo
+about: Crebbe intorno a Fort Zeelandia, che nel XVII secolo tennero gli inglesi e poi gli olandesi. Il suo centro storico è patrimonio dell'umanità.
+
+CITY SE Stockholm
+names: Stoccolma
+about: Si dice che l'abbia fondata Birger Jarl intorno al 1252. Nella sua città vecchia, Gamla stan, si trova il palazzo reale, e ogni dicembre in città si consegna la maggior parte dei premi Nobel.
+
+CITY SE Gothenburg
+names: Göteborg; Goteborg
+about: Il re Gustavo Adolfo la fondò nel 1621 come porto sulla costa occidentale, e costruttori olandesi ne tracciarono i canali. È la casa della Volvo.
+
+CITY SE Malmö
+names: Malmö
+about: Appartenne alla Danimarca fino al 1658. Il ponte di Öresund, aperto nel 2000, la collega a Copenaghen.
+
+CITY CH Bern
+names: Berna
+about: Il duca Bertoldo V di Zähringen la fondò nel 1191 in un'ansa dell'Aare. Il suo centro storico con i lunghi portici è patrimonio dell'umanità, e la città tiene degli orsi come suo simbolo.
+
+CITY CH Zurich
+names: Zurigo
+about: I romani avevano qui una dogana chiamata Turicum. Nel XVI secolo Huldrych Zwingli vi guidò la Riforma, e oggi è il principale centro finanziario della Svizzera.
+
+CITY CH Geneva
+names: Ginevra
+about: Giovanni Calvino ne fece una roccaforte della Riforma nel XVI secolo. È la sede della Croce Rossa e di molti uffici delle Nazioni Unite.
+
+CITY CH Basel
+names: Basilea
+about: Si trova sul Reno, dove si incontrano la Svizzera, la Francia e la Germania. La sua università, fondata nel 1460, è la più antica della Svizzera, e la città è un centro dell'industria chimica e farmaceutica.
+
+CITY SY Damascus
+names: Damasco
+about: È spesso detta la più antica capitale del mondo abitata senza interruzione. San Paolo si convertì sulla strada per Damasco, e la via della città chiamata Diritta esiste ancora.
+
+CITY SY Aleppo
+names: Aleppo
+about: La sua cittadella, su una collina, era uno dei castelli medievali più grandi. I suoi mercati coperti erano tra i più grandi del mondo prima della guerra civile, che ha distrutto gran parte della città vecchia.
+
+CITY SY Homs
+names: Homs
+about: Era la città romana di Emesa, la patria di una famiglia che nel III secolo diede a Roma alcuni imperatori. La guerra civile ne ha distrutto gran parte.
+
+CITY SY Latakia
+names: Latakia; Laodicea
+about: Il porto principale della Siria fu fondato dai seleucidi con il nome di Laodicea. La sua regione è nota per il tabacco.
+
+CITY TW Taipei
+names: Taipei
+about: Alla fine del XIX secolo divenne la capitale della provincia Qing di Taiwan. Il suo Museo Nazionale del Palazzo conserva tesori portati dalla Città Proibita di Pechino.
+
+CITY TW Kaohsiung
+names: Kaohsiung
+about: Da villaggio di pescatori è diventata il porto più grande di Taiwan.
+
+CITY TW Taichung
+names: Taichung
+about: Si trova nel mezzo della pianura occidentale e ha un clima mite. Si dice che il bubble tea sia stato inventato qui negli anni Ottanta.
+
+CITY TW Tainan
+names: Tainan
+about: La città più antica di Taiwan crebbe accanto al forte costruito dagli olandesi nel 1624 e fu la capitale dell'isola per due secoli. Ha centinaia di templi.
+
+CITY TJ Dushanbe
+names: Dushanbe; Dušanbe
+about: Da villaggio divenne la capitale della Repubblica sovietica tagica, con il nome di Stalinabad dal 1929 al 1961. L'asta della sua bandiera fu un tempo la più alta del mondo.
+
+CITY TJ Khujand
+names: Khujand
+about: È una delle città più antiche dell'Asia centrale, e si pensa che sorga sul luogo di Alessandria Eschate, "l'Alessandria più lontana", fondata da Alessandro Magno.
+
+CITY TZ Dodoma
+names: Dodoma
+about: Crebbe da una cittadina sulla ferrovia centrale, costruita dai tedeschi all'inizio del XX secolo. I vigneti dei dintorni danno vino.
+
+CITY TZ Dar es Salaam
+names: Dar es Salaam
+about: La fondò il sultano di Zanzibar negli anni Sessanta dell'Ottocento come suo "porto di pace". Fu la capitale finché il governo cominciò a trasferirsi a Dodoma, ed è ancora la città più grande della Tanzania.
+
+CITY TZ Mwanza
+names: Mwanza
+about: Si trova sulla riva meridionale del Lago Vittoria, tra grandi rocce di granito. È un centro della pesca e del cotone.
+
+CITY TZ Arusha
+names: Arusha
+about: Si trova ai piedi del monte Meru ed è il punto di partenza dei safari verso il Serengeti e il Kilimangiaro. Qui aveva sede il tribunale per il genocidio in Ruanda.
+
+CITY TH Bangkok
+names: Bangkok
+about: Il re Rama I ne fece la capitale nel 1782, dopo la distruzione di Ayutthaya. Il Grande Palazzo e il tempio del Buddha di Smeraldo sorgono vicino al fiume Chao Phraya.
+
+CITY TH Chiang Mai
+names: Chiang Mai
+about: Il re Mangrai la fondò nel 1296 come capitale del regno di Lanna. La sua città vecchia è circondata da un fossato e ha molti templi.
+
+CITY TH Hat Yai
+names: Hat Yai
+about: La città più grande della Thailandia meridionale crebbe intorno a un nodo ferroviario nel XX secolo. È una vivace città di mercato vicino al confine con la Malaysia.
+
+CITY TG Lomé
+names: Lomé
+about: Divenne la capitale della colonia tedesca del Togoland nel 1897. Qui nel 1975 fu firmata la Convenzione di Lomé tra l'Europa e decine di paesi.
+
+CITY TG Sokodé
+names: Sokodé
+about: La seconda città del Togo si trova nel mezzo del paese ed è la città principale del popolo tem.
+
+CITY TO Nukuʻalofa
+names: Nukuʻalofa
+about: Il suo nome significa "dimora dell'amore". Nel 2006 gran parte del suo centro bruciò durante dei disordini, e da allora è stato ricostruito.
+
+CITY TT Port of Spain
+names: Port of Spain
+about: Divenne la capitale di Trinidad nel 1757, al posto di San José. La sua Queen's Park Savannah è uno dei parchi cittadini più grandi dei Caraibi.
+
+CITY TT San Fernando
+names: San Fernando
+about: La seconda città di Trinidad si trova ai piedi della San Fernando Hill, sulla costa occidentale. Crebbe con lo zucchero e poi con il petrolio.
+
+CITY TN Tunis
+names: Tunisi
+about: Divenne la capitale nel XIII secolo sotto la dinastia degli hafsidi. La sua medina, con la moschea Zitouna nel cuore, è patrimonio dell'umanità.
+
+CITY TN Sfax
+names: Sfax
+about: La seconda città della Tunisia è un porto per l'olio d'oliva e i fosfati. La sua medina è ancora cinta da mura.
+
+CITY TN Sousse
+names: Susa; Sousse
+about: Fondata dai fenici come Hadrumetum, ha un monastero fortificato, il ribat, dell'VIII secolo. La sua medina è patrimonio dell'umanità.
+
+CITY TR Ankara
+names: Ankara
+about: Era la città romana di Ancira, dove sul muro di un tempio si legge ancora un racconto delle imprese dell'imperatore Augusto. Era una cittadina, prima di diventare la capitale.
+
+CITY TR Istanbul
+names: Istanbul
+about: Fondata dai greci come Bisanzio, divenne Costantinopoli, la capitale dell'Impero romano e poi di quello ottomano. Sta sulle due rive del Bosforo, in Europa e in Asia.
+
+CITY TR İzmir
+names: Smirne
+about: Fondata dai greci, in turco si chiama İzmir, e fu uno dei grandi porti commerciali del Mediterraneo orientale. Nel 1922 un incendio ne distrusse gran parte.
+
+CITY TR Bursa
+names: Bursa
+about: Fu la prima capitale dell'Impero ottomano, e vi sono sepolti i primi sultani. Era un centro del commercio della seta.
+
+CITY TM Ashgabat
+names: Ashgabat
+about: Nacque come forte russo nel 1881. Il suo nome significa "città dell'amore".
+
+CITY TM Türkmenabat
+names: Türkmenabat
+about: Si trova sull'Amu Darya vicino al confine con l'Uzbekistan, e per molto tempo si chiamò Chardzhou. È un centro della coltivazione del cotone.
+
+CITY TV Funafuti
+names: Funafuti
+about: Durante la seconda guerra mondiale le forze americane vi costruirono una pista per aerei. L'atollo è solo pochi metri sopra il mare, e l'acqua che sale lo minaccia.
+
+CITY UG Kampala
+names: Kampala
+about: Crebbe intorno alla collina di Mengo, la sede dei re del Buganda, e al forte che l'agente britannico Lugard costruì su una collina vicina. Divenne la capitale con l'indipendenza, nel 1962.
+
+CITY UG Jinja
+names: Jinja
+about: Si trova dove il Nilo Bianco esce dal Lago Vittoria. Una sua diga dà gran parte dell'elettricità dell'Uganda.
+
+CITY UA Kyiv
+names: Kiev
+about: La leggenda dice che la fondarono tre fratelli e la loro sorella, e nel X secolo divenne il centro della Rus' di Kiev. I mongoli la distrussero nel 1240.
+
+CITY UA Kharkiv
+names: Kharkiv
+about: Fondata nel XVII secolo, fu la prima capitale dell'Ucraina sovietica, fino al 1934. Dal 2022 è stata bombardata pesantemente.
+
+CITY UA Odesa
+names: Odessa
+about: Caterina la Grande la fondò nel 1794 come porto sul Mar Nero. La sua scalinata Potëmkin scende dalla città al porto.
+
+CITY UA Lviv
+names: Leopoli
+about: Fondata nel XIII secolo, appartenne alla Polonia e poi all'Austria, quando si chiamava Lemberg. Il suo centro storico è patrimonio dell'umanità.
+
+CITY AE Abu Dhabi
+names: Abu Dhabi
+about: La famiglia Al Nahyan la governa dal XVIII secolo, e la scoperta del petrolio nel 1958 la rese ricca. La sua Grande Moschea dello sceicco Zayed è una delle più grandi del mondo.
+
+CITY AE Dubai
+names: Dubai
+about: Era una cittadina di mercanti e di cercatori di perle su un'insenatura, ed è diventata una metropoli globale, con l'edificio più alto del mondo, il Burj Khalifa.
+
+CITY AE Al Ain
+names: Al Ain
+about: Città-oasi sul confine con l'Oman, ha tombe antiche e vecchi canali d'acqua. Lo sceicco Zayed, il fondatore del paese, la governò prima di diventare sovrano di Abu Dhabi.
+
+CITY GB London
+names: Londra
+about: La fondarono i romani come Londinium. Il Grande incendio del 1666 distrusse la maggior parte della città vecchia, e nel XIX secolo era la città più grande del mondo.
+
+CITY GB Birmingham
+names: Birmingham
+about: Con la rivoluzione industriale divenne una città di officine e di fabbriche, detta la città dei mille mestieri.
+
+CITY GB Manchester
+names: Manchester
+about: Fu la prima città industriale del mondo, nata dalle fabbriche di cotone. Nel 1830 la prima ferrovia tra due città la collegò a Liverpool.
+
+CITY GB Glasgow
+names: Glasgow
+about: Si arricchì con il tabacco e poi con i cantieri navali sul Clyde. È la città più grande della Scozia.
+
+CITY US Washington, D.C.
+names: Washington
+about: George Washington scelse il luogo sul Potomac nel 1791. Nel 1814 i soldati britannici incendiarono la Casa Bianca e il Campidoglio.
+
+CITY US New York
+names: New York
+about: La fondarono gli olandesi come Nuova Amsterdam, e nel 1664 gli inglesi le cambiarono nome. Da Ellis Island passarono milioni di immigrati, e qui hanno la loro sede le Nazioni Unite.
+
+CITY US Los Angeles
+names: Los Angeles
+about: La fondarono gli spagnoli nel 1781, e divenne americana nel 1848. Hollywood ne fece il centro dell'industria del cinema.
+
+CITY US Chicago
+names: Chicago
+about: Crebbe nel XIX secolo come snodo delle ferrovie e dei Grandi Laghi. Dopo un grande incendio nel 1871 fu ricostruita con i primi grattacieli.
+
+CITY UY Montevideo
+names: Montevideo
+about: La fondarono gli spagnoli negli anni Venti del Settecento come fortezza sul Río de la Plata. Ci vive più di un terzo degli uruguaiani.
+
+CITY UY Salto
+names: Salto
+about: Si trova sul fiume Uruguay, di fronte all'Argentina, vicino a sorgenti calde e alla diga di Salto Grande.
+
+CITY UZ Tashkent
+names: Tashkent
+about: Antica oasi della Via della Seta, fu presa dalla Russia nel 1865 e divenne il centro del Turkestan russo.
+
+CITY UZ Samarkand
+names: Samarcanda
+about: Nel XIV secolo Tamerlano ne fece la capitale del suo impero e la riempì di moschee e madrase coperte di piastrelle azzurre. La sua piazza, il Registan, è una delle più belle del mondo islamico.
+
+CITY UZ Namangan
+names: Namangan
+about: Città della fertile valle di Fergana, è nota per i suoi giardini e il suo artigianato.
+
+CITY VU Port Vila
+names: Port Vila
+about: Fu la sede del governo comune di britannici e francesi nelle Nuove Ebridi. Nel 2015 il ciclone Pam la colpì duramente.
+
+CITY VU Luganville
+names: Luganville
+about: La seconda città di Vanuatu, su Espiritu Santo, crebbe intorno a una grande base americana della seconda guerra mondiale. Il materiale gettato in mare dopo la guerra è oggi una meta dei subacquei, detta Million Dollar Point.
+
+CITY VE Caracas
+names: Caracas
+about: La fondò Diego de Losada nel 1567. Il suo centro storico fu ricostruito dopo un terremoto nel 1812, e sopra la città si alza il monte El Ávila.
+
+CITY VE Maracaibo
+names: Maracaibo
+about: Si trova sul lago che porta lo stesso nome, sopra uno dei giacimenti di petrolio più ricchi del mondo. Il lungo ponte sul lago fu aperto nel 1962.
+
+CITY VE Valencia
+names: Valencia
+about: Fondata nel 1555, è la terza città del Venezuela e un centro industriale. Lì vicino si combatté nel 1821 la battaglia di Carabobo, che portò all'indipendenza.
+
+CITY VE Barquisimeto
+names: Barquisimeto
+about: È nota come la capitale musicale del Venezuela. Ogni gennaio vi si tiene una grande processione per la Divina Pastora.
+
+CITY VN Hanoi
+names: Hanoi
+about: Divenne la capitale nel 1010, quando il re Lý Thái Tổ la chiamò Thăng Long, "drago che sale". Le strade del quartiere vecchio portano il nome delle merci che un tempo vi si vendevano.
+
+CITY VN Ho Chi Minh City
+names: Ho Chi Minh; Saigon
+about: Con il nome di Saigon fu la capitale della Cocincina francese e poi del Vietnam del Sud. Cambiò nome dopo la fine della guerra, nel 1975.
+
+CITY VN Haiphong
+names: Haiphong
+about: È il porto principale del Vietnam settentrionale, sul delta del Fiume Rosso. La svilupparono i francesi alla fine del XIX secolo.
+
+CITY VN Da Nang
+names: Da Nang
+about: Qui sbarcarono nel 1965 le prime truppe da combattimento americane. Lì vicino si trovano l'antica città di mercanti di Hội An e le rovine di My Son.
+
+CITY YE Sana'a
+names: Sana'a
+about: È una delle più antiche città abitate del mondo, e la sua Grande Moschea risale ai primi tempi dell'islam. Dal 2014 è in mano agli houthi.
+
+CITY YE Aden
+names: Aden
+about: Il suo porto, in un antico cratere vulcanico, ne fece dal 1839 una stazione di carbone britannica. Fu la capitale dello Yemen del Sud fino al 1990.
+
+CITY YE Taiz
+names: Taiz
+about: Si trova ai piedi del monte Sabir e nel Medioevo fu una capitale della dinastia dei rasulidi. Durante la guerra civile è stata assediata.
+
+CITY ZM Lusaka
+names: Lusaka
+about: Prende il nome dal capo di un villaggio, Lusaaka. Nata come città giardino, è diventata una delle città dell'Africa australe che crescono più in fretta.
+
+CITY ZM Kitwe
+names: Kitwe
+about: Crebbe negli anni Trenta intorno alla miniera di rame di Nkana ed è il centro della Copperbelt, la "cintura del rame".
+
+CITY ZW Harare
+names: Harare
+about: Fu la capitale della Rhodesia del Sud e della Federazione della Rhodesia e del Nyasaland. Prende il nome da un capo locale, Neharawa.
+
+CITY ZW Bulawayo
+names: Bulawayo
+about: Fu la città reale di Lobengula, il re degli ndebele, e il suo nome significa "luogo del massacro". Divenne il centro industriale della Rhodesia.

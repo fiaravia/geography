@@ -1,0 +1,1063 @@
+# All countries in Italian. An entry starts with the code of its country.
+# names: the first one is shown, the others are right answers too.
+# capitals: only where the first city of the country in places.txt is not enough, because others count too or there is none.
+# old: a former name, for some countries.
+# fact: about the capital. A question shows it, so it does not name the capital or the country.
+# history: a few sentences.
+
+AF
+names: Afghanistan
+fact: Babur, il fondatore dell'Impero moghul, è sepolto qui in un giardino a terrazze.
+history: I suoi passi di montagna collegavano la Persia, l'India e l'Asia centrale, e li attraversarono molti eserciti, da Alessandro Magno a Gengis Khan. Ahmad Shah Durrani fondò lo Stato moderno nel 1747. Dal 1979 il paese ha vissuto un'invasione sovietica, una guerra civile e due periodi di governo dei talebani.
+
+AL
+names: Albania
+fact: Un sindaco che era stato pittore fece dipingere a colori vivaci i suoi palazzoni grigi.
+history: Nel XV secolo il suo eroe Scanderbeg tenne testa agli ottomani per un quarto di secolo, ma il dominio ottomano durò fino al 1912, quando l'Albania si dichiarò indipendente. Dal 1944 ai primi anni Novanta fu governata dai comunisti e fu uno dei paesi più chiusi del mondo.
+
+DZ
+names: Algeria
+fact: È detta la Città Bianca per le case imbiancate a calce che salgono dalla baia; il suo quartiere antico è la Casba.
+history: La governarono uno dopo l'altro i re numidi, Roma, le dinastie arabe e gli ottomani. La Francia la invase nel 1830 e più tardi ne fece una parte della Francia stessa. Dopo una guerra d'indipendenza iniziata nel 1954, l'Algeria divenne indipendente nel 1962.
+
+AD
+names: Andorra
+fact: È la capitale più alta d'Europa e si trova in una valle dei Pirenei.
+history: Dal 1278 la governano insieme due principi: il vescovo di Urgell, in Catalogna, e il sovrano di Francia, oggi il suo presidente. Questo antico accordo vale ancora, ma nel 1993, con la sua prima costituzione, Andorra è diventata una democrazia parlamentare.
+
+AO
+names: Angola
+fact: Fondata dall'esploratore Paulo Dias de Novais, divenne uno dei porti principali della tratta degli schiavi verso il Brasile.
+history: Quando i portoghesi arrivarono, alla fine del XV secolo, qui c'erano i regni del Kongo e di Ndongo. Il Portogallo tenne queste terre per circa quattro secoli e dai loro porti spedì nelle Americhe milioni di persone ridotte in schiavitù. All'indipendenza, nel 1975, seguì una guerra civile che durò fino al 2002.
+
+AG
+names: Antigua e Barbuda; Antigua
+fact: Le bianche torri gemelle della sua cattedrale si alzano sopra un porto usato dalle navi da crociera.
+history: Colombo avvistò Antigua nel 1493 e le diede il nome di una chiesa di Siviglia. I coloni inglesi arrivarono nel 1632 e vi coltivarono canna da zucchero con africani ridotti in schiavitù. Antigua e Barbuda divennero indipendenti insieme nel 1981.
+
+AR
+names: Argentina
+fact: Il tango è nato nei quartieri del suo porto, e il suo nome significa "buoni venti".
+history: La Spagna governò queste terre prima da Lima e poi da Buenos Aires, e nel 1816 l'Argentina si dichiarò indipendente. Intorno al 1900 arrivarono milioni di immigrati dall'Italia e dalla Spagna, e divenne uno dei paesi più ricchi del mondo. Il XX secolo portò Perón, colpi di Stato militari e, nel 1982, una guerra con il Regno Unito per le Falkland.
+
+AM
+names: Armenia
+fact: Più antica di Roma, nacque come fortezza di Erebuni e guarda verso il monte Ararat.
+history: Nel 301 fu il primo paese a fare del cristianesimo la religione di Stato. Romani, persiani, arabi, ottomani e russi se la contesero per secoli, e nel 1915 il governo ottomano deportò e uccise gli armeni del suo impero in un genocidio. Nel 1991 divenne indipendente dall'Unione Sovietica.
+
+AU
+names: Australia
+old: Nuova Olanda
+fact: Fu costruita da zero come compromesso tra due città rivali, su progetto di Walter Burley Griffin.
+history: Gli aborigeni e gli isolani dello Stretto di Torres vivono qui da almeno 50.000 anni. Nel 1788 la Gran Bretagna fondò a Sydney Cove una colonia penale, e lungo le coste crebbero sei colonie. Nel 1901 si unirono nel Commonwealth dell'Australia.
+
+AT
+names: Austria
+fact: Fu la sede degli Asburgo, e in epoche diverse ci vissero Mozart, Beethoven e Freud.
+history: Per più di sei secoli fu il cuore delle terre degli Asburgo, il cui impero andava ben oltre i suoi confini. L'impero si dissolse nel 1918, e nel 1938 la Germania nazista si annesse l'Austria. Tornò del tutto indipendente nel 1955 e da allora è neutrale.
+
+AZ
+names: Azerbaigian; Azerbaijan; Azerbaigan
+fact: È la capitale più bassa del mondo: si trova sotto il livello del mare, sulla riva del Caspio.
+history: Questa terra sul Mar Caspio fu governata da persiani, arabi, mongoli e turchi, e all'inizio del XIX secolo la prese la Russia. Nel 1918 vi nacque quella che spesso è detta la prima repubblica democratica del mondo musulmano, a cui l'esercito sovietico mise fine due anni dopo. Di nuovo indipendente dal 1991, ha combattuto contro l'Armenia per il Karabakh e nel 2023 si è ripreso tutta la regione.
+
+BS
+names: Bahamas
+fact: All'inizio del Settecento era una base di pirati, tra cui Barbanera.
+history: Qui Colombo sbarcò per la prima volta nelle Americhe, nel 1492, su un'isola che i lucayani chiamavano Guanahani. In pochi decenni i lucayani furono portati via come schiavi. Le isole furono britanniche dal XVII secolo fino all'indipendenza, nel 1973.
+
+BH
+names: Bahrein; Bahrain
+fact: Citata per la prima volta in un manoscritto del 1345, prima del petrolio viveva di commercio e di perle.
+history: Fu probabilmente il cuore di Dilmun, un'antica terra di commerci tra la Mesopotamia e la valle dell'Indo. La famiglia Al Khalifa lo governa dal 1783. Nel 1932 qui fu trovato il petrolio, per la prima volta sulla sponda araba del Golfo, e nel 1971 il paese divenne indipendente dal Regno Unito.
+
+BD
+names: Bangladesh
+old: Pakistan orientale
+fact: Capitale di una provincia moghul un tempo famosa per la sua mussola, oggi è nota per i risciò a pedali.
+history: Il Bengala fu una ricca provincia sotto dinastie buddhiste, indù e musulmane e poi sotto il dominio britannico. Quando nel 1947 l'India britannica fu divisa, questa parte orientale del Bengala divenne il Pakistan orientale. Nel 1971, dopo una guerra, divenne indipendente come Bangladesh, la terra dei bengalesi.
+
+BB
+names: Barbados
+fact: George Washington soggiornò qui da giovane, nel suo unico viaggio oltremare.
+history: I coloni inglesi arrivarono nel 1627, e in pochi decenni l'isola si coprì di piantagioni di canna da zucchero lavorate da africani ridotti in schiavitù. Restò inglese, e poi britannica, senza interruzioni fino all'indipendenza, nel 1966. Nel 2021 è diventata una repubblica con un proprio presidente.
+
+BY
+names: Bielorussia; Belarus
+old: Russia Bianca
+fact: Quasi del tutto distrutta nella seconda guerra mondiale, fu ricostruita con larghi viali staliniani.
+history: Per secoli le sue terre appartennero al Granducato di Lituania e poi alla Confederazione polacco-lituana, finché alla fine del XVIII secolo le prese la Russia. La seconda guerra mondiale uccise circa un quarto dei suoi abitanti. Divenne indipendente nel 1991, quando l'Unione Sovietica si sciolse.
+
+BE
+names: Belgio
+fact: Ospita il quartier generale della NATO, e la sua mascotte è una piccola fontana di bronzo con un bambino che fa la pipì.
+history: Nel Medioevo le sue città si arricchirono con i tessuti e il commercio, sotto i duchi di Borgogna e poi sotto gli Asburgo. Nel 1830 si staccò dai Paesi Bassi e divenne un regno. Occupato in entrambe le guerre mondiali, oggi è uno Stato federale dove si parla soprattutto olandese al nord e francese al sud.
+
+BZ
+names: Belize
+old: Honduras britannico
+fact: Fu costruita nell'interno, dopo che nel 1961 l'uragano Hattie aveva devastato la vecchia capitale sulla costa.
+history: Più di mille anni fa qui fiorirono città maya come Caracol. Dal XVII secolo i taglialegna britannici si stabilirono sulla costa, che divenne la colonia dell'Honduras britannico. Nel 1981 ottenne l'indipendenza con il nome di Belize, ed è l'unico paese dell'America centrale dove la lingua ufficiale è l'inglese.
+
+BJ
+names: Benin
+old: Dahomey
+fact: Il nome glielo diedero i portoghesi, ma gran parte del governo lavora in una città più grande lì vicino.
+history: Dal XVII secolo dominò qui il regno del Dahomey, noto per i suoi reggimenti di donne soldato, che si arricchì con la tratta degli schiavi. La Francia lo conquistò negli anni Novanta dell'Ottocento. Divenne indipendente nel 1960 e prese il nome di Benin nel 1975.
+
+BT
+names: Bhutan
+fact: Non ha semafori: il traffico lo dirigono i poliziotti a gesti.
+history: Nel XVII secolo il lama Ngawang Namgyal unì le sue valli e costruì molte delle fortezze, chiamate dzong, che esistono ancora. Dal 1907 ha un re. Il Bhutan si è aperto lentamente al mondo dagli anni Sessanta e ha tenuto le sue prime elezioni parlamentari nel 2008.
+
+BO
+names: Bolivia
+capitals: Sucre; La Paz
+old: Alto Perù
+fact: In questa città di bianchi edifici coloniali fu dichiarata l'indipendenza, ma il governo sta altrove.
+history: La cultura di Tiwanaku fiorì vicino al Lago Titicaca, e più tardi gli inca governarono gli altopiani. Sotto la Spagna, la montagna di Potosí fu una delle più ricche fonti d'argento del mondo. La Bolivia divenne indipendente nel 1825, prese il nome da Simón Bolívar e nella guerra del Pacifico perse la sua costa a favore del Cile.
+
+BA
+names: Bosnia ed Erzegovina; Bosnia; Bosnia-Erzegovina
+fact: L'assassinio di un arciduca, qui nel giugno del 1914, scatenò la prima guerra mondiale.
+history: Regno medievale, fu governata per quattro secoli dagli ottomani e poi dall'Austria-Ungheria. Nel XX secolo fece parte della Jugoslavia. Quando la Jugoslavia si dissolse, nel 1992 si dichiarò indipendente, e seguì una guerra durata fino al 1995 che uccise circa centomila persone.
+
+BW
+names: Botswana
+old: Bechuanaland
+fact: Fu costruita negli anni Sessanta, perché il vecchio centro amministrativo si trovava fuori dal paese.
+history: Nel 1885 divenne il protettorato britannico del Bechuanaland. All'indipendenza, nel 1966, era uno dei paesi più poveri del mondo. I diamanti trovati poco dopo ne fecero una delle economie a crescita più rapida.
+
+BR
+names: Brasile
+fact: Progettata da Lúcio Costa e Oscar Niemeyer, vista dall'alto ha la forma di un aeroplano.
+history: Il Portogallo ne prese possesso nel 1500 e vi portò più africani ridotti in schiavitù che in qualsiasi altra colonia delle Americhe. Nel 1808 la famiglia reale portoghese fuggì da Napoleone a Rio de Janeiro, e nel 1822 il Brasile divenne un impero indipendente. Abolì la schiavitù nel 1888 e un anno dopo divenne una repubblica.
+
+BN
+names: Brunei
+fact: Accanto alla città c'è Kampong Ayer, un grande villaggio di case su palafitte sopra il fiume.
+history: Nel XV e nel XVI secolo i suoi sultani governavano gran parte del Borneo e alcune zone delle Filippine. Il sultanato si ridusse a due piccoli lembi di terra e nel 1888 divenne un protettorato britannico. Nel 1929 fu trovato il petrolio, e nel 1984 il Brunei divenne indipendente.
+
+BG
+names: Bulgaria
+fact: Si trova ai piedi del monte Vitosha, sul sito della città romana di Serdica.
+history: Il Primo Impero bulgaro, fondato nel 681, fu una delle grandi potenze dell'Europa medievale, e qui prese forma l'alfabeto cirillico. Gli ottomani la governarono per quasi cinque secoli, fino al 1878. Dopo 45 anni di regime comunista, nel 1990 tenne libere elezioni.
+
+BF
+names: Burkina Faso
+old: Alto Volta
+fact: Ogni due anni ospita il FESPACO, il più grande festival del cinema dell'Africa.
+history: Qui per secoli ci furono i regni dei mossi, prima che la Francia ne facesse la colonia dell'Alto Volta. Divenne indipendente nel 1960. Nel 1984 il presidente Thomas Sankara cambiò il nome in Burkina Faso, "terra degli uomini integri".
+
+BI
+names: Burundi
+fact: Sede della monarchia fino al 1966, nel 2019 è diventata la capitale politica.
+history: Un regno governò queste colline per secoli, prima che ne prendessero il controllo la Germania e poi il Belgio. Il Burundi divenne indipendente nel 1962, e quattro anni dopo la monarchia finì. Da allora ha sofferto violenze tra hutu e tutsi, compresa una guerra civile dal 1993 al 2005.
+
+KH
+names: Cambogia
+fact: Si trova dove il Tonlé Sap incontra il Mekong. Nel 1975 i khmer rossi la svuotarono dei suoi abitanti.
+history: Da Angkor, tra il IX e il XV secolo, l'Impero khmer governò gran parte del Sud-est asiatico continentale. Nel 1863 la Francia fece della Cambogia un protettorato, e nel 1953 il paese divenne indipendente. Sotto i khmer rossi, dal 1975 al 1979, morirono più di un milione e mezzo di persone.
+
+CM
+names: Camerun
+fact: Nacque negli anni Ottanta dell'Ottocento come avamposto tedesco sulle colline tra i fiumi Nyong e Sanaga.
+history: La Germania ne fece una colonia nel 1884, e dopo la prima guerra mondiale fu diviso tra la Francia e la Gran Bretagna. La parte francese divenne indipendente nel 1960, e un anno dopo le si unì la parte britannica del sud. È spesso chiamato "l'Africa in miniatura" per i suoi molti paesaggi e popoli.
+
+CA
+names: Canada
+fact: Come capitale la scelse la regina Vittoria. D'inverno il suo canale diventa una lunga pista di pattinaggio.
+history: Le Prime Nazioni e gli inuit vissero qui per migliaia di anni prima dell'arrivo dei coloni francesi e britannici. La Gran Bretagna ottenne la Nuova Francia nel 1763, e nel 1867 diverse colonie si unirono nel Dominion del Canada. Nel 1982 il paese ottenne il pieno controllo della sua costituzione.
+
+CV
+names: Capo Verde; Cabo Verde
+fact: Il suo nome in portoghese significa "spiaggia", e il suo centro storico sta su un altopiano sopra il mare.
+history: Le isole erano disabitate quando i portoghesi le trovarono, intorno al 1456. La loro prima città, Ribeira Grande, divenne un centro della tratta atlantica degli schiavi. Capo Verde divenne indipendente nel 1975, e molti dei suoi abitanti vivono all'estero.
+
+CF
+names: Repubblica Centrafricana; Centrafrica
+old: Ubangi-Sciari
+fact: Fu fondata nel 1889 come avamposto francese accanto alle rapide del fiume Ubangi.
+history: Per secoli i razziatori di schiavi degli Stati vicini portarono via la gente da queste terre. La Francia ne fece la colonia dell'Ubangi-Sciari, che divenne indipendente nel 1960. Nel 1977 il suo capo, Jean-Bédel Bokassa, si incoronò imperatore, e il paese ha visto molti colpi di Stato e guerre.
+
+TD
+names: Ciad
+fact: Chiamata Fort-Lamy fino al 1973, si trova dove si incontrano i fiumi Chari e Logone.
+history: L'impero di Kanem-Bornu dominò la regione del Lago Ciad per circa mille anni. La Francia la conquistò intorno al 1900, e il Ciad divenne indipendente nel 1960. Seguirono decenni di guerra civile e, negli anni Ottanta, una guerra contro la Libia.
+
+CL
+names: Cile
+fact: La fondò Pedro de Valdivia nel 1541, in una valle da cui si vedono le Ande.
+history: I mapuche resistettero per secoli prima agli inca e poi agli spagnoli. Il Cile divenne indipendente nel 1818 e nella guerra del Pacifico conquistò il nord ricco di nitrati, che era del Perù e della Bolivia. Nel 1973 il generale Pinochet rovesciò il presidente Allende e governò fino al 1990.
+
+CN
+names: Cina; Repubblica Popolare Cinese
+old: Catai
+fact: Qui si trova la Città Proibita, ed è la prima città ad aver ospitato sia le Olimpiadi estive sia quelle invernali.
+history: Nel 221 a.C. il primo imperatore unì il paese, e da allora le dinastie cinesi governarono per più di duemila anni. L'ultima, quella dei Qing, cadde nel 1912. Dopo una guerra civile, nel 1949 i comunisti fondarono la Repubblica Popolare.
+
+CO
+names: Colombia
+old: Nuova Granada
+fact: Si trova su un alto pianoro delle Ande, la domenica chiude al traffico le strade principali ed è nota per il Museo dell'Oro.
+history: I muisca vivevano sull'altopiano dove oggi sorge Bogotà, e le loro offerte d'oro ispirarono la leggenda dell'Eldorado. La Colombia conquistò l'indipendenza dalla Spagna nel 1819, sotto Simón Bolívar. Panama si staccò nel 1903, e più tardi il paese soffrì decenni di conflitto con la guerriglia e i cartelli della droga.
+
+KM
+names: Comore
+fact: Si trova ai piedi del Karthala, un vulcano attivo.
+history: Su queste isole vulcaniche si stabilirono mercanti arabi e persiani, che portarono l'islam. La Francia le governò dal XIX secolo. Nel 1975 tre delle quattro isole votarono per l'indipendenza, mentre Mayotte rimase francese, e da allora il paese ha visto molti colpi di Stato.
+
+CR
+names: Costa Rica
+fact: Il suo Teatro Nazionale aprì nel 1897, quando le esportazioni di caffè avevano arricchito la città.
+history: Colombo sbarcò qui nel 1502, ma la Spagna trovò poco oro su questa "costa ricca", e la colonia rimase piccola e povera. Dopo l'indipendenza, nel 1821, divenne uno dei paesi più stabili della regione. Nel 1948 abolì l'esercito e spese quei soldi per la scuola e la sanità.
+
+HR
+names: Croazia
+fact: Nacque da due cittadine rivali su due colline, Gradec e Kaptol.
+history: Nel Medioevo la Croazia fu un regno a sé, poi per otto secoli ebbe lo stesso re dell'Ungheria. Venezia possedeva gran parte della costa, e gli Asburgo governavano il resto. Dopo la seconda guerra mondiale fece parte della Jugoslavia comunista, e nel 1991 si dichiarò indipendente.
+
+CU
+names: Cuba
+fact: Nel suo porto si riunivano le flotte spagnole cariche di tesori prima di attraversare l'Atlantico.
+history: La Spagna la tenne per quattro secoli, e nel XIX secolo fu il maggior produttore di zucchero del mondo, coltivato in gran parte da africani ridotti in schiavitù. L'indipendenza arrivò nel 1902, dopo una guerra in cui intervennero gli Stati Uniti. Nel 1959 la rivoluzione di Fidel Castro prese il potere e ne fece uno Stato comunista.
+
+CY
+names: Cipro
+fact: Una zona cuscinetto delle Nazioni Unite attraversa il centro e divide la città in due.
+history: La governarono greci, fenici, romani, crociati, veneziani e ottomani, e nel 1878 subentrò la Gran Bretagna. Divenne indipendente nel 1960. Dall'invasione turca del 1974 l'isola è divisa tra un sud greco-cipriota e un nord turco-cipriota.
+
+CZ
+names: Cechia; Repubblica Ceca
+fact: Il suo orologio astronomico fu installato nel 1410 ed è il più antico ancora in funzione.
+history: Nel XIV secolo i re di Boemia fecero di Praga la capitale del Sacro Romano Impero. Gli Asburgo la governarono dal 1526 fino alla nascita della Cecoslovacchia, nel 1918. Nel 1993 il paese si divise pacificamente in Repubblica Ceca e Slovacchia.
+
+DK
+names: Danimarca
+fact: Qui si trovano il parco divertimenti dei Giardini di Tivoli e la statua della Sirenetta.
+history: Da qui i vichinghi salpavano per razziare e colonizzare mezza Europa, e in certe epoche i re danesi governarono la Norvegia, la Svezia e l'Inghilterra. La Danimarca perse la Norvegia nel 1814 e lo Schleswig e l'Holstein nel 1864. La Groenlandia e le Isole Faroe ne fanno ancora parte e si governano da sole.
+
+DJ
+names: Gibuti; Djibouti
+old: Somalia francese
+fact: È un porto vicino all'imbocco del Mar Rosso, al capolinea della ferrovia da Addis Abeba.
+history: Su questa costa all'imbocco del Mar Rosso vivevano pastori afar e issa. Alla fine del XIX secolo la Francia ne fece una colonia, la Somalia francese. Divenne indipendente nel 1977 e ospita basi militari di diversi paesi stranieri.
+
+DM
+names: Dominica
+fact: I coloni francesi le diedero il nome delle canne che crescevano lungo il suo fiume.
+history: Da quest'isola ripida e coperta di foreste i kalinago tennero lontani gli europei più a lungo che da quasi ogni altra dei Caraibi. La Francia e la Gran Bretagna se la contesero, e dal 1763 fu britannica. Divenne indipendente nel 1978, e molti kalinago vivono ancora in un territorio tutto loro sulla costa orientale.
+
+DO
+names: Repubblica Dominicana
+fact: È la più antica città europea ancora abitata delle Americhe, con la prima cattedrale costruita laggiù.
+history: Colombo raggiunse Hispaniola nel 1492, e gli spagnoli fecero dell'isola la base della loro prima colonia nelle Americhe. Nel 1844 la parte orientale si rese indipendente da Haiti. Rafael Trujillo la governò come dittatore dal 1930 fino a quando fu ucciso, nel 1961.
+
+CD
+names: RD del Congo; Repubblica Democratica del Congo; RDC; Congo-Kinshasa
+old: Zaire
+fact: La fondò nel 1881 l'esploratore Henry Morton Stanley. Fino al 1966 si chiamava Léopoldville.
+history: Quando i portoghesi arrivarono, nel XV secolo, l'ovest era del regno del Kongo. Dal 1885 il re Leopoldo II del Belgio tenne il Congo come colonia personale, dove milioni di persone morirono per il lavoro forzato, finché nel 1908 passò al Belgio. Dall'indipendenza, nel 1960, ha attraversato la dittatura di Mobutu e guerre che hanno coinvolto i paesi vicini.
+
+TL
+names: Timor Est; Timor Orientale; Timor-Leste
+old: Timor portoghese
+fact: Su un promontorio a est della città c'è una gigantesca statua di Cristo, un dono dell'Indonesia.
+history: Il Portogallo governò la metà orientale di Timor per circa quattro secoli. Nel 1975, pochi giorni dopo la dichiarazione d'indipendenza, l'Indonesia la invase e la tenne per 24 anni. Dopo un voto nel 1999 divenne indipendente nel 2002.
+
+EC
+names: Ecuador
+fact: Ai piedi del vulcano Pichincha, ha uno dei centri coloniali meglio conservati dell'America Latina.
+history: Quando gli spagnoli arrivarono, nel XVI secolo, i suoi altopiani facevano parte dell'Impero inca. Divenne indipendente nel 1822 come parte della Grande Colombia, da cui uscì nel 1830. Prende il nome dall'equatore, che lo attraversa poco a nord di Quito.
+
+EG
+names: Egitto
+old: Repubblica Araba Unita
+fact: La fondarono i fatimidi nel 969. La sua al-Azhar è una delle università più antiche del mondo.
+history: Per circa tremila anni i faraoni governarono la valle del Nilo e costruirono le piramidi e i grandi templi. Seguirono persiani, greci, romani, arabi e ottomani. La Gran Bretagna lo occupò nel 1882; nel 1922 divenne formalmente indipendente, e dopo la rivoluzione del 1952 una repubblica.
+
+SV
+names: El Salvador; Salvador
+fact: La sua valle è chiamata Valle delle Amache, tanto spesso la fanno dondolare i terremoti.
+history: Prima della conquista spagnola i pipil lo chiamavano Cuscatlán. Dopo l'indipendenza, nel 1821, si arricchì con il caffè, in mano a poche famiglie. Una guerra civile dal 1980 al 1992 uccise circa 75.000 persone.
+
+GQ
+names: Guinea Equatoriale
+old: Guinea spagnola
+fact: Progettata nella foresta pluviale, nel 2026 ha preso il posto di Malabo, un porto su un'isola, come capitale.
+history: Il Portogallo prese possesso delle sue isole nel XV secolo e le cedette alla Spagna nel 1778. La Guinea spagnola divenne indipendente nel 1968, ed è l'unico paese dell'Africa con lo spagnolo tra le lingue ufficiali. Il petrolio trovato negli anni Novanta ne ha fatto uno dei paesi africani più ricchi per abitante, ma la maggior parte della gente è rimasta povera.
+
+ER
+names: Eritrea
+fact: È nota per i suoi edifici modernisti italiani, tra cui un distributore di benzina a forma di aeroplano.
+history: La sua costa appartenne all'antico regno di Axum e più tardi agli ottomani. L'Italia ne fece una colonia nel 1890, e nel 1941 subentrò la Gran Bretagna. Unita poi all'Etiopia, conquistò l'indipendenza nel 1993 dopo una guerra di trent'anni.
+
+EE
+names: Estonia
+fact: Chiamato Reval per secoli, questo porto anseatico ha ancora le sue mura e le sue torri medievali.
+history: Cavalieri danesi e tedeschi la conquistarono nel XIII secolo, e per secoli le terre restarono ai nobili tedeschi, sotto il dominio svedese e poi russo. L'Estonia divenne indipendente nel 1918, fu occupata dall'Unione Sovietica nel 1940 e tornò indipendente nel 1991. La sua "rivoluzione cantata" riunì centinaia di migliaia di persone a cantare per la libertà.
+
+SZ
+names: Eswatini; Swaziland
+capitals: Mbabane; Lobamba
+old: Swaziland
+fact: Nel 1902 i britannici ne fecero il centro amministrativo. Il parlamento ha sede in una cittadina vicina.
+history: Il regno degli swazi prese forma tra il XVIII e il XIX secolo e conservò il suo re anche sotto i britannici. Divenne indipendente nel 1968 ed è una delle ultime monarchie assolute del mondo. Nel 2018 il re cambiò il nome in Eswatini, "terra degli swazi".
+
+ET
+names: Etiopia
+old: Abissinia
+fact: Il suo nome significa "nuovo fiore", e qui ha sede l'Unione Africana.
+history: Il regno di Axum, una delle grandi potenze del mondo antico, adottò il cristianesimo nel IV secolo. L'Etiopia sconfisse un esercito italiano ad Adua nel 1896 e non fu mai colonizzata, a parte i cinque anni di occupazione italiana dal 1936. Il suo ultimo imperatore, Hailé Selassié, fu deposto nel 1974.
+
+FJ
+names: Figi; Fiji; Isole Figi
+fact: Prese il posto di Levuka, la prima capitale coloniale, che sotto le sue scogliere non aveva spazio per crescere.
+history: In queste isole si incontrarono polinesiani e melanesiani. Nel 1874 i capi delle Figi cedettero le isole alla Gran Bretagna, che portò lavoratori dall'India nelle piantagioni di canna da zucchero. Divennero indipendenti nel 1970 e da allora hanno visto diversi colpi di Stato.
+
+FI
+names: Finlandia
+fact: La fondò un re svedese nel 1550, per fare concorrenza al porto sull'altra sponda del golfo.
+history: Per sei secoli fece parte della Svezia, e nel 1809 divenne un granducato dell'Impero russo. La Finlandia si dichiarò indipendente nel 1917, e seguì una breve guerra civile. Nel 1939 combatté contro l'Unione Sovietica nella Guerra d'inverno e restò indipendente.
+
+FR
+names: Francia
+old: Gallia
+fact: La sua torre più famosa fu costruita per l'Esposizione universale del 1889 e doveva essere provvisoria.
+history: Giulio Cesare conquistò la Gallia, e i franchi, il cui re Clodoveo ne unì gran parte intorno al 500, diedero il nome al paese. La rivoluzione del 1789 mise fine all'antica monarchia, e poi Napoleone conquistò gran parte dell'Europa. Dal 1958 il paese è governato come Quinta Repubblica.
+
+GA
+names: Gabon
+fact: Il suo nome francese significa "città libera", dagli schiavi liberati che si stabilirono qui nel 1849.
+history: I marinai portoghesi arrivarono nel XV secolo e gli diedero il nome dalla forma del suo estuario, che ricordava loro un mantello con il cappuccio, un "gabão". La Francia lo governò dal XIX secolo, e nel 1960 divenne indipendente. Omar Bongo e poi suo figlio lo governarono per più di mezzo secolo, fino al colpo di Stato del 2023.
+
+GM
+names: Gambia
+fact: Chiamata Bathurst fino al 1973, sta su un'isola dove un fiume incontra l'Atlantico.
+history: Segue il fiume Gambia come una stretta striscia dentro il Senegal, perché i britannici avevano il fiume e i francesi le terre intorno. Divenne indipendente nel 1965. Yahya Jammeh lo governò per 22 anni e se ne andò dopo aver perso le elezioni del 2016.
+
+GE
+names: Georgia
+fact: La leggenda dice che la fondò un re dopo aver trovato delle sorgenti calde. Il suo nome viene dalla parola "caldo".
+history: Nell'antichità qui c'erano i regni di Colchide e di Iberia, e nel IV secolo la Georgia adottò il cristianesimo. La sua età dell'oro fu intorno al 1200, sotto la regina Tamara. La Russia se la annesse nel XIX secolo, e nel 1991 divenne indipendente dall'Unione Sovietica.
+
+DE
+names: Germania
+fact: Un muro la divise dal 1961 al 1989.
+history: Per secoli fu divisa in centinaia di Stati all'interno del Sacro Romano Impero, finché nel 1871 la unì la Prussia. Sotto Hitler scatenò la seconda guerra mondiale e uccise sei milioni di ebrei nell'Olocausto. Divisa dopo la guerra, fu riunificata nel 1990.
+
+GH
+names: Ghana
+old: Costa d'Oro
+fact: Nacque dagli insediamenti intorno a tre forti costruiti da inglesi, olandesi e danesi.
+history: L'Impero ashanti ne governò gran parte da Kumasi e si arricchì con l'oro, e i britannici chiamarono la loro colonia Costa d'Oro. Nel 1957, guidata da Kwame Nkrumah, fu la prima colonia dell'Africa subsahariana a conquistare l'indipendenza.
+
+GR
+names: Grecia
+fact: Nel 1896 ospitò le prime Olimpiadi moderne, ai piedi di un tempio del V secolo a.C. in cima a una collina.
+history: L'antica Grecia ha dato al mondo la democrazia, la filosofia e i Giochi olimpici. Dopo secoli sotto Roma, Bisanzio e gli ottomani, conquistò l'indipendenza con una guerra finita nel 1830. Nel XX secolo visse l'occupazione, la guerra civile e, dal 1967 al 1974, una dittatura militare.
+
+GD
+names: Grenada
+fact: È costruita intorno a un porto a ferro di cavallo che un tempo era il cratere di un vulcano.
+history: I francesi vi si stabilirono nel XVII secolo, e nel 1763 la prese la Gran Bretagna. Divenne indipendente nel 1974 ed è nota come l'Isola delle Spezie per la sua noce moscata. Nel 1983, dopo un colpo di Stato, la invasero gli Stati Uniti.
+
+GT
+names: Guatemala
+fact: Fu fondata dopo che i terremoti del 1773 avevano distrutto la vecchia capitale, sul sito della città maya di Kaminaljuyú.
+history: Fu una delle terre principali dei maya, la cui città di Tikal sorse nelle foreste del nord. La Spagna lo conquistò negli anni Venti del Cinquecento, e nel 1821 divenne indipendente. Una guerra civile dal 1960 al 1996 uccise circa 200.000 persone, in gran parte maya.
+
+GN
+names: Guinea
+fact: Nacque sull'isola di Tombo e si è allungata sulla stretta penisola di Kaloum.
+history: Un tempo l'Impero del Mali governava la sua alta valle del Niger. Nel 1958 fu l'unica colonia francese a votare contro la permanenza nella Comunità francese, e divenne subito indipendente. Ahmed Sékou Touré la governò fino alla morte, nel 1984.
+
+GW
+names: Guinea-Bissau
+old: Guinea portoghese
+fact: La costruirono i portoghesi come porto fortificato e centro della tratta degli schiavi sul fiume Geba.
+history: Dal XV secolo i portoghesi commerciarono schiavi lungo i suoi fiumi. La guerra d'indipendenza, guidata da Amílcar Cabral, cominciò nel 1963, e nel 1973 il paese si dichiarò indipendente. Da allora ha visto molti colpi di Stato.
+
+GY
+names: Guyana
+old: Guiana britannica
+fact: Gran parte della città è più bassa dell'alta marea, dietro una diga. La sua cattedrale è un alto edificio di legno.
+history: Gli olandesi fondarono qui delle piantagioni, e all'inizio del XIX secolo subentrò la Gran Bretagna, che ne fece la Guiana britannica. Finita la schiavitù, arrivarono molti lavoratori dall'India, e i loro discendenti sono oggi il gruppo più numeroso. Divenne indipendente nel 1966.
+
+HT
+names: Haiti
+old: Saint-Domingue
+fact: Nel gennaio del 2010 un terremoto distrusse la sua cattedrale e il Palazzo Nazionale.
+history: Nel 1791 gli africani ridotti in schiavitù si ribellarono alla Francia e nel 1804 fondarono Haiti, la prima repubblica nera libera e il primo paese ad abolire la schiavitù per sempre. Più tardi la Francia la costrinse a pagare una somma enorme per la sua indipendenza. Da allora ha sofferto dittature, colpi di Stato e disastri.
+
+HN
+names: Honduras
+fact: Nacque tra le colline come villaggio di minatori d'argento e si unì alla vicina Comayagüela.
+history: Copán, nell'ovest, fu una delle grandi città dei maya. La Spagna lo governò fino all'indipendenza, nel 1821. Nel XX secolo le compagnie americane della frutta avevano qui tanto potere che ne nacque l'espressione "repubblica delle banane".
+
+HU
+names: Ungheria
+fact: Nacque nel 1873 dall'unione di tre città sulle due rive del Danubio.
+history: Alla fine del IX secolo le tribù magiare si stabilirono nel bacino dei Carpazi, e nel 1000 Stefano I fu incoronato primo re. Gli ottomani ne tennero gran parte per 150 anni, e poi vennero gli Asburgo. Dopo la prima guerra mondiale perse due terzi del suo territorio, e nel 1956 la sua rivolta contro il dominio sovietico fu schiacciata.
+
+IS
+names: Islanda
+fact: È la capitale più a nord di uno Stato sovrano. Il suo nome significa "baia del fumo", dal vapore delle sorgenti calde.
+history: I coloni scandinavi arrivarono intorno all'874, e nel 930 fondarono l'Althing, uno dei parlamenti più antichi del mondo. Più tardi l'Islanda passò alla Norvegia e poi alla Danimarca. Divenne una repubblica nel 1944.
+
+IN
+names: India
+fact: La progettarono Edwin Lutyens e Herbert Baker durante il dominio britannico. Fu inaugurata nel 1931.
+history: Più di quattromila anni fa la civiltà della valle dell'Indo costruì qui città pianificate, e qui nacquero l'induismo e il buddhismo. Dal XVI secolo gran parte del paese fu governata dai moghul, e poi dalla Gran Bretagna. Gandhi guidò una lotta nonviolenta che portò all'indipendenza nel 1947, quando l'India britannica fu divisa in India e Pakistan.
+
+ID
+names: Indonesia
+old: Indie orientali olandesi
+fact: Chiamata Batavia sotto gli olandesi, sta lentamente sprofondando, e su un'altra isola si costruisce una nuova capitale.
+history: Prima che dal XIII secolo si diffondesse l'islam, queste isole furono governate da regni indù e buddhisti come Srivijaya e Majapahit. Gli olandesi le controllarono per circa tre secoli, all'inizio per le spezie. L'Indonesia si dichiarò indipendente nel 1945 e lo divenne davvero dopo quattro anni di guerra.
+
+IR
+names: Iran
+old: Persia
+fact: Il fondatore della dinastia Qajar fece di questa città ai piedi dei monti Elburz la sua capitale.
+history: Nel VI secolo a.C. Ciro il Grande fondò l'Impero persiano, il più grande che il mondo avesse mai visto. L'islam arrivò con la conquista araba nel VII secolo, e intorno al 1500 i safavidi fecero dell'islam sciita la religione di Stato. La rivoluzione del 1979 rovesciò lo scià e fece dell'Iran una repubblica islamica.
+
+IQ
+names: Iraq
+old: Mesopotamia
+fact: La fondò nel 762 il califfo al-Mansur, come città rotonda sul Tigri.
+history: Tra il Tigri e l'Eufrate la Mesopotamia vide nascere le prime città e la prima scrittura, a Sumer. Qui sorsero Babilonia e l'Assiria, e più tardi Baghdad fu il centro del califfato abbaside. La Gran Bretagna creò lo Stato moderno dopo la prima guerra mondiale, e Saddam Hussein lo governò fino all'invasione guidata dagli Stati Uniti nel 2003.
+
+IE
+names: Irlanda; Repubblica d'Irlanda
+old: Ibernia
+fact: Fu un insediamento vichingo, e il suo nome significa "stagno nero". Qui si conserva il Libro di Kells.
+history: Qui fiorirono regni celtici e monasteri cristiani, e poi arrivarono i vichinghi e i normanni. Sotto il dominio inglese, la Grande Carestia degli anni Quaranta dell'Ottocento uccise circa un milione di persone e ne spinse all'estero un altro milione. Nel 1922 la maggior parte dell'isola ottenne l'indipendenza, mentre l'Irlanda del Nord rimase nel Regno Unito.
+
+IL
+names: Israele
+fact: È sacra per ebrei, cristiani e musulmani. Il suo status è conteso, e la maggior parte delle ambasciate sta in un'altra città.
+history: È la terra degli antichi regni di Israele e di Giuda. Dopo il dominio ottomano e poi quello britannico, nel 1948 fu proclamato lo Stato di Israele, e seguirono guerre con i vicini arabi. Il conflitto con i palestinesi per la stessa terra continua.
+
+IT
+names: Italia
+fact: Al suo interno c'è un paese intero. La leggenda dice che la fondarono due gemelli allevati da una lupa.
+history: Per secoli Roma governò le terre intorno al Mediterraneo. Dopo la sua caduta l'Italia si divise in città-Stato e regni, e fu la patria del Rinascimento, finché nel 1861 fu unita. È una repubblica dal 1946.
+
+CI
+names: Costa d'Avorio
+fact: Un presidente trasformò il suo villaggio natale in questa capitale e le diede una delle chiese più grandi del mondo.
+history: Qui c'erano i baulé e altri regni, prima che nel 1893 la Francia ne facesse una colonia. Sotto Félix Houphouët-Boigny, presidente dall'indipendenza, nel 1960, fino al 1993, divenne il maggior produttore di cacao del mondo. Dopo il 2002 seguirono due guerre civili.
+
+JM
+names: Giamaica
+fact: Fu fondata nel 1692, dopo che un terremoto aveva distrutto la vicina Port Royal. Qui è nato il reggae.
+history: I taino la chiamavano Xaymaca, "terra di legno e di acqua". La Spagna la tenne finché nel 1655 la prese l'Inghilterra, e divenne una delle più ricche colonie dello zucchero, coltivato da africani ridotti in schiavitù. Divenne indipendente nel 1962.
+
+JP
+names: Giappone
+fact: Da villaggio di pescatori di nome Edo divenne la sede degli shogun, e nel 1868 cambiò nome.
+history: Gli imperatori regnano da molti secoli, ma dal XII secolo il vero potere era dei signori della guerra chiamati shogun. Per due secoli, fino al 1853, il Giappone si chiuse a quasi tutti gli stranieri. Poi si modernizzò in fretta, costruì un impero e, dopo la sconfitta del 1945, divenne una democrazia.
+
+JO
+names: Giordania
+old: Transgiordania
+fact: Nell'antichità si chiamava Filadelfia, e ha ancora un grande teatro romano.
+history: I nabatei scavarono nella roccia la città di Petra, e più tardi governarono romani, bizantini e ottomani. Dopo la prima guerra mondiale la Gran Bretagna creò l'emirato di Transgiordania. Nel 1946 divenne indipendente come regno, governato dalla famiglia hashemita.
+
+KZ
+names: Kazakistan; Kazakhstan
+fact: Il suo nome significa semplicemente "capitale". Lo è dal 1997, e ha cambiato nome più volte.
+history: Nella sua steppa i nomadi allevano il bestiame da migliaia di anni, e nel XV secolo si formò il khanato kazako. Tra il XVIII e il XIX secolo la Russia prese la steppa, e qui l'Unione Sovietica provò le sue armi nucleari. Nel 1991 fu l'ultima repubblica a lasciare l'Unione Sovietica.
+
+KE
+names: Kenya; Kenia
+old: Africa orientale britannica
+fact: Nacque nel 1899 come deposito ferroviario. In un parco nazionale alle sue porte vivono i leoni.
+history: Mercanti arabi e persiani costruirono città come Lamu e Mombasa sulla costa, dove prese forma la lingua swahili. La Gran Bretagna ne fece una colonia, e i coloni bianchi si presero i fertili altopiani. Dopo la rivolta dei mau mau degli anni Cinquanta, nel 1963 il Kenya divenne indipendente sotto Jomo Kenyatta.
+
+KI
+names: Kiribati
+old: Isole Gilbert
+fact: È una catena di isolotti uniti da strade rialzate, dove nel 1943 i marines americani combatterono una battaglia sanguinosa.
+history: Su questi atolli, sparsi nel Pacifico ai due lati dell'equatore, si stabilirono popoli micronesiani. La Gran Bretagna li governò come Isole Gilbert ed Ellice, finché le Ellice si staccarono con il nome di Tuvalu. Kiribati divenne indipendente nel 1979, e il suo nome è il modo locale di dire "Gilbert".
+
+XK
+names: Kosovo
+fact: Il suo monumento Newborn fu inaugurato nel 2008, il giorno dell'indipendenza, e viene ridipinto ogni anno.
+history: Nel Medioevo i re serbi costruirono qui dei monasteri, e nel 1389 gli ottomani sconfissero i serbi nella battaglia del Kosovo. Oggi la maggior parte degli abitanti è albanese. Dopo una guerra tra il 1998 e il 1999 e anni di amministrazione delle Nazioni Unite, nel 2008 si dichiarò indipendente dalla Serbia, che non lo riconosce.
+
+KW
+names: Kuwait
+fact: Il suo simbolo sono tre torri, due delle quali con grandi sfere che contengono acqua.
+history: La famiglia Al Sabah governa dal XVIII secolo questa città di mercanti e pescatori di perle, che nel 1899 divenne un protettorato britannico. Nel 1938 fu trovato il petrolio, e nel 1961 il Kuwait divenne indipendente. L'Iraq lo invase nel 1990 e l'anno dopo ne fu cacciato da una coalizione internazionale.
+
+KG
+names: Kirghizistan; Kirghisistan; Kirgizistan
+old: Kirghisia
+fact: In epoca sovietica si chiamava Frunze. Si pensa che il suo nome venga dal bastone con cui si sbatte il latte di giumenta fermentato.
+history: I nomadi kirghisi vivono su queste montagne da secoli, e di qui passava la Via della Seta. Nel XIX secolo la Russia prese la regione, che divenne una repubblica sovietica. Dall'indipendenza, nel 1991, le rivolte popolari hanno rovesciato diversi dei suoi presidenti.
+
+LA
+names: Laos
+fact: Si trova su un'ansa del Mekong. Il suo stupa dorato, il Pha That Luang, è il simbolo nazionale.
+history: Nel 1353 fu fondato il regno di Lan Xang, "un milione di elefanti". Più tardi il Laos passò al Siam e poi alla Francia. Indipendente dal 1953, durante la guerra del Vietnam fu bombardato pesantemente dagli Stati Uniti, e dal 1975 è uno Stato comunista.
+
+LV
+names: Lettonia
+fact: È nota per una delle più belle collezioni di edifici in stile liberty d'Europa.
+history: I crociati tedeschi la conquistarono nel XIII secolo, e più tardi la governarono la Polonia, la Svezia e la Russia. La Lettonia divenne indipendente nel 1918, fu occupata dall'Unione Sovietica nel 1940 e tornò indipendente nel 1991.
+
+LB
+names: Libano
+fact: È abitata da migliaia di anni. Nell'agosto del 2020 un'esplosione nel porto devastò interi quartieri.
+history: Su questa costa i fenici costruirono città commerciali come Biblo, Tiro e Sidone. Sotto gli ottomani e poi sotto la Francia vi vissero fianco a fianco molte comunità religiose. Divenne indipendente nel 1943, e una guerra civile dal 1975 al 1990 dilaniò il paese.
+
+LS
+names: Lesotho
+old: Basutoland
+fact: Si trova sul fiume Caledon, al confine. Il suo nome significa "luogo dell'arenaria rossa".
+history: Nel XIX secolo il re Moshoeshoe I riunì i basotho su queste montagne e chiese alla Gran Bretagna protezione contro i boeri. Divenne il protettorato britannico del Basutoland e ottenne l'indipendenza nel 1966. È completamente circondato dal Sudafrica.
+
+LR
+names: Liberia
+fact: Porta il nome di un presidente americano e fu fondata nel 1822 per gli afroamericani liberati.
+history: Negli anni Venti dell'Ottocento cominciarono a stabilirsi qui afroamericani liberati dalla schiavitù, e nel 1847 la Liberia si dichiarò indipendente, prima repubblica dell'Africa. I loro discendenti governarono il paese per più di un secolo. Due guerre civili tra il 1989 e il 2003 uccisero circa 250.000 persone.
+
+LY
+names: Libia
+fact: La fondarono i fenici con il nome di Oea. Nella città vecchia c'è ancora un arco di Marco Aurelio.
+history: Fenici, greci e romani costruirono città sulla sua costa, come Leptis Magna e Cirene. L'Italia ne fece una colonia nel 1911, e nel 1951 divenne indipendente come regno. Muammar Gheddafi governò dal 1969 fino a quando fu rovesciato e ucciso, nel 2011.
+
+LI
+names: Liechtenstein
+fact: Il principe regnante vive in un castello sul pendio sopra la città.
+history: I principi del Liechtenstein comprarono queste due piccole signorie nel 1699 e nel 1712, e nel 1719 ne nacque un principato. È uno dei pochi paesi senza esercito. Ha un'unione doganale con la Svizzera e usa il franco svizzero.
+
+LT
+names: Lituania
+fact: La leggenda dice che un granduca sognò un lupo di ferro che ululava qui, su una collina, e costruì una città.
+history: Nel XV secolo il Granducato di Lituania era il paese più grande d'Europa, e fu l'ultimo in Europa a diventare cristiano. Si unì alla Polonia in una confederazione e nel 1795 cadde in mano alla Russia. Indipendente nel 1918 e occupata dall'Unione Sovietica nel 1940, nel 1990 fu la prima repubblica sovietica a dichiararsi indipendente.
+
+LU
+names: Lussemburgo
+fact: Un tempo grande fortezza con chilometri di gallerie, è la sede della Corte di giustizia europea.
+history: Nel 963 il conte Sigfrido costruì qui un castello, e i suoi discendenti, i conti di Lussemburgo, diedero al Sacro Romano Impero diversi imperatori. Divenne un granducato nel 1815. Fu tra i fondatori delle Comunità europee ed è uno dei paesi più ricchi del mondo.
+
+MG
+names: Madagascar
+old: Repubblica Malgascia
+fact: Il suo nome significa "città dei mille", dai soldati che sorvegliavano il palazzo in cima alla collina.
+history: I primi abitanti vennero dal Borneo, seguiti da africani e arabi, e nel XIX secolo il regno dei merina unì la maggior parte dell'isola. La Francia ne fece una colonia nel 1897, e nel 1960 divenne indipendente. La maggior parte delle sue piante e dei suoi animali, come i lemuri, non vive in nessun altro posto.
+
+MW
+names: Malawi
+old: Nyasaland
+fact: Nel 1975 ha preso il posto di Zomba, la vecchia capitale coloniale, e porta il nome di un fiume.
+history: Il suo nome viene dal regno dei maravi. Il missionario David Livingstone raggiunse il Lago Malawi nel 1859, e la Gran Bretagna ne fece il protettorato del Nyasaland. Hastings Banda lo guidò all'indipendenza nel 1964 e lo governò fino al 1994.
+
+MY
+names: Malaysia; Malesia
+old: Malaya
+fact: Il suo nome significa "confluenza fangosa". Le sue torri gemelle furono un tempo gli edifici più alti del mondo.
+history: Malacca era un potente sultanato di mercanti prima che nel 1511 la prendessero i portoghesi, seguiti dagli olandesi e dai britannici. La Malaya divenne indipendente nel 1957 e nel 1963 si unì a Sabah, Sarawak e Singapore per formare la Malaysia. Due anni dopo Singapore ne uscì.
+
+MV
+names: Maldive
+fact: È una delle isole più densamente popolate del mondo, e un ponte la collega al suo aeroporto.
+history: Queste isole coralline furono governate da re buddhisti, finché nel 1153 si convertirono all'islam. Le Maldive furono un protettorato britannico fino all'indipendenza, nel 1965. La maggior parte delle isole è a meno di due metri sopra il mare, e il mare che sale minaccia tutto il paese.
+
+ML
+names: Mali
+old: Sudan francese
+fact: Il suo nome viene dalle parole bambara per "fiume dei coccodrilli".
+history: Nel XIV secolo l'Impero del Mali governava gran parte dell'Africa occidentale, e il suo sovrano Mansa Musa fece un famoso pellegrinaggio alla Mecca. Timbuctù era un centro di commerci e di studi. La Francia lo governò come Sudan francese, e nel 1960 divenne indipendente.
+
+MT
+names: Malta
+fact: I Cavalieri di San Giovanni la costruirono dopo l'assedio del 1565 e le diedero il nome del loro Gran Maestro.
+history: I suoi templi di pietra sono tra i più antichi edifici ancora in piedi del mondo. Dal 1530 governarono i Cavalieri di San Giovanni, e dal 1800 la Gran Bretagna. Malta fu decorata con la George Cross per la sua resistenza nella seconda guerra mondiale e divenne indipendente nel 1964.
+
+MH
+names: Isole Marshall; Marshall
+fact: È un atollo corallino, la cui laguna nel 1944 era una grande base navale americana.
+history: I navigatori marshallesi attraversavano il mare tra questi atolli con carte di bastoncini che mostravano le onde lunghe dell'oceano. Spagna, Germania e Giappone governarono le isole prima che nel 1944 le prendessero gli Stati Uniti, che provarono armi nucleari a Bikini e a Enewetak. Nel 1986 il paese divenne indipendente.
+
+MR
+names: Mauritania
+fact: Era un piccolo villaggio ai margini del Sahara, finché alla fine degli anni Cinquanta fu scelta come capitale.
+history: Qui vivevano nomadi berberi e arabi, e in questa regione nacque nell'XI secolo il movimento degli almoravidi, che conquistò il Marocco e la Spagna. La Francia ne fece una colonia, e nel 1960 divenne indipendente. Nel 1981 fu uno degli ultimi paesi ad abolire la schiavitù.
+
+MU
+names: Mauritius; Maurizio
+old: Isola di Francia
+fact: Al suo Aapravasi Ghat, oggi patrimonio dell'umanità, sbarcavano i lavoratori a contratto.
+history: I marinai arabi conoscevano l'isola, ma nessuno ci visse finché nel 1598 arrivarono gli olandesi, che le diedero il nome del principe Maurizio. Il dodo viveva solo qui e si estinse in meno di un secolo. Dopo il dominio francese e poi quello britannico, divenne indipendente nel 1968.
+
+MX
+names: Messico
+old: Nuova Spagna
+fact: È costruita sulle rovine della città azteca di Tenochtitlán, sul letto di un antico lago, e sta lentamente sprofondando.
+history: Olmechi, maya e aztechi crearono qui grandi civiltà. La Spagna conquistò l'Impero azteco nel 1521 e governò la Nuova Spagna per tre secoli. Il Messico divenne indipendente nel 1821, nel 1848 dovette cedere metà del suo territorio agli Stati Uniti e dal 1910 visse una rivoluzione.
+
+FM
+names: Micronesia; Stati Federati di Micronesia
+fact: Si trova sull'isola di Pohnpei, dove ci sono le rovine di Nan Madol, una città su isolotti artificiali.
+history: I suoi quattro Stati, Yap, Chuuk, Pohnpei e Kosrae, sono sparsi nel Pacifico occidentale. Le isole furono governate da Spagna, Germania e Giappone, e dopo la seconda guerra mondiale dagli Stati Uniti. Divenne indipendente nel 1986.
+
+MD
+names: Moldavia; Moldova
+fact: È detta la città bianca, per i suoi edifici di pietra calcarea estratta nei dintorni.
+history: Le sue terre tra il Prut e il Dnestr facevano parte del principato di Moldavia. La Russia le annesse nel 1812, e più tardi appartennero alla Romania e poi all'Unione Sovietica. Dall'indipendenza, nel 1991, la regione della Transnistria è fuori dal suo controllo.
+
+MC
+names: Monaco; Principato di Monaco
+capitals: Monaco; Monte Carlo; Monaco-Ville
+fact: Una volta all'anno le sue strade diventano un circuito di Formula 1.
+history: Nel 1297 la famiglia Grimaldi si impadronì della rocca di Monaco, e la governa ancora. Nel 1861 cedette alla Francia la maggior parte del suo territorio e poi si arricchì con il casinò di Monte Carlo. È il secondo paese più piccolo del mondo.
+
+MN
+names: Mongolia
+fact: È la capitale più fredda del mondo. Nacque come un monastero di tende che si spostava da un luogo all'altro.
+history: Nel 1206 Gengis Khan unì le tribù mongole e fondò il più grande impero terrestre della storia. Più tardi la regione passò alla dinastia cinese dei Qing. La Mongolia si dichiarò indipendente nel 1911, divenne uno Stato comunista nel 1924 e una democrazia nel 1990.
+
+ME
+names: Montenegro
+fact: Dal 1946 al 1992 si chiamava Titograd.
+history: Per secoli i suoi sovrani, molti dei quali principi-vescovi, tennero le loro montagne libere dagli ottomani. Il Montenegro fu riconosciuto indipendente nel 1878, entrò nella Jugoslavia dopo la prima guerra mondiale e nel 2006 tornò indipendente.
+
+MA
+names: Marocco
+fact: Qui si alza l'incompiuta Torre di Hassan, parte di una moschea abbandonata nel 1199.
+history: Da qui dinastie berbere come gli almoravidi e gli almohadi governarono il Nordafrica e la Spagna. Nel 1912 la Francia e la Spagna lo divisero in protettorati. Divenne indipendente nel 1956 ed è un regno governato dalla dinastia alawide.
+
+MZ
+names: Mozambico
+fact: Sotto i portoghesi si chiamava Lourenço Marques. La sua stazione ferroviaria con la cupola è uno dei suoi simboli.
+history: Sulla sua costa vivevano mercanti swahili, prima che nel 1498 arrivasse Vasco da Gama. Il Portogallo lo governò fino all'indipendenza, nel 1975, dopo una guerra di dieci anni. Seguì una guerra civile fino al 1992.
+
+MM
+names: Myanmar; Birmania
+old: Birmania
+fact: Nel 2005 vi si trasferì il governo militare. È nota per le sue strade larghissime e quasi vuote.
+history: Nell'XI secolo il regno di Pagan unì il paese e costruì migliaia di templi. Nel XIX secolo la Gran Bretagna conquistò la Birmania in tre guerre. Divenne indipendente nel 1948, e da allora ha governato quasi sempre l'esercito.
+
+NA
+names: Namibia
+old: Africa del Sud-Ovest
+fact: La sua chiesa luterana di Cristo e tre piccoli castelli risalgono all'epoca coloniale tedesca.
+history: La Germania ne fece una colonia nel 1884, e dal 1904 uccise in un genocidio la maggior parte degli herero e molti dei nama. Dopo la prima guerra mondiale la governò il Sudafrica. La Namibia divenne indipendente nel 1990.
+
+NR
+names: Nauru
+capitals: Yaren
+old: Pleasant Island
+fact: Il paese non ha una capitale ufficiale, ma il parlamento e l'aeroporto si trovano in questo distretto.
+history: Su quest'unica isola si stabilirono molto tempo fa popoli micronesiani e polinesiani. La amministrarono la Germania e poi l'Australia, e l'estrazione dei fosfati ha lasciato brulla la maggior parte dell'isola. Divenne indipendente nel 1968 ed è uno dei paesi più piccoli del mondo.
+
+NP
+names: Nepal
+fact: Accanto all'antico palazzo reale vive la Kumari, una bambina venerata come dea vivente.
+history: Gautama Buddha nacque a Lumbini, nel sud. Nel XVIII secolo Prithvi Narayan Shah unì il paese, che non fu mai colonizzato. Dopo una guerra civile, nel 2008 il Nepal mise fine alla monarchia.
+
+NL
+names: Paesi Bassi; Olanda
+fact: È nota per il suo anello di canali del Seicento. Il governo ha sede in un'altra città.
+history: Gran parte del paese sta sotto il livello del mare e fu strappata alle acque con dighe e mulini a vento. Si staccò dalla Spagna con una rivolta iniziata nel 1568, e nel XVII secolo fu la più grande potenza commerciale del mondo. È un regno dal 1815.
+
+NZ
+names: Nuova Zelanda
+fact: È la capitale più a sud di uno Stato sovrano, nota per i suoi forti venti.
+history: I maori arrivarono dalla Polinesia intorno al 1300, tra gli ultimi popoli a stabilirsi in una grande terra. Nel 1840 i capi maori e la Gran Bretagna firmarono il Trattato di Waitangi. Nel 1893 fu il primo paese in cui le donne ottennero il diritto di voto.
+
+NI
+names: Nicaragua
+fact: Nel 1972 un terremoto distrusse gran parte del centro. Vicino al suo lago si conservano antiche impronte umane.
+history: La Spagna lo governò fino al 1821, e nel 1856 l'americano William Walker se ne fece per breve tempo presidente. La famiglia Somoza governò dal 1936 fino alla rivoluzione sandinista del 1979. Negli anni Ottanta seguì una guerra con i contras, sostenuti dagli Stati Uniti.
+
+NE
+names: Niger
+fact: Era un piccolo villaggio sul fiume, finché nel 1926 i francesi ne fecero definitivamente la capitale.
+history: L'Impero songhai e il sultanato di Agadez ne governarono alcune parti, e le carovane lo attraversavano verso il Mediterraneo. La Francia ne fece una colonia, e nel 1960 divenne indipendente. Le miniere di uranio e i frequenti colpi di Stato hanno segnato la sua storia recente.
+
+NG
+names: Nigeria
+fact: Fu progettata nel centro del paese e divenne la capitale nel 1991. La domina l'Aso Rock, una grande roccia.
+history: Più di duemila anni fa la cultura nok modellava qui figure di terracotta, e seguirono regni come il Benin, Oyo e gli Stati hausa. Nel 1914 la Gran Bretagna unì il nord e il sud in un'unica colonia. La Nigeria divenne indipendente nel 1960, e dal 1967 al 1970 seguì una guerra civile per il Biafra.
+
+KP
+names: Corea del Nord
+fact: La domina un enorme albergo a forma di piramide che non ha mai aperto, e la sua metropolitana è tra le più profonde del mondo.
+history: Il Giappone governò la Corea dal 1910 al 1945, e dopo la guerra l'Unione Sovietica e gli Stati Uniti la divisero. Kim Il Sung fondò la Corea del Nord nel 1948 e nel 1950 invase il Sud. Dopo di lui hanno governato il figlio e il nipote.
+
+MK
+names: Macedonia del Nord; Macedonia
+fact: Qui nacque Madre Teresa. Nel 1963 un terremoto distrusse gran parte della città.
+history: Gran parte del paese appartenne all'antica Peonia e poi al regno macedone di Filippo II, e più tardi per cinque secoli all'Impero ottomano. Nel 1991 divenne indipendente dalla Jugoslavia. Dopo una lunga disputa con la Grecia sul suo nome, nel 2019 divenne Macedonia del Nord.
+
+NO
+names: Norvegia
+fact: Fino al 1925 si chiamò Christiania, e più tardi Kristiania. Qui si consegna il premio Nobel per la pace.
+history: Alla fine del IX secolo Harald Bellachioma unì la Norvegia, e i suoi vichinghi navigarono fino all'America del Nord. Per quattro secoli fu governata dalla Danimarca e poi, fino al 1905, ebbe lo stesso re della Svezia. Il petrolio trovato nel Mare del Nord nel 1969 ne ha fatto uno dei paesi più ricchi del mondo.
+
+OM
+names: Oman
+fact: Due antiche fortezze ricostruite dai portoghesi sorvegliano il suo porto tra colline rocciose.
+history: I suoi marinai commerciavano attraverso l'Oceano Indiano, e nel XIX secolo il suo sultano governava anche Zanzibar e alcuni tratti della costa dell'Africa orientale. Il sultano Qabus salì al potere nel 1970 e modernizzò il paese durante il suo lungo regno.
+
+PK
+names: Pakistan
+fact: La progettò negli anni Sessanta l'architetto greco Doxiadis. Ai piedi delle sue colline c'è la moschea Faisal.
+history: Qui la civiltà della valle dell'Indo costruì città come Mohenjo-daro. Il Pakistan nacque nel 1947 come patria dei musulmani dell'India britannica. Nel 1971 la sua parte orientale si staccò con il nome di Bangladesh.
+
+PW
+names: Palau
+fact: È la capitale meno popolosa di uno Stato sovrano. La sede del suo parlamento fu inaugurata nel 2006.
+history: Su queste isole si vive da migliaia di anni. Le governarono la Spagna, la Germania e il Giappone, e nel 1944 gli Stati Uniti combatterono una dura battaglia a Peleliu. Palau divenne indipendente nel 1994, in libera associazione con gli Stati Uniti.
+
+PS
+names: Palestina; Stato di Palestina
+capitals: Ramallah; Gerusalemme Est; Gerusalemme
+fact: Qui lavora il governo, ma lo Stato rivendica come capitale un'altra città.
+history: La terra tra il Giordano e il Mediterraneo fu governata da molti imperi, da ultimo dagli ottomani e poi dalla Gran Bretagna. Dopo la guerra del 1948 molti palestinesi divennero profughi, e nel 1967 Israele occupò la Cisgiordania e Gaza. L'Autorità palestinese, creata nel 1994, governa alcune parti della Cisgiordania, e molti paesi riconoscono la Palestina come Stato.
+
+PA
+names: Panama
+fact: Nel 1671 il corsaro Henry Morgan saccheggiò la prima città, che fu ricostruita poco lontano.
+history: La Spagna fece del suo stretto istmo la via dell'argento del Perù, trasportato via terra tra i due oceani. Panama si staccò dalla Colombia nel 1903 con l'appoggio americano, e gli Stati Uniti costruirono il canale, aperto nel 1914. Dal 1999 il controllo del canale è tutto di Panama.
+
+PG
+names: Papua Nuova Guinea
+fact: Nessuna strada la collega alle altre grandi città del paese.
+history: L'uomo arrivò in Nuova Guinea almeno 50.000 anni fa, e oggi nel paese si parlano più di 800 lingue. La Germania governò il nord, e la Gran Bretagna, poi l'Australia, il sud. Divenne indipendente dall'Australia nel 1975.
+
+PY
+names: Paraguay
+fact: È detta la Madre delle Città, perché da qui partirono spedizioni che ne fondarono molte altre.
+history: Nel XVII e nel XVIII secolo le missioni dei gesuiti riunirono qui i guaraní in grandi villaggi. Nella guerra della Triplice Alleanza, dal 1864 al 1870, il Paraguay perse la maggior parte dei suoi uomini. È uno dei pochi paesi dove la maggioranza parla una lingua indigena, il guaraní.
+
+PE
+names: Perù
+fact: La fondò Francisco Pizarro nel 1535 come Città dei Re.
+history: Culture come quella di Nazca e quella dei moche fiorirono qui molto prima che gli inca costruissero il più grande impero delle Americhe, governato da Cusco. La Spagna lo conquistò negli anni Trenta del Cinquecento, e nel 1821 il Perù si dichiarò indipendente.
+
+PH
+names: Filippine
+fact: Da qui i galeoni salpavano per Acapulco. Il suo quartiere cinto da mura, Intramuros, era il centro del dominio spagnolo.
+history: Ferdinando Magellano raggiunse le isole nel 1521, e la Spagna le governò per più di tre secoli e diede loro il nome di Filippo II. Nel 1898 subentrarono gli Stati Uniti, e nel 1946 le Filippine divennero indipendenti. Nel 1986 la rivoluzione del potere popolare mise fine al regime di Ferdinand Marcos.
+
+PL
+names: Polonia
+fact: Distrutta nella seconda guerra mondiale, la sua città vecchia fu ricostruita con l'aiuto di dipinti del Settecento.
+history: La Polonia divenne cristiana nel 966, e la sua confederazione con la Lituania fu uno degli Stati più grandi d'Europa. Alla fine del XVIII secolo se la divisero Russia, Prussia e Austria, e ricomparve nel 1918. L'invasione tedesca del 1939 scatenò la seconda guerra mondiale, e nel 1989 il movimento Solidarność aiutò a mettere fine al regime comunista.
+
+PT
+names: Portogallo
+old: Lusitania
+fact: Nel 1755, il giorno di Ognissanti, un terremoto, uno tsunami e gli incendi la distrussero quasi tutta.
+history: I suoi confini sono quasi gli stessi dal XIII secolo, tra i più antichi d'Europa. I suoi navigatori aprirono la via del mare per l'India e presero possesso del Brasile, creando uno dei primi imperi globali. Nel 1974 la Rivoluzione dei garofani mise fine a quasi mezzo secolo di dittatura.
+
+QA
+names: Qatar
+fact: Il suo Museo d'Arte Islamica, progettato da I. M. Pei, sta su un'isola tutta sua davanti al lungomare.
+history: Per secoli visse di perle e di pesca. La famiglia Al Thani governa dal XIX secolo, e nel 1971 il Qatar divenne indipendente dal Regno Unito. Il gas naturale ne ha fatto uno dei paesi più ricchi del mondo, e nel 2022 ha ospitato i Mondiali di calcio.
+
+CG
+names: Repubblica del Congo; Congo; Congo-Brazzaville
+fact: Durante la seconda guerra mondiale fu la capitale della Francia libera, e di fronte, oltre il fiume, ha un'altra capitale.
+history: Qui c'erano i regni del Kongo, di Loango e dei teke. Negli anni Ottanta dell'Ottocento l'esploratore Pietro Savorgnan di Brazzà lo ottenne per la Francia. Divenne indipendente nel 1960 e per circa due decenni fu uno Stato marxista.
+
+RO
+names: Romania
+old: Dacia
+fact: Il suo Palazzo del Parlamento è l'edificio più pesante del mondo.
+history: Roma conquistò la Dacia nel 106, e la lingua rumena viene dal latino. La Valacchia e la Moldavia si unirono nel 1859, e nel 1918 si aggiunse la Transilvania. Nel 1989 il dittatore comunista Nicolae Ceaușescu fu rovesciato e giustiziato.
+
+RU
+names: Russia; Federazione Russa
+old: Moscovia
+fact: Gran parte della città bruciò nel 1812, proprio mentre vi entrava l'esercito di Napoleone.
+history: Nel IX secolo fu fondata la Rus' di Kiev, e più tardi Mosca crebbe fino a unire le terre russe. Gli zar costruirono un impero attraverso l'Asia settentrionale fino al Pacifico. Dalla rivoluzione del 1917 nacque l'Unione Sovietica, che si sciolse nel 1991.
+
+RW
+names: Ruanda; Rwanda
+fact: La fondò nel 1907 il funzionario tedesco Richard Kandt, sulle colline vicino al centro del paese.
+history: Il regno del Ruanda governò queste colline per secoli, prima che ne prendessero il controllo la Germania e poi il Belgio. Divenne indipendente nel 1962. Nel genocidio del 1994 furono uccise in un centinaio di giorni circa 800.000 persone, in gran parte tutsi.
+
+KN
+names: Saint Kitts e Nevis; Saint Kitts
+fact: La sua piazza centrale, il Circus, è ispirata a Piccadilly Circus di Londra.
+history: Gli inglesi fondarono qui la loro prima colonia dei Caraibi nel 1623, e poco dopo i francesi si stabilirono sulla stessa isola. Le due potenze se la divisero e se la contesero, finché nel 1783 la ottenne la Gran Bretagna. Divenne indipendente nel 1983 ed è il paese più piccolo delle Americhe.
+
+LC
+names: Santa Lucia; Saint Lucia
+fact: Porta il nome di un ministro francese della marina, e qui nacque il poeta Derek Walcott.
+history: La Gran Bretagna e la Francia se la contesero tanto che passò di mano quattordici volte. Dal 1814 fu britannica, e nel 1979 divenne indipendente. Ha avuto due premi Nobel, un numero notevole per un'isola così piccola.
+
+VC
+names: Saint Vincent e Grenadine; Saint Vincent; Saint Vincent e le Grenadine
+fact: Nota come la Città degli Archi, ha uno dei giardini botanici più antichi dell'emisfero occidentale.
+history: Qui i kalinago e i garifuna resistettero a lungo ai coloni europei. La Gran Bretagna ne ottenne il controllo nel XVIII secolo e nel 1797 deportò molti garifuna in America centrale. Divenne indipendente nel 1979.
+
+WS
+names: Samoa
+old: Isole dei Navigatori
+fact: Robert Louis Stevenson passò qui vicino i suoi ultimi anni ed è sepolto su una collina sopra la città.
+history: I polinesiani si stabilirono a Samoa circa tremila anni fa. La Germania governò le isole occidentali dal 1900, e la Nuova Zelanda dal 1914. Nel 1962 Samoa fu il primo paese insulare del Pacifico a tornare indipendente.
+
+SM
+names: San Marino; Repubblica di San Marino
+capitals: San Marino; Città di San Marino
+fact: Si trova sul Monte Titano, e le sue tre torri compaiono sulla bandiera.
+history: La tradizione dice che la fondò nel 301 uno scalpellino di nome Marino, come rifugio per i cristiani. È la più antica repubblica del mondo che esista ancora. Rimase indipendente quando l'Italia si unì tutto intorno.
+
+ST
+names: São Tomé e Príncipe; São Tomé
+fact: Il suo forte portoghese del Cinquecento è oggi il museo nazionale.
+history: Quando i portoghesi arrivarono, intorno al 1470, sulle isole non viveva nessuno. Divennero una delle prime economie di piantagione, dove africani ridotti in schiavitù coltivavano la canna da zucchero e più tardi il cacao. São Tomé e Príncipe divenne indipendente nel 1975.
+
+SA
+names: Arabia Saudita
+old: Hegiaz e Neged
+fact: Il suo nome significa "giardini". Nel 1902 Ibn Saud conquistò la sua fortezza di Masmak.
+history: L'islam nacque alla Mecca e a Medina nel VII secolo. Nel 1932 Ibn Saud unì la maggior parte della penisola arabica con il nome di Arabia Saudita. Nel 1938 fu trovato il petrolio, che ne fece uno dei paesi più ricchi del mondo.
+
+SN
+names: Senegal
+fact: Si trova sulla punta più occidentale del continente africano, di fronte all'isola di Gorée.
+history: Qui c'erano l'Impero jolof e altri regni, prima che la Francia ne facesse la base del suo impero in Africa occidentale. Divenne indipendente nel 1960 sotto il poeta Léopold Sédar Senghor. È uno dei pochi paesi africani che non hanno mai avuto un colpo di Stato.
+
+RS
+names: Serbia
+fact: Il suo nome significa "città bianca", e si trova dove la Sava incontra il Danubio.
+history: La Serbia medievale raggiunse il culmine nel XIV secolo con lo zar Stefano Dušan, prima di cadere sotto gli ottomani. Conquistò l'indipendenza nel XIX secolo e nel 1918 guidò la nascita della Jugoslavia. La Jugoslavia si dissolse negli anni Novanta, e nel 2006 la Serbia si separò dal Montenegro.
+
+SC
+names: Seychelles; Seicelle
+fact: La sua torre dell'orologio color argento è la copia di una di Londra.
+history: Sulle isole non viveva nessuno, finché nel 1770 arrivarono i coloni francesi. La Gran Bretagna le prese nel 1814, e nel 1976 divennero indipendenti. Qui vivono le tartarughe giganti di Aldabra e la palma del coco de mer.
+
+SL
+names: Sierra Leone
+fact: Nel 1792 si stabilirono qui persone liberate dalla schiavitù. Il suo simbolo era un gigantesco albero del cotone, abbattuto da una tempesta nel 2023.
+history: I marinai portoghesi chiamarono le sue montagne Serra Leoa, "monti del leone". La Gran Bretagna ne fece una colonia, e nel 1961 divenne indipendente. I diamanti alimentarono una guerra civile dal 1991 al 2002.
+
+SG
+names: Singapore
+capitals: Singapore
+old: Temasek
+fact: È una città-Stato sulla punta della penisola malese, dove nel 1819 Stamford Raffles aprì una stazione commerciale.
+history: Da stazione commerciale britannica è diventata uno dei porti più trafficati del mondo. Il Giappone la occupò durante la seconda guerra mondiale. Nel 1963 entrò nella Malaysia, due anni dopo ne fu espulsa e divenne una città-Stato indipendente.
+
+SK
+names: Slovacchia
+fact: È l'unica capitale che confina con due altri paesi. Qui venivano incoronati i re d'Ungheria.
+history: Per mille anni fece parte del regno d'Ungheria. Nel 1918 si unì ai cechi nella Cecoslovacchia, e divenne indipendente dopo la separazione pacifica del 1993. È entrata nell'Unione europea nel 2004.
+
+SI
+names: Slovenia
+fact: Il suo simbolo è il drago, e l'architetto Jože Plečnik ne disegnò i ponti e il lungofiume.
+history: Per secoli appartenne agli Asburgo, e la sua gente conservò la propria lingua slava. Dopo la prima guerra mondiale entrò nella Jugoslavia, e nel 1991 si dichiarò indipendente; seguì una guerra di dieci giorni. Nel 2004 fu la prima repubblica dell'ex Jugoslavia a entrare nell'Unione europea.
+
+SB
+names: Isole Salomone; Salomone
+fact: Nacque da una base americana a Guadalcanal, dopo la battaglia combattuta lì nella seconda guerra mondiale.
+history: I marinai spagnoli diedero il nome alle isole nel 1568, sperando che nascondessero l'oro del re Salomone. La Gran Bretagna le governò dagli anni Novanta dell'Ottocento, e nel 1978 divennero indipendenti. Sulle isole si parlano circa settanta lingue.
+
+SO
+names: Somalia
+fact: Nel 1331 Ibn Battuta visitò questo ricco porto commerciale sull'Oceano Indiano.
+history: Per secoli i mercanti somali salparono dalla sua costa, e forse gli antichi egizi la conoscevano come la terra di Punt. La Gran Bretagna e l'Italia la divisero, e nel 1960 le due parti si unirono con il nome di Somalia. Nel 1991, crollato il governo, il paese si spezzò in regioni rivali, e il Somaliland, nel nord, si governa da solo.
+
+ZA
+names: Sudafrica
+capitals: Pretoria; Città del Capo; Bloemfontein
+fact: È una delle tre capitali del suo paese, la sede del governo, ed è nota per i suoi alberi di jacaranda.
+history: Gli olandesi fondarono una base al Capo nel 1652, e più tardi la Gran Bretagna prese il Capo e combatté i boeri per l'oro e i diamanti dell'interno. Dal 1948 il sistema dell'apartheid separò le persone in base alla razza. Nel 1994 Nelson Mandela divenne il primo presidente eletto da tutti i cittadini.
+
+KR
+names: Corea del Sud
+fact: I re Joseon costruirono qui cinque palazzi, a nord del fiume Han.
+history: Per molti secoli la Corea fu governata da diversi regni, l'ultimo dei quali fu quello della dinastia Joseon. Dopo il dominio giapponese e la divisione del paese, la guerra di Corea durò dal 1950 al 1953. Poi la Corea del Sud, che era uno dei paesi più poveri, è diventata una ricca democrazia.
+
+SS
+names: Sud Sudan; Sudan del Sud
+fact: Si trova sul Nilo Bianco, e nel 2011 divenne la capitale di un nuovo Stato.
+history: I suoi popoli, tra cui i dinka e i nuer, furono governati come parte del Sudan sotto la Gran Bretagna e l'Egitto. Seguirono due lunghe guerre civili con il nord. Il Sud Sudan divenne indipendente nel 2011 ed è il paese più giovane del mondo.
+
+ES
+names: Spagna
+old: Hispania
+fact: Filippo II vi trasferì la corte nel 1561. Al Prado ci sono i dipinti di Velázquez e di Goya.
+history: Fu dei romani, dei visigoti e dei sovrani musulmani, prima che la riconquistassero i regni cristiani, per ultima Granada nel 1492. Quello stesso anno Colombo salpò per conto della Spagna, che costruì un impero nelle Americhe. Dopo una guerra civile Franco governò fino al 1975, e poi il paese divenne una democrazia.
+
+LK
+names: Sri Lanka
+capitals: Sri Jayawardenepura Kotte; Kotte; Colombo
+old: Ceylon
+fact: Il suo parlamento sta su un'isola in un lago, accanto a una città commerciale molto più grande.
+history: Il buddhismo arrivò nel III secolo a.C., e regni come Anuradhapura costruirono grandi stupa e bacini d'acqua. Il Portogallo, i Paesi Bassi e la Gran Bretagna governarono la costa e poi tutta l'isola, chiamata Ceylon. Divenne indipendente nel 1948, e una guerra civile con le Tigri Tamil durò fino al 2009.
+
+SD
+names: Sudan
+fact: Si trova dove si incontrano il Nilo Azzurro e il Nilo Bianco.
+history: Qui sorse il regno di Kush, che conquistò perfino l'Egitto e lasciò più piramidi di quante ne abbia l'Egitto. La Gran Bretagna e l'Egitto governarono insieme il Sudan fino all'indipendenza, nel 1956. Le guerre civili portarono nel 2011 alla separazione del Sud Sudan, e nel 2023 è cominciata una nuova guerra.
+
+SR
+names: Suriname
+old: Guiana olandese
+fact: Il suo centro ha edifici olandesi di legno, e una sinagoga e una moschea stanno fianco a fianco.
+history: Nel 1667 gli olandesi scambiarono Nuova Amsterdam, l'odierna New York, con questa colonia. Nelle sue piantagioni lavorarono africani ridotti in schiavitù e più tardi lavoratori dall'India, da Giava e dalla Cina. Divenne indipendente nel 1975, e l'olandese è ancora la lingua ufficiale.
+
+SE
+names: Svezia
+fact: È distribuita su quattordici isole, dove il lago Mälaren incontra il Mar Baltico.
+history: I vichinghi svedesi navigarono verso est lungo i fiumi della Russia. Nel XVII secolo la Svezia fu una grande potenza intorno al Mar Baltico. Dal 1814 non ha più combattuto una guerra.
+
+CH
+names: Svizzera
+old: Elvezia
+fact: Einstein lavorò all'ufficio brevetti di questa città. Ufficialmente è solo la "città federale".
+history: La vecchia Confederazione nacque nel 1291 dall'alleanza di tre valli. La Svizzera è neutrale dal 1815, e la governano i suoi cantoni e le frequenti votazioni popolari. Ha quattro lingue nazionali: tedesco, francese, italiano e romancio.
+
+SY
+names: Siria
+fact: Si dice che la sua Moschea degli Omayyadi custodisca la testa di Giovanni Battista.
+history: Damasco e Aleppo sono tra le più antiche città abitate del mondo, e Damasco fu la capitale del califfato omayyade. La Siria divenne indipendente dalla Francia nel 1946. Nel 2011 cominciò una guerra civile, e nel 2024 cadde il governo di Assad.
+
+TW
+names: Taiwan
+old: Formosa
+fact: Il suo grattacielo più alto, a forma di canna di bambù, fu un tempo l'edificio più alto del mondo.
+history: A Taiwan vivono da migliaia di anni popoli austronesiani. La governarono gli olandesi e la dinastia Qing, e poi, dal 1895 al 1945, il Giappone. Nel 1949, persa la guerra civile, vi si trasferì il governo della Repubblica di Cina, e più tardi Taiwan è diventata una democrazia.
+
+TJ
+names: Tagikistan
+fact: Il suo nome significa "lunedì", dal mercato settimanale che si teneva qui.
+history: Nel IX secolo sorse qui la dinastia persiana dei samanidi, che fece di Bukhara e Samarcanda due centri di studi. Nel XIX secolo la Russia prese la regione, che divenne una repubblica sovietica. Dopo l'indipendenza, nel 1991, una guerra civile durò fino al 1997.
+
+TZ
+names: Tanzania
+old: Tanganica
+fact: Negli anni Settanta fu scelta come capitale per la sua posizione centrale, ma il trasferimento dalla costa richiese decenni.
+history: Città swahili come Kilwa commerciavano attraverso l'Oceano Indiano, e Zanzibar fu governata dai sultani dell'Oman. La Germania e poi la Gran Bretagna governarono la terraferma con il nome di Tanganica. Divenne indipendente nel 1961 e nel 1964 si unì a Zanzibar con il nome di Tanzania.
+
+TH
+names: Thailandia; Tailandia
+old: Siam
+fact: Il suo nome cerimoniale completo è il nome di luogo più lungo del mondo.
+history: Qui ci furono i regni di Sukhothai e di Ayutthaya, e il Siam fu l'unico paese del Sud-est asiatico che gli europei non colonizzarono mai. Nel 1932 divenne una monarchia costituzionale, e nel 1939 cambiò nome in Thailandia.
+
+TG
+names: Togo
+fact: Si trova proprio al confine con il Ghana ed è nota per il suo mercato di amuleti vudù.
+history: Nel 1884 la Germania fece del Togoland una colonia, che dopo la prima guerra mondiale fu divisa tra la Francia e la Gran Bretagna. La parte francese divenne indipendente nel 1960 con il nome di Togo. Gnassingbé Eyadéma governò dal 1967 al 2005, e da allora governa suo figlio.
+
+TO
+names: Tonga
+old: Isole degli Amici
+fact: Sul lungomare sorge il palazzo di legno bianco dei suoi re.
+history: Una dinastia di re governa Tonga da più di mille anni, e un tempo il suo potere arrivava fino ad altre isole. Tonga fu uno Stato protetto dalla Gran Bretagna, ma non perse mai la sua monarchia. Divenne del tutto indipendente nel 1970.
+
+TT
+names: Trinidad e Tobago; Trinidad
+fact: Nei suoi quartieri è nato lo steelpan, il tamburo d'acciaio, e il suo Carnevale riempie le strade prima della Quaresima.
+history: Colombo diede il nome a Trinidad nel 1498. La Gran Bretagna la tolse alla Spagna nel 1797 e più tardi la unì a Tobago. Finita la schiavitù arrivarono lavoratori dall'India, e nel 1962 il paese divenne indipendente. Il petrolio e il gas ne hanno fatto uno dei paesi più ricchi dei Caraibi.
+
+TN
+names: Tunisia
+fact: Nei suoi sobborghi si trovano le rovine di Cartagine.
+history: Da qui Cartagine dominò il Mediterraneo occidentale, finché Roma la distrusse nel 146 a.C. Seguirono le dinastie arabe e gli ottomani, e nel 1881 la Francia ne fece un protettorato. Divenne indipendente nel 1956, e nel 2011 la sua rivoluzione diede inizio alla Primavera araba.
+
+TR
+names: Turchia
+fact: Atatürk ne fece la capitale nel 1923 ed è sepolto qui. La lana d'angora prende il nome da lei.
+history: L'Anatolia fu la terra degli ittiti, poi delle città greche, di Roma e di Bisanzio. Gli ottomani presero Costantinopoli nel 1453 e governarono per secoli un grande impero. Dopo la prima guerra mondiale, nel 1923 Atatürk fondò la repubblica moderna.
+
+TM
+names: Turkmenistan
+fact: È nota per i suoi edifici di marmo bianco. Nel 1948 un terremoto distrusse la città precedente.
+history: Nel XII secolo la città-oasi di Merv era una delle più grandi del mondo. La Russia conquistò la regione negli anni Ottanta dell'Ottocento, e ne nacque una repubblica sovietica. Dall'indipendenza, nel 1991, è uno dei paesi più chiusi del mondo.
+
+TV
+names: Tuvalu
+old: Isole Ellice
+fact: Su questo stretto atollo la pista dell'aeroporto fa da campo da gioco quando non sono attesi aerei.
+history: Su questi bassi atolli si stabilirono popoli polinesiani. La Gran Bretagna li governò come Isole Ellice, insieme alle Gilbert, finché nel 1975 si separarono. Tuvalu divenne indipendente nel 1978 e guadagna con il suo dominio internet, .tv.
+
+UG
+names: Uganda
+fact: Il suo nome viene dagli impala che un tempo pascolavano sulle sue colline.
+history: Qui c'erano i regni di Buganda, di Bunyoro e altri, prima che nel 1894 la Gran Bretagna ne facesse un protettorato. Divenne indipendente nel 1962. Idi Amin lo governò con brutalità dal 1971 al 1979.
+
+UA
+names: Ucraina
+fact: La sua cattedrale di Santa Sofia e il suo monastero delle grotte risalgono all'XI secolo.
+history: Nel Medioevo Kiev fu il centro della Rus' di Kiev. Più tardi le sue terre furono divise tra la Polonia-Lituania, la Russia e l'Austria, e nella carestia del 1932 e del 1933 morirono milioni di persone. Divenne indipendente nel 1991, e la Russia la invase nel 2014 e di nuovo nel 2022.
+
+AE
+names: Emirati Arabi Uniti; Emirati Arabi; Emirati; EAU
+old: Stati della Tregua
+fact: Il suo nome significa "padre della gazzella". Sta su un'isola e ha una sede del Louvre.
+history: Sette sceiccati del Golfo, noti un tempo per le perle, divennero Stati protetti dalla Gran Bretagna. Trovato il petrolio, tra il 1971 e il 1972 si unirono negli Emirati Arabi Uniti. In pochi decenni Dubai e Abu Dhabi, che erano cittadine, sono diventate grandi città.
+
+GB
+names: Regno Unito; Gran Bretagna
+old: Albione
+fact: La attraversa il meridiano zero, e la sua metropolitana fu la prima del mondo.
+history: L'Inghilterra e la Scozia si unirono nel 1707, e nel 1801 si aggiunse l'Irlanda. La Gran Bretagna guidò la rivoluzione industriale e costruì il più grande impero della storia. La maggior parte dell'Irlanda ne uscì nel 1922, e nel 2020 il paese ha lasciato l'Unione europea.
+
+US
+names: Stati Uniti; Stati Uniti d'America
+fact: La progettò Pierre L'Enfant, un ingegnere nato in Francia. Non appartiene a nessuno degli Stati.
+history: I nativi americani vissero qui per migliaia di anni prima delle colonie europee. Nel 1776 tredici colonie britanniche si dichiararono indipendenti. Il paese si estese verso ovest fino al Pacifico, dal 1861 al 1865 combatté una guerra civile sulla schiavitù e dopo il 1945 divenne la prima potenza del mondo.
+
+UY
+names: Uruguay
+old: Banda Oriental
+fact: Qui nel 1930 si giocò la prima finale dei Mondiali di calcio.
+history: La Spagna e il Portogallo si contesero questa terra sul Río de la Plata. L'Uruguay divenne indipendente nel 1828, come cuscinetto tra l'Argentina e il Brasile. All'inizio del XX secolo creò uno dei primi Stati sociali del mondo.
+
+UZ
+names: Uzbekistan
+fact: Dopo un terremoto nel 1966 fu ricostruita come città sovietica modello, con stazioni della metropolitana riccamente decorate.
+history: Samarcanda e Bukhara furono grandi città sulla Via della Seta, e nel XIV secolo Tamerlano governava da Samarcanda un vasto impero. La Russia conquistò la regione nel XIX secolo, e ne nacque una repubblica sovietica. Divenne indipendente nel 1991.
+
+VU
+names: Vanuatu
+old: Nuove Ebridi
+fact: Un tempo si chiamava Franceville, e nel 1889 si dichiarò indipendente e diede il voto alle donne.
+history: Qui vivono da circa tremila anni popoli melanesiani. La Gran Bretagna e la Francia lo governarono insieme con il nome di Nuove Ebridi, ciascuna con le sue leggi e la sua polizia. Divenne indipendente nel 1980.
+
+VA
+names: Città del Vaticano; Vaticano; Santa Sede
+capitals: Città del Vaticano; Vaticano
+fact: Città e paese sono una cosa sola. È lo Stato più piccolo del mondo, difeso dalla Guardia Svizzera.
+history: Per più di mille anni i papi governarono lo Stato Pontificio nell'Italia centrale, finché nel 1870 l'Italia prese Roma. Nel 1929 i Patti Lateranensi crearono la Città del Vaticano come Stato indipendente. La governa il papa, il capo della Chiesa cattolica.
+
+VE
+names: Venezuela
+fact: Qui nacque Simón Bolívar, in una valle di montagna vicina al Mar dei Caraibi.
+history: Gli esploratori spagnoli lo chiamarono "piccola Venezia" per le case su palafitte che videro in un lago sulla costa. Simón Bolívar lo guidò all'indipendenza, conquistata nel 1821. Il petrolio trovato all'inizio del XX secolo lo arricchì, ma dagli anni Dieci del Duemila soffre una profonda crisi.
+
+VN
+names: Vietnam
+fact: Qui Ho Chi Minh riposa in un mausoleo. Il suo Tempio della Letteratura fu fondato nel 1070.
+history: Le dinastie cinesi governarono il nord per mille anni, finché nel 938 il Vietnam conquistò l'indipendenza. Nel XIX secolo la Francia ne fece una colonia. Dopo le guerre contro la Francia e gli Stati Uniti, nel 1975 fu riunificato sotto il regime comunista.
+
+YE
+names: Yemen
+fact: La sua città vecchia ha case-torri di terra decorate con gesso bianco.
+history: Il regno di Saba, quello della regina di Saba, si arricchì con il commercio dell'incenso. Lo Yemen del Nord e lo Yemen del Sud furono Stati separati finché nel 1990 si unirono. Dal 2014 una guerra civile divide il paese.
+
+ZM
+names: Zambia
+old: Rhodesia del Nord
+fact: Nel 1935 prese il posto di Livingstone come capitale coloniale per la sua posizione centrale.
+history: La Gran Bretagna lo governò come Rhodesia del Nord, e le sue miniere di rame divennero tra le più ricche del mondo. Divenne indipendente nel 1964 sotto Kenneth Kaunda. Prende il nome dal fiume Zambesi.
+
+ZW
+names: Zimbabwe
+old: Rhodesia
+fact: Fu fondata nel 1890 come Fort Salisbury e prese il nome attuale nel 1982.
+history: Il Grande Zimbabwe, una città di pietra costruita tra l'XI e il XV secolo, diede il nome al paese. Negli anni Novanta dell'Ottocento la compagnia di Cecil Rhodes si prese la terra, e nel 1965 i coloni bianchi dichiararono indipendente la Rhodesia. Dopo una guerra, nel 1980 lo Zimbabwe divenne indipendente.
